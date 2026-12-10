@@ -1,28 +1,24 @@
-# GenoEffects 0.1.0
+# GenoEffects
 
-## Release downloads
+Estimate marker effects and their uncertainty from individual genotypes and phenotypes, or from signed GWAS estimates with sampling standard errors. GenoEffects runs from a Linux shell. It can fit one method from a JSON request or take a study through estimation and export.
 
-- [Linux offline installer](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/GenoEffects-0.1.0-linux-x86_64-musl-cp312.zip)
-- [CPython 3.12 musllinux x86-64 wheel](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/genoeffects-0.1.0-cp312-cp312-musllinux_1_2_x86_64.whl)
-- [Corresponding third-party source and licences (237 MiB, for inspection or redistribution, optional for installation)](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/GenoEffects-0.1.0-third-party-sources.zip)
-- [SHA-256 checksums](SHA256SUMS.txt)
+**[Download the offline kit](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/GenoEffects-0.1.0-linux-x86_64-musl-cp312.zip)** · [Source installation](docs/BUILDING.md) · [Input formats](docs/INPUTS.md) · [Method catalogue](docs/TOOL_INDEX.md) · [Research report](docs/paper/MANUSCRIPT.md)
 
-These links target this tag's release assets when the maintainer makes them available. GitHub's automatic source archives are snapshots of the repository files. Choose the Linux offline installer or the wheel above to run GenoEffects.
+<picture>
+  <source media="(max-width: 640px)" srcset="docs/figures/fixed-interval-coverage-narrow.png">
+  <img src="docs/figures/fixed-interval-coverage.png" width="100%" alt="Coverage in ten simulated datasets. Posterior intervals cover about one quarter of fixed marker–trait projections. Pointwise Student intervals cover more than ninety per cent. Each dot represents one dataset.">
+</picture>
 
-GenoEffects estimates marker effects from genotype and phenotype tables or from signed association estimates with sampling standard errors. It includes effect estimation, transfer across environments, method-specific models, and workflows that save machine-readable results.
+*Fixed-design example.* Across ten seeds, the 5th–95th posterior percentiles covered 357 of 1,440 fixed marker–trait projections. Pointwise 90% Student intervals covered 1,363. The gap matters when deciding which interval to report for a fixed slope. [Counts by seed](docs/paper/SUPPLEMENTARY_COUNTS.tsv) · [Replay the experiment](tests/benchmarks/benchmark_projection_interval_coverage.py)
 
-## Source, paper and citation
+## Install on your Linux system
 
-Install the source edition in a CPython 3.12 virtual environment with `python -m pip install .`. The [build guide](docs/BUILDING.md) covers offline source installation, the native Linux wheel and the offline installer. The [file-level provenance table](docs/provenance/SOURCE_PROVENANCE.tsv) identifies matches and changes against earlier MIT releases. The [licence and provenance notes](docs/provenance/README.md) describe the scope of those comparisons and retained third-party rights.
+| System | Installation |
+| --- | --- |
+| x86-64 Linux, musl 1.2+, CPython 3.12 with `venv` | Download the **offline kit** above. It includes the core dependency wheels. An existing compatible environment can use the [native wheel](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/genoeffects-0.1.0-cp312-cp312-musllinux_1_2_x86_64.whl). |
+| Ubuntu or another glibc distribution | Follow the [source build guide](docs/BUILDING.md). The source edition was tested on Ubuntu 24.04 with CPython 3.12.3. The [operating guide](docs/OPERATING_REPORT.md) also gives an Alpine container route. |
 
-Read the [research manuscript](docs/paper/MANUSCRIPT.md) with its [supplementary counts](docs/paper/SUPPLEMENTARY_COUNTS.tsv). The version DOI reserved for GenoEffects 0.1.0 is [10.5281/zenodo.25054001](https://doi.org/10.5281/zenodo.25054001).
-
-
-The [operating and verification report](docs/OPERATING_REPORT.md) describes the tested installation routes, optional engines and interpretation of results. The [tool index](docs/TOOL_INDEX.md) lists inputs, outputs, platform availability and method attribution.
-
-## Install on Linux
-
-This edition requires x86-64 Linux, musl 1.2 or later, and CPython 3.12 with the venv module. The offline archive supplies the core Python dependency wheels. Extract the archive and run the following command from its directory.
+For the offline kit, compare the ZIP's SHA-256 with the [release checksums](SHA256SUMS.txt). Extract it into an empty directory, open a shell there and choose an unused installation path.
 
 ```sh
 sh install.sh "$HOME/.local/share/genoeffects-0.1.0"
@@ -32,44 +28,35 @@ GE="$HOME/.local/share/genoeffects-0.1.0/bin/genoeffects"
 "$GE" self-test --output installation-check.json
 ```
 
-Choose a new installation directory and a new filename for the self-test receipt. The self-test uses synthetic observations. It verifies payload integrity, fitted effects and posterior stages, workflow reuse, and how the pipeline reports incomplete results. The same wheel can be installed from the extracted archive into an existing compatible virtual environment.
+## From inputs to results
+
+Use a fresh working directory for the example below. The first command writes a small study with known inputs. The second checks the request. The third estimates the effects and writes the results.
 
 ```sh
-python -m pip install --no-index --find-links wheelhouse ./genoeffects-0.1.0-cp312-cp312-musllinux_1_2_x86_64.whl
+"$GE" example --profile core --directory example-study
+"$GE" effects --request example-study/scientific_minimal.json \
+  --steps posterior_value --validate
+"$GE" effects --request example-study/scientific_minimal.json \
+  --steps posterior_value -o example-results
 ```
 
-## Run an analysis
+Open `completion_receipt.json` in the output directory to see which stages completed. Inspect `pattern_results.tsv` for estimates and `output_index.json` for the file map. In a pipeline, `effects` returns 0 for completion, 2 for a partial scientific result, 1 for failure and 64 for invalid usage. [Commands and JSON examples](docs/CLI_WORKFLOWS.md)
 
-```sh
-"$GE" example --profile core --directory example-inputs
-"$GE" analyze --request example-inputs/scientific_minimal.json --output example-results
-"$GE" method --list
-"$GE" catalog --output method-catalog.json
-"$GE" effects --help
-"$GE" summary-effects --help
-```
+| Your input | Start with | What to specify |
+| --- | --- | --- |
+| Individual-level genotypes and traits | `effects` | Match sample IDs and declare genotype encoding and phenotype units. A carrier indicator and an allele count have different meanings. |
+| Signed single- or multi-trait GWAS estimates | `summary-effects` | Supply sampling standard errors, align the effect allele and name the traits. |
+| Proteomes, coding sequences or rooted gene trees | `orthogroups` | Supply species and sequence identifiers. Sequence search uses OrthoFinder, DIAMOND and MCL; existing trees support pair-level evidence. |
+| One analysis in a larger pipeline | `method --list` | Inspect an ID with `method ID --describe`; use `method ID --example` for its request format. |
 
-The method list contains 54 entries. Each method accepts `--example` to print its input format. To run one, write its example to a JSON file and supply that path to `--request`.
+The offline core uses NumPy, SciPy and threadpoolctl. Across two Alpine guests, all 54 registered methods ran their synthetic examples. Forty-eight ran with the core dependencies and six used separately installed R packages. Other routes, including `mashr` or FarmCPU, also call external software. The [tool index](docs/TOOL_INDEX.md) and [operating guide](docs/OPERATING_REPORT.md) identify these requirements.
 
-```sh
-"$GE" method matched_filter --example > request.json
-"$GE" method matched_filter --request request.json --output matched-filter-result
-```
+## Evidence, citation and support
 
-Use a new output directory for each analysis. Run `genoeffects --help` for the full command list. The GenoEffects wheel contains native first-party scientific modules, data-format examples and third-party notices. The fitted leaf calibration contains the parameters required for prediction.
+The report compares posterior means with an independent R `ashr` calculation, tests interval coverage against known targets and evaluates a frozen predictor at a separate rice site. In that field test the 17-marker model had a higher RMSE than the historical mean (44.094 vs 42.919 cm across 58 cultivar–year means). The [manuscript](docs/paper/MANUSCRIPT.md) gives the sampling units, baselines and uncertainty. [Supplementary data](docs/paper/SUPPLEMENTARY_COUNTS.tsv)
 
-The [input guide](docs/INPUTS.md) covers genotype representations and effect units. The [command-line guide](docs/CLI_WORKFLOWS.md) shows how to inspect and run registered methods.
+Cite **Yue Dong. GenoEffects, version 0.1.0 (2026)** and the methods fitted in your analysis. [Version DOI](https://doi.org/10.5281/zenodo.25054001) · [Citation file](CITATION.cff) · [Issues and installation help](https://github.com/YueDong0211/GenoEffects/issues)
 
-## Optional software
+Source is available under the [author’s licence](LICENSE). Redistribution and comparative benchmarking of the covered code or binaries require written permission. Earlier MIT components retain their grant, and third-party components retain their licences. [Source provenance](docs/provenance/README.md) · [Third-party notices](THIRD_PARTY_SOURCE.md) · [Optional upstream sources, 237 MiB](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/GenoEffects-0.1.0-third-party-sources.zip)
 
-The offline core uses NumPy, SciPy and threadpoolctl. The six method IDs `bayesian_causal_forest`, `bayesian_horseshoe`, `bayesian_mr_cause`, `bayesian_sparse`, `generalized_kinship` and `regulatory_network` require external R and their method-specific packages. The mash and FarmCPU routes also require R packages. Use `HAP_RSCRIPT` to select Rscript and supply `--r-library /absolute/path` before the command to select a separate R package library. The installed `runtime_r.lock.json` and `runtime_bayesian.lock.json` record versions, sources and checksums. Install the packages in that library on a compatible Linux system. Diagnostic `doctor --native` checks the mash profile. It does not test the other optional methods individually.
-
-Figure, PDF, spreadsheet, sequence and external-program routes can require additional Python packages or executables. Use the wheel metadata for supported extras and the command help for input requirements. Optional components require a local installation or a previously populated dependency cache when offline.
-
-## Citation and permissions
-
-The [third-party source companion](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/GenoEffects-0.1.0-third-party-sources.zip) supplies both Alpine GCC source snapshots, packaging recipes and patches for the runtime libraries embedded in the offline NumPy and SciPy wheels. It also preserves the upstream NumPy and SciPy sources and their component licences. The [third-party source notice](THIRD_PARTY_SOURCE.md) lists the versions, attribution and verification steps.
-
-For permission to redistribute the author’s binaries or to run or publish a comparative benchmark, contact [Yue Dong](mailto:yuedong02@outlook.com). The [licence for the original components](LICENSE) is available before installation.
-
-Cite GenoEffects version 0.1.0, Yue Dong, and the methods used. The [citation record](CITATION.cff) identifies this edition. The offline archive contains the full binary terms in `LICENSE` and third-party credits in `THIRD_PARTY_NOTICES.md`.
+[Project website](https://yuedong0211.github.io/ORYVIA-Workstation/#genoeffects) · [ORYVIA for Windows](https://github.com/YueDong0211/ORYVIA-Workstation)
