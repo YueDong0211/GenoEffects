@@ -5,7 +5,7 @@ backend-path = ["tools"]
 
 [project]
 name = "genoeffects"
-version = "0.1.0"
+version = "0.1.0.post1"
 description = "Genotype–phenotype association and marker-effect estimation"
 readme = "README.md"
 requires-python = "==3.12.*"

@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import tomllib
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,6 +56,9 @@ def assemble(output, compiled):
     modules = json.loads((BUILD/"modules.json").read_bytes())
     entries = {}
     manifest = json.loads((SRC/MANIFEST).read_bytes())
+    with (ROOT / "pyproject.toml").open("rb") as stream:
+        version = tomllib.load(stream)["project"]["version"]
+    distribution = f"genoeffects-{version}.dist-info/"
     routes = {CORE+x["source"] for x in json.loads((BUILD/"r-routes.json").read_bytes())}
     bridge_name = CORE+"genoeffects_r_native.so"
     if not interpreted:
@@ -87,6 +91,8 @@ def assemble(output, compiled):
         if interpreted:
             if name in (CORE+"LICENSE",DIST+"licenses/LICENSE"):
                 data = (ROOT/"LICENSE").read_bytes()
+            elif name == CORE+"CITATION.cff":
+                data = (ROOT/"CITATION.cff").read_bytes()
             elif name == CORE+"native_imports.json":
                 data = data.replace(b'.so"',b'.py"')
             elif name == DIST+"WHEEL":
@@ -115,15 +121,20 @@ def assemble(output, compiled):
     evidence_bytes = (ROOT / "docs" / evidence_path).read_bytes()
     entries[CORE + evidence_path] = evidence_bytes
     manifest["files"].append({"path": evidence_path, "bytes": len(evidence_bytes), "sha256": digest(evidence_bytes)})
+    manifest.update(source_version=version, package_version=version)
     entries[MANIFEST] = json.dumps(manifest,ensure_ascii=False,indent=2).encode()
+    metadata = entries[DIST + "METADATA"].replace(b"\nVersion: 0.1.0\n", f"\nVersion: {version}\n".encode(), 1)
+    entries[DIST + "METADATA"] = metadata
+    entries = {name.replace(DIST, distribution, 1) if name.startswith(DIST) else name: data
+               for name, data in entries.items()}
     records=io.StringIO()
     writer=csv.writer(records,lineterminator="\n")
     for name,data in sorted(entries.items()):
         h=base64.urlsafe_b64encode(hashlib.sha256(data).digest()).decode().rstrip("=")
         writer.writerow((name,"sha256="+h,len(data)))
-    writer.writerow((DIST+"RECORD","",""))
-    entries[DIST+"RECORD"]=records.getvalue().encode()
-    result=output/f"genoeffects-0.1.0-{tag}.whl"
+    writer.writerow((distribution+"RECORD","",""))
+    entries[distribution+"RECORD"]=records.getvalue().encode()
+    result=output/f"genoeffects-{version}-{tag}.whl"
     with tempfile.NamedTemporaryFile(dir=output, suffix=".tmp",delete=False) as handle:
         temp=Path(handle.name)
     try:

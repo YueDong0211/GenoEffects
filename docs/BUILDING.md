@@ -24,6 +24,8 @@ The `src/oryvia_science/` tree contains the 169 original Python compilation inpu
 
 ## Rebuild the native wheel
 
+The [source maintenance kit](../tools/maintenance/README.md) can be rebuilt with `python3.12 tools/build_maintenance_kit.py /path/to/empty/output`. It includes a portable source wheel and small utilities; x86-64 musl Linux users can reuse the dependency wheels in their original offline ZIP.
+
 To reproduce the published 0.1.0 digests, start with the [tagged source](https://github.com/YueDong0211/GenoEffects/releases/tag/v0.1.0). Subsequent source commits add a joint likelihood TSV and method evidence inside the installation. Use a commit ID when reporting a build from a later checkout.
 
 The released wheel targets CPython 3.12 using the musllinux 1.2 x86-64 ABI. The reference build used Cython 3.2.4, Zig 0.14.1, the 213 headers from Alpine `python3-dev-3.12.16-r0`, an R 4.5.1 interpreter and its public C headers. The 15 R headers that were used are included in [native/headers](../native/headers/R-4.5.1/PROVENANCE.json), with their original file notices and R release URLs. Each one matches the recorded upstream source after newline normalisation. The Alpine development APK has SHA-256 `4dc7d115755a4fe18a8e55f9ac8477b735dc3cf1a2cbc5121b70670d136dbad7`. Supply the Zig 0.14.1 executable and Rscript on PATH, or use `--zig` and `--rscript` with their full paths.
@@ -43,11 +45,11 @@ python "$project/tools/build_native.py" --headers "$work/python-headers" --work 
 
 The matching Alpine `python3` runtime package supplies one additional header, `pyconfig.h`, and has SHA-256 `4bd1bf5b980cdf906c04a507258cfae8b44b3070d82b7c4cbf77ef2552bbdb06`. The preparation script verifies both packages before extracting all 214 target headers.
 
-Use Python 3.11 or later for the native build scripts. A complete build from this source checkout recreated all 169 Python extensions and the R bridge. The entire native wheel matches the SHA-256 in [SHA256SUMS.txt](../SHA256SUMS.txt). The eight scientific R entry points and five setup or runtime R programs are readable in `src/oryvia_science/_core/`. Their 13 corresponding native loaders are in `native/r-loaders/`. [R route and source digests](../native/r-routes.json) · [Python source and extension digests](../native/modules.json)
+Use Python 3.11 or later for the native build scripts. A complete build from the v0.1.0 tag recreated all 169 Python extensions and the R bridge. The tagged native wheel matches the SHA-256 in [SHA256SUMS.txt](../SHA256SUMS.txt). The eight scientific R entry points and five setup or runtime R programs are readable in `src/oryvia_science/_core/`. Their 13 corresponding native loaders are in `native/r-loaders/`. [R route and source digests](../native/r-routes.json) · [Python source and extension digests](../native/modules.json)
 
 ## Rebuild the offline installer
 
-Place the four unmodified third-party wheels from the offline kit in a directory or fetch the same versions from PyPI. The [offline input manifest](../native/offline/inputs.json) records the exact filenames and SHA-256 digests, including the native wheel. From the build environment above, run the following command and compare the ZIP digest with the release checksum list.
+Use the v0.1.0 tag to reconstruct the archived installer. Place the four unmodified third-party wheels from the offline kit in a directory or fetch the same versions from PyPI. The [offline input manifest](../native/offline/inputs.json) records the exact filenames and SHA-256 digests, including the native wheel. From the build environment above, run the following command and compare the ZIP digest with the release checksum list.
 
 ```sh
 python "$project/tools/build_offline.py" \

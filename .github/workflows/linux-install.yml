@@ -63,6 +63,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Assemble the source maintenance kit
+        run: |
+          python tools/build_maintenance_kit.py "$RUNNER_TEMP/maintenance"
+          python -m zipfile -e "$RUNNER_TEMP/maintenance/GenoEffects-0.1.0.post1-maintenance.zip" "$RUNNER_TEMP/maintenance/kit"
       - name: Fetch and verify the published installer
         working-directory: ${{ runner.temp }}
         run: |
@@ -87,4 +94,19 @@ jobs:
               /study/ge/bin/genoeffects method observation_likelihood --request request.json -o result
               python /tools/export_observation_summary.py result/result.json --output summary.tsv
               python -c "import csv,math; row,=csv.DictReader(open(\"summary.tsv\"), delimiter=\"\t\"); assert row[\"observation_unit\"] == \"synthetic phenotype units\" and abs(float(row[\"log_likelihood\"]) + (2*math.log(2*math.pi)+math.log(2)+3)/2) < 1e-12"
+            '
+          docker run --rm --network none --user "$(id -u):$(id -g)" \
+            -v "$PWD/maintenance/kit:/maintenance:ro" \
+            -v "$PWD/GenoEffects-0.1.0-linux-x86_64-musl-cp312.zip:/base.zip:ro" \
+            -v "$PWD/study:/study" -w /study -e HOME=/study \
+            -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 "$image" sh -eu -c '
+              (cd /maintenance && sha256sum -c SHA256SUMS.txt)
+              python /maintenance/install.py /base.zip /study/maintenance-env
+              ge=/study/maintenance-env/bin/genoeffects
+              test "$("$ge" --version)" = "genoeffects 0.1.0.post1"
+              "$ge" method observation_likelihood --request request.json -o maintenance-fit
+              python /maintenance/export_observation_summary.py maintenance-fit/result.json --output maintenance-summary.tsv
+              cmp summary.tsv maintenance-summary.tsv
+              test -s maintenance-fit/likelihood_summary_*.tsv
+              python /maintenance/genoeffects-maintain.py --help
             '
