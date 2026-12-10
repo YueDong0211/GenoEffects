@@ -1,0 +1,55 @@
+method_id	dependency_profile	cli_exit	execution_status
+bayesian_causal_forest	external R	0	complete
+bayesian_gformula	core	0	complete
+bayesian_horseshoe	external R	0	complete
+bayesian_joint	core	0	complete
+bayesian_mr_cause	external R	0	complete
+bayesian_phylogeny	core	0	complete
+bayesian_selection	core	0	complete
+bayesian_sparse	external R	0	complete
+calibrated_prediction	core	0	complete
+carrier_comparison	core	0	complete
+categorical_association	core	0	complete
+causal_identification	core	0	complete
+coalescent_laplace	core	0	complete
+cohort_meta	core	0	complete
+conditional_joint	core	0	complete
+diffusion_validation	core	0	complete
+distribution_shift	core	0	complete
+domestication_simulation	core	0	complete
+environment_structure	core	0	complete
+fixed_graph_risk	core	0	complete
+functional_evidence	core	0	complete
+generalized_kinship	external R	0	complete
+gxe_mixed	core	0	complete
+hap_omnibus	core	0	complete
+honest_association	core	0	complete
+hypothesis_family	core	0	complete
+inference_diagnostics	core	0	complete
+list_risk	core	0	complete
+matched_filter	core	0	complete
+measurement_sensitivity	core	0	complete
+multiobjective_loss	core	0	complete
+multitrait_set	core	0	complete
+nested_stacking	core	0	complete
+observation_likelihood	core	0	complete
+ordinal_association	core	0	complete
+pair_identifiability	core	0	complete
+phenotype_graph	core	0	complete
+phenotype_validation	core	0	complete
+pipeline_validation	core	0	complete
+population_structure	core	0	complete
+posterior_check	core	0	complete
+posterior_value	core	0	complete
+ranking_sensitivity	core	0	complete
+regional_colocalization	core	0	complete
+regulatory_network	external R	0	complete
+response_geometry	core	0	complete
+response_similarity	core	0	complete
+robust_loss	core	0	complete
+sample_identity	core	0	complete
+sign_state_agreement	core	0	complete
+sparse_calibration	core	0	complete
+spectral_signal	core	0	complete
+stress_response	core	0	complete
+variant_set	core	0	complete

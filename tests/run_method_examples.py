@@ -15,6 +15,13 @@ R_METHODS = {
 }
 
 
+def has_data_row(path):
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        rows = csv.reader(stream, delimiter="\t")
+        header = next(rows, [])
+        return bool(header and any(header) and any(any(row) for row in rows))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cli", default="genoeffects")
@@ -42,7 +49,7 @@ def main():
             output = json.loads((dest / "result.json").read_bytes())
             status = output.get("execution_status") or output.get("status")
             tables = list(dest.rglob("*.tsv"))
-            if status != "complete" or not any(p.stat().st_size > 1 for p in tables):
+            if status != "complete" or not any(has_data_row(p) for p in tables):
                 raise SystemExit(f"{name} produced status {status!r} and {len(tables)} TSV files.")
             results.append({"method": name, "status": status, "tables": len(tables)})
     print(json.dumps({"suite": args.suite, "methods_completed": len(results), "results": results}, indent=2))

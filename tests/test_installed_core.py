@@ -1,6 +1,8 @@
 """Small synthetic regression tests for the installed source or native distribution."""
 from decimal import Decimal
+import csv
 import json
+import math
 import os
 from pathlib import Path
 import subprocess
@@ -28,6 +30,52 @@ def setUpModule():
 
 
 class InstalledCoreTests(unittest.TestCase):
+    def test_observation_likelihood_export(self):
+        import observation_likelihood as likelihood
+
+        payload = likelihood.example()
+        config = {"missingness_rationale": "Fixed missing index in this synthetic test"}
+        analysis = likelihood.analyze(payload, config)
+        row, = analysis["tables"]["likelihood_summary"]
+        expected = -(2 * math.log(2 * math.pi) + math.log(2) + 3) / 2
+        self.assertAlmostEqual(row["log_likelihood"], expected, places=12)
+        self.assertEqual((row["observed_n"], row["missing_n"], row["observation_unit"]),
+                         (2, 1, payload["unit"]))
+        self.assertNotIn("observations", analysis["tables"])
+        independent = likelihood.analyze(
+            {"rows": [{"state": "observed", "value": 0.1, "mean": 0.0, "sd": 1.0}], "unit": "cm"},
+            {"kind": "independent_observations", "independence_confirmed": True})
+        self.assertAlmostEqual(independent["tables"]["observations"][0]["log_contribution"],
+                               independent["tables"]["likelihood_summary"][0]["log_likelihood"])
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "result.json"
+            path.write_text(json.dumps({"analysis": analysis}), encoding="utf-8")
+            output = path.with_suffix(".tsv")
+            converter = Path(__file__).resolve().parents[1] / "tools/export_observation_summary.py"
+            command = [sys.executable, "-I", str(converter), str(path), "--output", str(output)]
+            subprocess.run(command, check=True, capture_output=True)
+            with output.open(encoding="utf-8", newline="") as stream:
+                exported, = csv.DictReader(stream, delimiter="\t")
+            self.assertEqual(float(exported["log_likelihood"]), row["log_likelihood"])
+            self.assertNotEqual(subprocess.run(command, capture_output=True).returncode, 0)
+
+    def test_quick_start_from_a_clean_study_directory(self):
+        with tempfile.TemporaryDirectory() as directory:
+            project = Path(directory)
+            program = [sys.executable, "-I", "-m", "oryvia_science"]
+            subprocess.run([*program, "example", "--profile", "core", "--directory", "example-study"],
+                           cwd=project, check=True, capture_output=True)
+            analysis = [*program, "effects", "--request", "example-study/scientific_minimal.json",
+                        "--steps", "posterior_value"]
+            subprocess.run([*analysis, "--validate"], cwd=project, check=True, capture_output=True)
+            subprocess.run([*analysis, "-o", "example-results"], cwd=project, check=True, capture_output=True)
+            output = project / "example-results"
+            receipt = json.loads((output / "completion_receipt.json").read_bytes())
+            self.assertEqual(receipt["analysis_status"], "complete")
+            self.assertTrue(json.loads((output / "output_index.json").read_bytes()))
+            with (output / "pattern_results.tsv").open(encoding="utf-8-sig") as stream:
+                self.assertGreater(sum(1 for line in stream if line.strip()), 1)
+
     def test_subnormal_tail_order_and_round_trip(self):
         result = normalize_gwas({"text":"marker_id,trait,beta,se,p_value\na,T,.2,.1,3.1e-324\nb,T,.2,.1,6.9e-324"})
         truth = [-Decimal("6.2e-324").log10(),-Decimal("6.9e-324").log10()]

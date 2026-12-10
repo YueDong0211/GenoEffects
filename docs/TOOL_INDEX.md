@@ -6,6 +6,8 @@ This English index describes the documented user interfaces of ORYVIA Workstatio
 
 Run `genoeffects --help` for the installed command list and `genoeffects method --list` for named analyses. The commands below use the displayed names, followed by any subcommand listed in the local help.
 
+For the 0.1.0 Linux edition, the [per-method execution table](validation/linux-methods-0.1.0.tsv) lists all 54 callable identifiers and their completed synthetic fits. The broader scientific catalogue includes nine workflow descriptions and eight historical method references in addition to those 54. An example in the core profile can be replayed with the standard Python dependencies. The six entries marked “external R” were fitted in a second installation with their R packages.
+
 | Command | Input | Output or action | Contribution or dependency |
 | --- | --- | --- | --- |
 | `gwas` | Individual genotypes, an optional variant map and, for association, phenotypes and covariates. | Marker effects and tests, axes and loadings, projected coordinates or signed LD. The stages are `scan`, `pca`, `project` and `ld`. | Project implementation of regression, mixed models, PCA and LD. The PLINK 2 backend requires its executable. |

@@ -216,6 +216,14 @@ def analyze(payload, config=None, outdir=None):
     result['summary'].update(counts)
     result['summary']['observed_n']=counts['exact_observed_n']+counts['truncated_n']
     result['summary']['informative_contribution_n']=n
+    result['observation_unit'] = payload['unit']
+    if kind == 'gaussian_observed':
+        # A correlated vector contributes one joint density, even when some
+        # coordinates are missing. Per-coordinate log densities do not add to it.
+        result['tables'] = {}
+    result['tables']['likelihood_summary'] = [
+        {'kind': kind, 'observation_unit': payload['unit'], **result['summary']}
+    ]
     result=result_document(result)
     result['receipt']={'numeric_input_tokens_retained_in_replay':True,'input_modified':False}
     if outdir is not None:

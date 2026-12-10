@@ -60,6 +60,9 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Fetch and verify the published installer
         working-directory: ${{ runner.temp }}
         run: |
@@ -75,9 +78,13 @@ jobs:
           docker pull "$image"
           mkdir study
           docker run --rm --network none --user "$(id -u):$(id -g)" \
-            -v "$PWD/kit:/kit:ro" -v "$PWD/study:/study" -w /study -e HOME=/study \
+            -v "$PWD/kit:/kit:ro" -v "$PWD/study:/study" -v "$GITHUB_WORKSPACE/tools:/tools:ro" -w /study -e HOME=/study \
             -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 "$image" sh -eu -c '
               sh /kit/install.sh /study/ge
               /study/ge/bin/genoeffects self-test --output /study/receipt.json
               python -c "import json; assert json.load(open(\"/study/receipt.json\"))[\"status\"] == \"PASS\""
+              /study/ge/bin/genoeffects method observation_likelihood --example > request.json
+              /study/ge/bin/genoeffects method observation_likelihood --request request.json -o result
+              python /tools/export_observation_summary.py result/result.json --output summary.tsv
+              python -c "import csv,math; row,=csv.DictReader(open(\"summary.tsv\"), delimiter=\"\t\"); assert row[\"observation_unit\"] == \"synthetic phenotype units\" and abs(float(row[\"log_likelihood\"]) + (2*math.log(2*math.pi)+math.log(2)+3)/2) < 1e-12"
             '
