@@ -1,0 +1,24 @@
+name: Report a problem
+description: Report a reproducible installation, calculation or documentation problem.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Software version and platform
+      placeholder: Version, operating system and installation route
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the command or menu path and a small synthetic example when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed results
+      description: Include the first relevant error. For a numerical difference, identify the units and reference value.
+    validations:
+      required: true
