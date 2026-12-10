@@ -1,0 +1,1 @@
+The offline installation ZIP includes the full input guide at this path. In the source repository, read the [canonical guide to genotype, phenotype and summary-statistic inputs](../../../docs/INPUTS.md).

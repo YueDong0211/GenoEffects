@@ -1,5 +1,7 @@
 # Build and verify GenoEffects 0.1.0
 
+To reproduce the archived wheel or ZIP byte for byte, check out the [v0.1.0 release tag](https://github.com/YueDong0211/GenoEffects/tree/v0.1.0). The default development branch includes later fixes and a [maintenance helper](MAINTENANCE.md). Rebuilding that branch includes those changes.
+
 ## Install the Python source edition
 
 Use CPython 3.12 and a fresh virtual environment. From a shell with the checkout as the working directory, run the following. Record its absolute path before moving to your usual analysis directory.

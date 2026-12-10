@@ -28,6 +28,8 @@ GE="$HOME/.local/share/genoeffects-0.1.0/bin/genoeffects"
 "$GE" self-test --output installation-check.json
 ```
 
+**Maintenance.** The [cleanup and uninstall guide](docs/MAINTENANCE.md) includes one-command removal for the package, its identified cache, or a verified dedicated environment.
+
 ## From inputs to results
 
 Use a fresh working directory for the example below. The first command writes a small study with known inputs. The second checks the request. The third estimates the effects and writes the results.

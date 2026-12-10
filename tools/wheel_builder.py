@@ -94,6 +94,8 @@ def assemble(output, compiled):
             elif name == DIST+"METADATA":
                 data = data.replace(b"Native Linux toolkit",b"Python source toolkit")
         entries[name] = data
+    maintenance = (SRC / PACKAGE / "maintenance.py").read_bytes()
+    entries[PACKAGE+"maintenance.py"] = maintenance
     for group,prefix in (("files",CORE),("frontend_files",PACKAGE)):
         group_entries=[]
         for original in manifest[group]:
@@ -103,6 +105,8 @@ def assemble(output, compiled):
             if n not in entries: continue
             member = entries[n]
             group_entries.append({"path":n.removeprefix(prefix),"bytes":len(member),"sha256":digest(member)})
+        if group == "frontend_files":
+            group_entries.append({"path":"maintenance.py","bytes":len(maintenance),"sha256":digest(maintenance)})
         manifest[group] = group_entries
     if interpreted:
         manifest["documentation_projection"] = "python_source"

@@ -16,14 +16,13 @@ import json
 import contextlib
 import hashlib
 import os
+import re
 import shutil
 import tempfile
-import time
 import uuid
 from pathlib import Path
 
 RUN_PREFIX = 'run-'
-STALE_WITHOUT_OWNER_SECONDS = 24 * 3600   # a folder whose owner record is unreadable is removed after this age
 TEMP_VARIABLES = ('TMPDIR', 'TEMP', 'TMP')
 
 
@@ -201,15 +200,19 @@ def run_folders(state):
     root = scratch_root(state)
     if not root.is_dir():
         return []
-    return sorted(path for path in root.iterdir() if path.is_dir() and path.name.startswith(RUN_PREFIX))
+    if root.is_symlink() or os.path.ismount(root):
+        raise ValueError(f'Linked or mounted temporary directory: {root}')
+    return sorted(path for path in root.iterdir() if not path.is_symlink() and path.is_dir()
+                  and re.fullmatch(r'run-[1-9][0-9]{0,9}-[0-9a-f]{8}', path.name))
 
 
 def is_stale(folder, now=None):
+    if folder.is_symlink() or (folder / 'owner.json').is_symlink() or os.path.ismount(folder):
+        return False
     owner = _owner(folder)
-    if owner is not None:
-        return not pid_alive(owner.get('pid'))
-    now = time.time() if now is None else now
-    return now - folder.stat().st_mtime > STALE_WITHOUT_OWNER_SECONDS
+    pid = owner.get('pid') if isinstance(owner, dict) else None
+    return bool(type(pid) is int and 0 < pid < 2**31 and owner.get('command')
+                and re.fullmatch(rf'run-{pid}-[0-9a-f]{{8}}', folder.name) and not pid_alive(pid))
 
 
 def sweep(state):
@@ -217,7 +220,17 @@ def sweep(state):
     removed = []
     for folder in run_folders(state):
         if is_stale(folder):
-            shutil.rmtree(folder, ignore_errors=True)
+            # Mounted child directories are not scratch owned by this process.
+            from oryvia_science.maintenance import linux_mounts
+            if any(p.is_relative_to(folder) for p in linux_mounts()) or any(
+                os.path.ismount(Path(parent) / child)
+                for parent, directories, _ in os.walk(folder) for child in directories
+            ):
+                continue
+            try:
+                shutil.rmtree(folder)
+            except FileNotFoundError:
+                continue
             removed.append(folder)
     return removed
 

@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import copy
+import contextlib
 import hashlib
 import importlib.util
 import json
@@ -605,9 +606,19 @@ def main(argv=None):
         return 0
     if args.command == 'clean':
         return _clean(args)
-    # One run folder for the command: temporary files of the command and of its children land in it, and it is removed at the end.
-    with _runscope().Scope(_outside_package(args.state_dir), args.command):
-        return _dispatch(args, program)
+    from .maintenance import checked_path, directory_lock
+    try:
+        state = checked_path(args.state_dir)
+        _outside_package(state)
+        state.mkdir(parents=True, exist_ok=True)
+        checked_path(state / 'tmp')
+        virtual = (directory_lock(Path(sys.prefix), exclusive=False) if sys.prefix != sys.base_prefix
+                   else contextlib.nullcontext())
+        with virtual, directory_lock(state, exclusive=False), _runscope().Scope(state, args.command):
+            return _dispatch(args, program)
+    except (OSError, ValueError) as exc:
+        print(f'{program}: {exc}', file=sys.stderr)
+        return 1
 
 
 def _runscope():
@@ -617,30 +628,16 @@ def _runscope():
 
 
 def _clean(args):
-    """List the caches and the leftovers of killed runs with their sizes; delete them only with --yes. Results are not here."""
-    runscope = _runscope()
+    from .maintenance import maintain
     parser = UsageArgumentParser(prog='genoeffects clean')
     parser.add_argument('--yes', action='store_true', help='delete the leftovers and the cache listed (default: list only)')
     options = parser.parse_args(args.arguments)
-    state = _outside_package(args.state_dir)
-    rows = runscope.leftovers(state)
-    if not rows:
-        print(f'nothing to clean in {state}')
-        return 0
-    for row in rows:
-        owner = f"  (command {row['command']})" if row.get('command') else ''
-        print(f"{row['kind']:<9} {row['bytes']:>16,} bytes  {row['path']}{owner}")
-    print(f"total {sum(row['bytes'] for row in rows):,} bytes in {state}")
-    if not options.yes:
-        print('nothing was deleted; run again with --yes to delete the leftovers and the cache')
-        return 0
-    removed = 0
-    for row in rows:
-        if row['kind'] in ('leftover', 'cache'):
-            shutil.rmtree(row['path'], ignore_errors=True)
-            removed += row['bytes']
-    print(f'deleted {removed:,} bytes; results are not part of the state folder and were not touched')
-    return 0
+    try:
+        _outside_package(args.state_dir)
+        return maintain('clean', args.state_dir, None, options.yes, apply_option='--yes')
+    except (OSError, ValueError) as exc:
+        print(f'genoeffects clean: {exc}', file=sys.stderr)
+        return 1
 
 
 # Stage helps answered in this process: a help needs the stage's own module, not the numerical packages, and a second
