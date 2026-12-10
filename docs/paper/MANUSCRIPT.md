@@ -76,7 +76,7 @@ Tail matching reduced wrong signs at 10 residual degrees of freedom while reduci
 | Central 90% EB interval, uniform mixture-weight prior and unadjusted SE | 136/288 (47.22%) | 601/1,152 (52.17%) |
 | Pointwise 90% Student interval for the unshrunk slope | 272/288 (94.44%) | 1,091/1,152 (94.70%) |
 
-Both product source entry points gave the same counts for every seed and setting. There were ten independent datasets. The denominator of 1,440 marker–trait rows counts correlated projections across those datasets. The closed interval between the 5th and 95th posterior quantiles contains at least 90% of the fitted posterior mass. A point mass at zero can put more probability inside those endpoints. In repeated samples, the interval covered roughly one quarter of these fixed-design targets. Conversely, a high marginal hit rate does not establish that a group of intervals covers all its targets together.
+Both product source entry points gave the same counts for every seed and setting. There were ten independent datasets. The denominator of 1,440 marker–trait rows counts correlated projections across those datasets. The default interval runs from the 5th to the 95th posterior percentile. A point mass at zero can put more than 90% of the fitted posterior mass between those endpoints. The interval covered roughly one quarter of the fixed-design targets. Covering all the effects in a family is a separate event.
 
 | Simulated conditional mean on observed rice dosages | All estimable contrasts covered by pointwise intervals | All estimable contrasts covered by simultaneous intervals | Exact 95% interval for simultaneous coverage |
 | --- | ---: | ---: | ---: |
@@ -97,7 +97,14 @@ The fixed-design comparison used the 2026.12.10.5 Workstation source and GenoEff
 
 The Windows 2026.12.10.6 installer was tested using a standard current-user installation on Windows Server 2022. The installed GLM returned 1,200 marker–trait rows from the packaged two-trait example. The local service preserved imported P values and missing standard errors. Edge rendered the method catalogue, which contained 101 entries, 84 callable. In a separate Windows installation, external R 4.5.2 and `mashr` 0.2.79 fitted 48 marker–trait combinations using supplied error covariance. Those runs tested different optional-dependency configurations.
 
-The GenoEffects 0.1.0 wheel and offline kit were tested on x86-64 musl Linux with CPython 3.12. Across two offline Alpine 3.22 guests, all 54 named methods completed their own synthetic example and exported tables. Forty-eight ran with the core dependencies. Six required external R 4.5.0 and the relevant packages. The six optional fits used horseshoe, GHS, MCMCglmm, susieR, bcf and CAUSE, which retain their developers’ method and implementation credits. A hosted Ubuntu 24.04 system repeated the 48 core fits inside Alpine. A separate installation used the offline kit in an unprivileged container with networking disabled. Completing a bundled example establishes that the documented path runs. The calibration and field comparisons cover the endpoints and datasets specified above.
+Two fresh GitHub-hosted Windows Server 2022 Datacenter x64 machines (OS build 10.0.20348, runner image 20261129.381.1) tested the 2026.12.10.7 installer. Each run stopped the service between starts and verified two distinct service instances. Both rendered the English method catalogue in Edge (101 entries, 84 callable) and exported the two-trait GLM. For a two-row import, both retained P values of 0.80 and 0.03, returned Benjamini–Hochberg adjusted values of 0.80 and 0.06, and plotted the original P values in the QQ PDF. An external R 4.5.2 installation with `mashr` 0.2.79 produced byte-for-byte identical output for the same 48 marker–trait combinations in the two Windows releases.
+
+| Hosted run ID | Installation and dependency check | Verified service starts | GLM rows |
+| --- | --- | ---: | ---: |
+| 48565419929 | Standard current-user setup, two installed runtime files verified | 2 | 1,200 |
+| 48565426672 | Offline setup rejected an empty cache (exit 7), then accepted the original NumPy wheel in the adjacent `wheel-cache` directory | 2 | 1,200 |
+
+The GenoEffects 0.1.0 wheel and offline kit were tested on x86-64 musl Linux with CPython 3.12. Across two offline Alpine 3.22 guests, all 54 named methods completed their own synthetic example and exported tables. Forty-eight ran with the core dependencies. Six required external R 4.5.0 and the relevant packages. The six optional fits used horseshoe, GHS, MCMCglmm, susieR, bcf and CAUSE, which retain their developers’ method and implementation credits. A hosted Ubuntu 24.04 system repeated the 48 core fits inside Alpine. A separate installation used the offline kit in an unprivileged container with networking disabled. The Python source edition also installed from a clean snapshot into a virtual environment on Ubuntu 24.04 with glibc 2.39 and CPython 3.12.3. Four installed-package regression tests passed, including an independent check of the ordering of two subnormal P values. A fresh analysis produced output and the matched-filter example wrote its result table. Completing a bundled example establishes that the documented path runs. The calibration and field comparisons cover the endpoints and datasets specified above.
 
 ## Discussion
 
@@ -124,5 +131,6 @@ To check the installed GenoEffects program, run `genoeffects doctor --verify-pay
 | Tested artefact | SHA-256 |
 | --- | --- |
 | ORYVIA Workstation 2026.12.10.6, Windows x64 Setup | `d27b65311df295b0d13ee048a91f88baa96713b3fe4bb91f477a598f833ad633` |
+| ORYVIA Workstation 2026.12.10.7, Windows x64 Setup | `0260745330a8a0f28abe227f0c202a133131607db9c65b48a813ba998b59011a` |
 | GenoEffects 0.1.0, CPython 3.12 musllinux x86-64 wheel | `36d2cf91ce341da1066ce26553f845aec3e556212fcbff978c0edee862dcf1a5` |
 | GenoEffects 0.1.0, offline musl x86-64 kit | `0b51e0b4788a068fbba59e99240246080e0369777cd196cb534f64d82d56284b` |
