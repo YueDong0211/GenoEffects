@@ -93,19 +93,33 @@ def main():
     reference = next(p for p in (root / "publication/SUPPLEMENTARY_COUNTS.tsv",
                                  root / "docs/paper/SUPPLEMENTARY_COUNTS.tsv") if p.is_file())
     with reference.open(encoding="utf-8-sig", newline="") as stream:
-        expected = {(r["setting"], int(r["replicate_or_seed"]), r["measure"]): int(r["value"])
-                    for r in csv.DictReader(stream, delimiter="\t") if r["experiment"] == "fixed_projection"}
+        expected = {}
+        for row in csv.DictReader(stream, delimiter="\t"):
+            if row["experiment"] != "fixed_projection":
+                continue
+            key = row["setting"], int(row["replicate_or_seed"]), row["measure"]
+            if key in expected:
+                raise ValueError(f"Duplicate projection reference in {reference.name}: {key}")
+            expected[key] = int(row["value"])
     observed = {}
+    totals = {}
+    seed_rows = []
     for setting in ("current_default", "historical_settings"):
+        totals[setting] = {}
         for i, seed in enumerate(SEEDS):
-            panel = setting + ("_original" if i < 2 else "_additional")
-            for measure, value in evaluate(engine, seed, setting == "historical_settings").items():
-                observed[panel, seed, measure] = value
+            panel = "original" if i < 2 else "additional"
+            counts = evaluate(engine, seed, setting == "historical_settings")
+            seed_rows.append({"setting": setting, "panel": panel, "seed": seed, **counts})
+            panel_counts = totals[setting].setdefault(panel, {})
+            for measure, value in counts.items():
+                observed[setting + "_" + panel, seed, measure] = value
+                panel_counts[measure] = panel_counts.get(measure, 0) + value
     if observed != expected:
         diffs = [(k, expected.get(k), observed.get(k)) for k in sorted(expected.keys() | observed.keys())
                  if expected.get(k) != observed.get(k)]
         raise SystemExit(f"Projection counts differ from the research supplement: {diffs}")
-    print(json.dumps({"seeds": len(SEEDS), "settings": 2, "verified_counts": len(observed)}))
+    print(json.dumps({"seeds": len(SEEDS), "settings": len(totals), "verified_counts": len(observed),
+                      "totals": totals, "seed_rows": seed_rows}, indent=2))
 
 
 if __name__ == "__main__":

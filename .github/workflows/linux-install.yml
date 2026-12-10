@@ -1,0 +1,83 @@
+name: Linux installation and scientific checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/**'
+      - 'native/**'
+      - 'tools/**'
+      - 'tests/**'
+      - 'pyproject.toml'
+      - 'docs/paper/SUPPLEMENTARY_COUNTS.tsv'
+      - '.github/workflows/linux-install.yml'
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'native/**'
+      - 'tools/**'
+      - 'tests/**'
+      - 'pyproject.toml'
+      - 'docs/paper/SUPPLEMENTARY_COUNTS.tsv'
+      - '.github/workflows/linux-install.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  PYTHONDONTWRITEBYTECODE: "1"
+  PIP_NO_CACHE_DIR: "1"
+
+jobs:
+  source:
+    name: Ubuntu source and simulation replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install source into a fresh environment
+        run: |
+          python -m venv "$RUNNER_TEMP/env"
+          "$RUNNER_TEMP/env/bin/python" -m pip install .
+          echo "$RUNNER_TEMP/env/bin" >> "$GITHUB_PATH"
+      - name: Run installed regressions and 48 method examples
+        working-directory: ${{ runner.temp }}
+        run: |
+          python -m unittest discover -s "$GITHUB_WORKSPACE/tests" -v
+          python "$GITHUB_WORKSPACE/tests/run_method_examples.py"
+      - name: Recompute both panels and verify 80 published counts
+        run: python tests/benchmarks/benchmark_projection_interval_coverage.py
+  offline:
+    name: Released offline kit on Alpine
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Fetch and verify the published installer
+        working-directory: ${{ runner.temp }}
+        run: |
+          archive='GenoEffects-0.1.0-linux-x86_64-musl-cp312.zip'
+          curl --fail --location --retry 3 --silent --show-error \
+            "https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/$archive" -o "$archive"
+          echo "0b51e0b4788a068fbba59e99240246080e0369777cd196cb534f64d82d56284b  $archive" | sha256sum --check -
+          python3 -m zipfile -e "$archive" kit
+      - name: Install and fit without network access as an unprivileged user
+        working-directory: ${{ runner.temp }}
+        run: |
+          image='python:3.12-alpine3.22@sha256:a190708a2dec1bd18b1decb539f8e8f5407abaa9bf39cacda583f7f8c11db322'
+          docker pull "$image"
+          mkdir study
+          docker run --rm --network none --user "$(id -u):$(id -g)" \
+            -v "$PWD/kit:/kit:ro" -v "$PWD/study:/study" -w /study -e HOME=/study \
+            -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 "$image" sh -eu -c '
+              sh /kit/install.sh /study/ge
+              /study/ge/bin/genoeffects self-test --output /study/receipt.json
+              python -c "import json; assert json.load(open(\"/study/receipt.json\"))[\"status\"] == \"PASS\""
+            '
