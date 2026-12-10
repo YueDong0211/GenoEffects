@@ -1,0 +1,80 @@
+[
+  {
+    "index": 1,
+    "source": "bayesian_adapter.R",
+    "source_sha256": "0e3cfea36e6ab8173b9941b074d8e9467d98a704d618f32b60a9602a5824296a",
+    "loader_sha256": "97afb97e0b4309de2b2cb51366bf94461528723ed1162f6d9385f728646e32a0"
+  },
+  {
+    "index": 2,
+    "source": "bayesian_horseshoe.R",
+    "source_sha256": "94d09b38241bc45eedfb6db8c88cf28fa029e6d659ff0fc50f7bbd0737583947",
+    "loader_sha256": "255eb60014f2c21185d573a1848c95b0c6d0fea04f5c9814351a0922fd69b8b5"
+  },
+  {
+    "index": 3,
+    "source": "cause_adapter.R",
+    "source_sha256": "3025b5c1ea8e1c6966ccc5d2c8404cec43a10a49ee0f4ffe8b524b54bad91ff6",
+    "loader_sha256": "c849b6489bf6e012cd662b56b8fc267436ed14d01a04641243d7012264b23e1f"
+  },
+  {
+    "index": 4,
+    "source": "ensure_r_dependencies.R",
+    "source_sha256": "29b732d77332ac2d5123e0cf4025111729541639172b04d75998e264088af55e",
+    "loader_sha256": "d0d5f756931c9c3edb6f0d5dcd92625b9b5855e2b1d5bdd9c13f229917b2974b"
+  },
+  {
+    "index": 5,
+    "source": "examples/regional-susie/regional_susie.R",
+    "source_sha256": "bf39bf085f28650b48bdb0aa8207c9fe7c0cde949caba66abe33b4148e72226d",
+    "loader_sha256": "5c85ceb3786c4a60e05c600fa91b332c9fbea7fd942e8cd82e360cad0202c808"
+  },
+  {
+    "index": 6,
+    "source": "generalized_kinship.R",
+    "source_sha256": "41b363508087fa61639b52233425161dcfc7b4003da836b085297a91292b74d9",
+    "loader_sha256": "71cfdb259c2505952f41726586bc47a85e3a6093b09e6fb6a85c9134d565455f"
+  },
+  {
+    "index": 7,
+    "source": "gwas_farmcpu.R",
+    "source_sha256": "cbb2ab5680a8edd25d929d5de0914c70415ac6df82d6f228ab90f9a2379c3844",
+    "loader_sha256": "6b89e38b8381510363fe353cb1cab7ba35c54fd15fa0ead9f7114067370d1094"
+  },
+  {
+    "index": 8,
+    "source": "mash_adapter.R",
+    "source_sha256": "c23085233367c620dd99b051e8e198e13de678cde94de4de5e54b5052736864c",
+    "loader_sha256": "5ea287c86d948c62730955c89c3845453f89672cd7aac16d4fc76743a710a55e"
+  },
+  {
+    "index": 9,
+    "source": "r_runtime.R",
+    "source_sha256": "2ad47b28e0da7999123f26bbdbcf578e6bc38ae62623ff1b5af4a220a147d1bc",
+    "loader_sha256": "4450762fbc0cc1f70da5dfc430fa54c6cd72abffb85cb19363f4f0a7a2884f41"
+  },
+  {
+    "index": 10,
+    "source": "regulatory_network.R",
+    "source_sha256": "097004d811ede741f8b2abc6c00c2b153cfd876712a2602c4e3d338091ec4114",
+    "loader_sha256": "a52f2be41c0fbbd1e22d2a8e4e9170c1c38e747cf9dcb74658b17be063db3738"
+  },
+  {
+    "index": 11,
+    "source": "setup_bayesian.R",
+    "source_sha256": "d6815d574f7785ab590865e058fff3531b046ab1bfa827d766516286ac6bc4b1",
+    "loader_sha256": "1fbbc76acfe092dcd7ef41abc641c85db484a00a9f7ac39b2a66d1d357b7bf96"
+  },
+  {
+    "index": 12,
+    "source": "setup_cause.R",
+    "source_sha256": "761145b63a5298ac683e2e07f76c174d1f7fe63d60caeb984d91a3c43abb38e4",
+    "loader_sha256": "e086a1d32b50128aa15de39556b1d951d02899e50f773d7777204126d850e38d"
+  },
+  {
+    "index": 13,
+    "source": "setup_r_locked.R",
+    "source_sha256": "6dd0c1c3ec77a8614008bf05b47bd805818a0af5adb16c806d96333af634f893",
+    "loader_sha256": "5bf3a9ecf4042b1e8942cb28741aae6b0a5091e91b35c27c3222ccfeace4cfcb"
+  }
+]

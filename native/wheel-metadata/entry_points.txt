@@ -1,0 +1,3 @@
+[console_scripts]
+genoeffects = oryvia_science.cli:main
+oryvia-science = oryvia_science.cli:main

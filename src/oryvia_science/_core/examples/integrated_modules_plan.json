@@ -1,0 +1,9 @@
+{
+  "module": "analysis_plan",
+  "name": "Synthetic GxE and multiobjective evaluation",
+  "synthetic": true,
+  "stage_requests": [
+    {"id": "environment_interaction", "request_file": "gxe_mixed.json"},
+    {"id": "loss_evaluation", "request_file": "multiobjective_loss.json"}
+  ]
+}

@@ -1,0 +1,8 @@
+# Historical source and third-party rights
+
+The [source provenance table](SOURCE_PROVENANCE.tsv) compares each Python, R and shell source file in this checkout to the 20 complete ORYVIA workstation releases in the DataCite version series examined through v2026.10.23.1. The [release list](historical-releases.json) records each version DOI, Git commit and top-level MIT licence digest. The subsequent [October launcher deposit](https://doi.org/10.5281/zenodo.23634679) contains a separate launcher. The [DataCite concept record](https://doi.org/10.5281/zenodo.23429902) identifies this version history.
+
+An exact file match identifies the bytes covered by the earlier grant. A changed file at the same path can contain earlier MIT material together with later changes. Its row gives digests for both versions. A new path or a missing complete-file match leaves earlier rights to any inherited or renamed material intact. The comparison does not establish authorship of individual lines. Where more than one historical version matches, one corresponding version is shown. [Earlier ORYVIA MIT licence](../../src/oryvia_science/_core/LICENSES/ORYVIA_previous_MIT.txt) · [Terms for the current edition](../../LICENSE)
+
+The five Nature Skills Python files carry Apache-2.0. Their original paths and SHA-256 are in the [upstream utility provenance](../../src/oryvia_science/_core/publication_support/PROVENANCE.json). Noto font files retain the SIL Open Font License. The native build process uses Cython, Zig, musl and the [R 4.5.1 public headers](../../native/headers/R-4.5.1/PROVENANCE.json) under their upstream terms. [Bundled component notices](../../src/oryvia_science/_core/THIRD_PARTY_NOTICES.md) · [Offline dependencies](../../THIRD_PARTY_SOURCE.md)
+

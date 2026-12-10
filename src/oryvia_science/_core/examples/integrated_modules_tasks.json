@@ -1,0 +1,6 @@
+{
+  "tasks": [
+    {"task_id": "composed_modules", "request": "integrated_modules_plan.json"},
+    {"task_id": "gxe_only", "request": "gxe_mixed.json"}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "method_id": "functional_evidence",
+  "payload": {
+    "candidate_genes": [
+      "SIM_G01",
+      "SIM_G02",
+      "SIM_G03"
+    ],
+    "background_genes": [
+      "SIM_G01",
+      "SIM_G02",
+      "SIM_G03",
+      "SIM_G04",
+      "SIM_G05",
+      "SIM_G06",
+      "SIM_G07",
+      "SIM_G08",
+      "SIM_G09",
+      "SIM_G10"
+    ],
+    "background_provenance": {
+      "source": "ORYVIA synthetic example",
+      "selection_rule": "All ten synthetic genes were eligible for candidate selection."
+    },
+    "annotation_metadata": {
+      "species": "Oryza sativa",
+      "taxon_id": 4530,
+      "entity_type": "gene",
+      "id_namespace": "synthetic_gene",
+      "source": "Synthetic illustration; no database memberships",
+      "version": "1",
+      "ontology": "custom",
+      "propagation": "as_supplied"
+    },
+    "gene_sets": [
+      {
+        "term_id": "SIM_SET_A",
+        "term_name": "Synthetic set A",
+        "genes": [
+          "SIM_G01",
+          "SIM_G02",
+          "SIM_G04",
+          "SIM_G05"
+        ]
+      },
+      {
+        "term_id": "SIM_SET_B",
+        "term_name": "Synthetic set B",
+        "genes": [
+          "SIM_G06",
+          "SIM_G07"
+        ]
+      },
+      {
+        "term_id": "SIM_SET_C",
+        "term_name": "Synthetic set C",
+        "genes": [
+          "SIM_G03",
+          "SIM_G08",
+          "SIM_G09",
+          "SIM_G10"
+        ]
+      }
+    ],
+    "candidate_provenance": {
+      "source": "ORYVIA synthetic example",
+      "selection_rule": "The first three synthetic identifiers form the candidate set for illustration."
+    }
+  },
+  "config": {
+    "alpha": 0.05,
+    "adjustment": "BH",
+    "background_scope": "tested",
+    "ambiguous_mapping": "exclude",
+    "min_term_size": 1
+  },
+  "synthetic": true
+}

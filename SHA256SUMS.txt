@@ -1,0 +1,3 @@
+36d2cf91ce341da1066ce26553f845aec3e556212fcbff978c0edee862dcf1a5  genoeffects-0.1.0-cp312-cp312-musllinux_1_2_x86_64.whl
+0b51e0b4788a068fbba59e99240246080e0369777cd196cb534f64d82d56284b  GenoEffects-0.1.0-linux-x86_64-musl-cp312.zip
+06118269012e8def92d0798f91cd4c99709a4f979c87d10ace90d8d99efbe3d2  GenoEffects-0.1.0-third-party-sources.zip

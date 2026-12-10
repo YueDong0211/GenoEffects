@@ -1,0 +1,106 @@
+{
+  "module": "method_library",
+  "request": {
+    "method_id": "fixed_graph_risk",
+    "synthetic": true,
+    "payload": {
+      "values": [
+        [
+          0.1,
+          0.15,
+          0.12,
+          0.08
+        ],
+        [
+          0.2,
+          -0.1,
+          0.1,
+          -0.2
+        ]
+      ],
+      "profile_ids": [
+        "synthetic_profile_A",
+        "synthetic_profile_B"
+      ],
+      "node_ids": [
+        "n1",
+        "n2",
+        "n3",
+        "n4"
+      ],
+      "measurement_semantics": "raw_unbiased_measurements",
+      "adjacency": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "graph_kind": "unsigned",
+      "sampling_covariance": [
+        [
+          0.01,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.01,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.01,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.01
+        ]
+      ],
+      "covariance_status": "known",
+      "covariance_source": "Known noise model in this synthetic example",
+      "graph_source": "Prespecified synthetic path",
+      "value_unit": "synthetic signal unit",
+      "assumptions": {
+        "external_fixed_graph_confirmed": true,
+        "zero_mean_measurement_error_confirmed": true,
+        "unbiased_measurement_confirmed": true,
+        "commensurate_units_confirmed": true,
+        "candidate_family_prespecified_confirmed": true,
+        "known_sampling_covariance_confirmed": true
+      },
+      "provenance": {
+        "kind": "synthetic",
+        "private_study_data": false
+      }
+    },
+    "config": {
+      "mode": "default"
+    }
+  }
+}

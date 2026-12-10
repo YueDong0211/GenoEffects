@@ -1,0 +1,45 @@
+{
+  "schema": "oryvia.research_task.v1",
+  "module": "method_library",
+  "request": {
+    "method_id": "observation_likelihood",
+    "synthetic": true,
+    "payload": {
+      "values": [
+        1.0,
+        null,
+        2.0
+      ],
+      "mean": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "covariance": [
+        [
+          1.0,
+          0.5,
+          0.0
+        ],
+        [
+          0.5,
+          1.0,
+          0.3
+        ],
+        [
+          0.0,
+          0.3,
+          2.0
+        ]
+      ],
+      "unit": "synthetic phenotype units",
+      "provenance": {
+        "synthetic": true
+      }
+    },
+    "config": {
+      "kind": "gaussian_observed",
+      "missingness_rationale": "Synthetic fixed mask for the bundled example; replace with the actual study rationale."
+    }
+  }
+}

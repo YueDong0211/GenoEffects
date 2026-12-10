@@ -1,0 +1,66 @@
+{
+  "module": "effect_pipeline",
+  "synthetic": true,
+  "files": [
+    {
+      "role": "phenotype",
+      "name": "phenotype.tsv",
+      "text": "sample_id\ttrait_lower\ttrait_higher\nS001\t-1.4118964204410567\t1.1318951683949448\nS002\t-0.24602986429568852\t2.212872685612668\nS003\t-0.44420061574812575\t1.289942693435344\nS004\t-0.7565436727890958\t0.9461370481721069\nS005\t0.29145269648138233\t0.22142057307188492\nS006\t-2.0938204373683553\t1.0130629916020668\nS007\t-1.6005879950883708\t1.4865768387610945\nS008\t0.39892924908578914\t-0.40179947135511646\nS009\t-0.7078407010129135\t0.09314816571416878\nS010\t-0.24254275767068745\t-0.3171327970599878\nS011\t0.27760300422567036\t1.4147914619680984\nS012\t-1.1950496558267336\t1.5265438288370081\nS013\t-0.1612403050381403\t-0.26914983524227687\nS014\t-2.1039388490532294\t0.31096039227824473\nS015\t0.260472140036012\t1.7017482582565806\nS016\t-0.011441940173407683\t0.11159665268672528\nS017\t-0.007408830374195399\t1.1256052163535315\nS018\t-2.102659514499714\t0.0992802824118193\nS019\t-0.3451064563910472\t-0.05886149121162766\nS020\t-0.21592993442336833\t0.12238505327142583\nS021\t0.694290997461448\t-1.2507444105693493\nS022\t0.018688011726620407\t2.047542089906481\nS023\t-0.6155046679045912\t1.705789043013402\nS024\t-2.045623174910493\t1.8315106563027277\nS025\t0.10066499394130096\t0.8629672842821734\nS026\t-0.5733723952259194\t0.7817198573120877\nS027\t-0.5918565895651335\t0.36023431443235104\nS028\t-2.1367984207111306\t0.4858630458744142\nS029\t-1.7507755035145163\t1.4842351588977125\nS030\t0.6421318598455986\t-0.20854294811363971\nS031\t-2.450124241943407\t1.5924907090596854\nS032\t0.19689265280218676\t0.9277593368129331\nS033\t-1.341585043702735\t0.5343162070826899\nS034\t-1.485818926199396\t1.1372364964986752\nS035\t-0.6491275965786016\t-0.36201774967401407\nS036\t1.031371186204132\t0.39785606696887593\nS037\t-0.6995151822378842\t-0.49830552009254164\nS038\t-2.095001003388954\t-0.21950689498137796\nS039\t-0.7184977607453373\t-0.44619331959790365\nS040\t0.279396023952946\t0.38039604877362365\nS041\t-0.662454971563489\t-0.11574365440193578\nS042\t-0.4696421023728589\t0.5413560781724818\nS043\t0.3811549191408116\t0.06337972321391898\nS044\t0.44672144823455917\t1.552779907223649\nS045\t-1.7539599488089739\t1.1188741987920583\nS046\t-0.045667201533321856\t-0.20904394313371763\nS047\t-2.187939474254367\t0.14464378161959096\nS048\t-1.7792844272350208\t0.5069334481233739\n"
+    },
+    {
+      "role": "haplotype",
+      "name": "haplotype.tsv",
+      "text": "sample_id\tH01\tH02\tH03\tH04\tH05\tH06\tH07\tH08\tH09\tH10\tH11\tH12\tH13\tH14\tH15\tH16\nS001\t1\t1\t1\t0\t0\t1\t0\t0\t0\t1\t0\t1\t0\t0\t1\t0\nS002\t0\t0\t1\t1\t1\t0\t1\t0\t0\t0\t1\t0\t0\t0\t1\t1\nS003\t0\t0\t1\t1\t0\t1\t1\t1\t0\t0\t0\t0\t0\t1\t0\t0\nS004\t0\t0\t0\t1\t1\t0\t1\t0\t1\t1\t0\t1\t1\t1\t0\t0\nS005\t0\t0\t0\t0\t0\t1\t0\t0\t0\t1\t0\t1\t1\t0\t0\t0\nS006\t1\t1\t1\t0\t0\t1\t0\t1\t0\t0\t0\t0\t0\t1\t0\t0\nS007\t1\t1\t1\t0\t1\t1\t0\t0\t0\t0\t1\t0\t0\t0\t0\t1\nS008\t0\t0\t0\t0\t1\t0\t0\t0\t1\t1\t1\t1\t1\t1\t0\t0\nS009\t0\t0\t0\t0\t1\t1\t0\t1\t0\t1\t1\t1\t0\t0\t0\t1\nS010\t0\t0\t0\t0\t1\t1\t1\t0\t0\t1\t1\t1\t0\t0\t0\t0\nS011\t0\t0\t1\t0\t1\t0\t1\t0\t0\t1\t1\t0\t1\t1\t1\t0\nS012\t1\t1\t1\t0\t0\t0\t0\t1\t0\t1\t1\t1\t0\t0\t0\t1\nS013\t0\t0\t0\t1\t0\t0\t0\t1\t0\t0\t1\t0\t0\t1\t0\t1\nS014\t1\t1\t0\t0\t0\t1\t0\t1\t1\t0\t0\t1\t0\t0\t0\t1\nS015\t0\t0\t1\t0\t1\t0\t0\t1\t0\t0\t1\t1\t1\t0\t0\t1\nS016\t0\t0\t0\t0\t1\t0\t0\t0\t0\t0\t1\t1\t0\t0\t0\t0\nS017\t0\t0\t1\t1\t0\t1\t0\t1\t1\t0\t1\t1\t0\t1\t0\t0\nS018\t1\t1\t0\t0\t0\t1\t1\t1\t0\t1\t1\t0\t0\t0\t0\t1\nS019\t0\t0\t0\t0\t1\t0\t0\t1\t1\t0\t0\t1\t0\t1\t0\t0\nS020\t0\t0\t0\t0\t0\t1\t1\t0\t0\t0\t1\t1\t1\t1\t0\t0\nS021\t0\t0\t0\t0\t0\t0\t0\t0\t0\t0\t1\t0\t1\t0\t1\t0\nS022\t0\t0\t1\t0\t0\t1\t0\t0\t0\t0\t1\t0\t1\t0\t0\t0\nS023\t0\t0\t1\t0\t0\t0\t1\t0\t1\t0\t1\t0\t1\t0\t0\t0\nS024\t1\t1\t1\t0\t0\t1\t1\t0\t0\t1\t0\t1\t0\t0\t1\t0\nS025\t0\t0\t0\t0\t0\t1\t1\t0\t0\t0\t1\t0\t0\t1\t1\t0\nS026\t0\t0\t0\t0\t0\t0\t0\t0\t1\t0\t0\t1\t0\t0\t0\t0\nS027\t0\t0\t0\t1\t1\t1\t0\t1\t1\t0\t0\t0\t1\t1\t1\t0\nS028\t1\t1\t0\t0\t0\t0\t1\t0\t0\t0\t0\t1\t0\t1\t0\t0\nS029\t1\t1\t1\t0\t0\t0\t0\t0\t0\t1\t0\t1\t0\t1\t0\t0\nS030\t0\t0\t0\t1\t1\t0\t0\t1\t0\t1\t0\t1\t1\t0\t1\t0\nS031\t1\t1\t1\t0\t0\t0\t0\t0\t0\t0\t0\t0\t1\t0\t0\t0\nS032\t0\t0\t1\t0\t0\t0\t1\t0\t0\t0\t1\t0\t1\t0\t0\t0\nS033\t1\t1\t0\t0\t0\t1\t1\t1\t0\t0\t0\t0\t1\t0\t1\t0\nS034\t1\t1\t1\t0\t0\t0\t1\t0\t0\t1\t0\t0\t1\t0\t1\t0\nS035\t0\t0\t0\t0\t0\t0\t1\t0\t1\t1\t0\t0\t0\t0\t0\t1\nS036\t0\t0\t0\t0\t1\t0\t0\t0\t1\t0\t0\t0\t0\t1\t0\t0\nS037\t0\t0\t0\t0\t1\t1\t0\t0\t0\t0\t1\t0\t0\t0\t0\t0\nS038\t1\t1\t0\t0\t1\t0\t0\t0\t0\t0\t1\t1\t0\t0\t1\t1\nS039\t0\t0\t0\t0\t0\t1\t1\t0\t0\t0\t1\t1\t1\t0\t0\t1\nS040\t0\t0\t0\t0\t0\t0\t0\t0\t1\t0\t0\t1\t0\t0\t0\t0\nS041\t0\t0\t0\t1\t0\t0\t0\t1\t1\t1\t1\t0\t0\t0\t0\t0\nS042\t0\t0\t0\t1\t0\t0\t0\t0\t1\t1\t0\t1\t1\t0\t0\t0\nS043\t0\t0\t0\t1\t0\t0\t1\t1\t1\t0\t0\t0\t0\t0\t0\t0\nS044\t0\t0\t1\t0\t1\t0\t0\t1\t0\t1\t1\t0\t0\t0\t0\t1\nS045\t1\t1\t1\t1\t0\t0\t0\t0\t1\t0\t0\t1\t0\t0\t0\t0\nS046\t0\t0\t0\t1\t1\t0\t1\t0\t0\t0\t0\t0\t1\t1\t1\t1\nS047\t1\t1\t0\t0\t1\t0\t0\t0\t0\t0\t0\t0\t0\t1\t0\t0\nS048\t1\t1\t0\t0\t0\t1\t0\t1\t0\t0\t0\t0\t0\t1\t0\t1\n"
+    }
+  ],
+  "input_options": {
+    "hap_encoding": "binary",
+    "phenotype_orientation": "samples_rows",
+    "haplotype_orientation": "samples_rows"
+  },
+  "config": {
+    "bayes_backend": "single_trait_eb",
+    "modules": [
+      "association",
+      "stability",
+      "response"
+    ],
+    "directions": {
+      "trait_lower": "lower",
+      "trait_higher": "higher"
+    },
+    "min_carriers": 3,
+    "stability_top_n": 3,
+    "effect_pipeline": {
+      "profile": "integrated",
+      "check_seeds": [
+        1,
+        17,
+        73
+      ],
+      "trait_metadata": {
+        "trait_lower": {
+          "unit": "synthetic units",
+          "scale": "raw phenotype"
+        },
+        "trait_higher": {
+          "unit": "synthetic units",
+          "scale": "raw phenotype"
+        }
+      },
+      "settings": {
+        "posterior_check": {
+          "posterior_check_draws": 512,
+          "posterior_check_top_n": 3
+        }
+      }
+    }
+  },
+  "name": "Synthetic individual-genome integrated effect workflow",
+  "study_context": {
+    "design": "natural_population",
+    "genome_scope": "individual_genome",
+    "reference_assembly": null,
+    "notes": "Synthetic execution fixture; marker labels have no biological coordinates."
+  }
+}

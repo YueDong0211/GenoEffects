@@ -1,0 +1,208 @@
+{
+  "module": "method_library",
+  "request": {
+    "method_id": "cohort_meta",
+    "synthetic": true,
+    "payload": {
+      "trait": "synthetic_trait",
+      "effect_unit": "trait_units_per_allele",
+      "assembly": "synthetic_build",
+      "estimand": "Per effect-allele additive marginal association adjusted for the declared pre-exposure covariates",
+      "features": [
+        {
+          "feature_id": "variant_1",
+          "chromosome": "1",
+          "position": 100,
+          "effect_allele": "A",
+          "other_allele": "G"
+        },
+        {
+          "feature_id": "variant_2",
+          "chromosome": "1",
+          "position": 200,
+          "effect_allele": "C",
+          "other_allele": "T"
+        }
+      ],
+      "cohorts": [
+        {
+          "trait": "synthetic_trait",
+          "effect_unit": "trait_units_per_allele",
+          "assembly": "synthetic_build",
+          "estimand": "Per effect-allele additive marginal association adjusted for the declared pre-exposure covariates",
+          "cohort_id": "cohort_1",
+          "source": "Independent synthetic cohort 1",
+          "model": "GLM",
+          "effect_type": "unshrunk_additive",
+          "allele_reference": "forward_reference",
+          "adjustment": "The same synthetic covariate protocol",
+          "sample_ids": [
+            "c1_s0",
+            "c1_s1",
+            "c1_s2",
+            "c1_s3",
+            "c1_s4"
+          ],
+          "sample_id_namespace": "synthetic_global_ids"
+        },
+        {
+          "trait": "synthetic_trait",
+          "effect_unit": "trait_units_per_allele",
+          "assembly": "synthetic_build",
+          "estimand": "Per effect-allele additive marginal association adjusted for the declared pre-exposure covariates",
+          "cohort_id": "cohort_2",
+          "source": "Independent synthetic cohort 2",
+          "model": "GLM",
+          "effect_type": "unshrunk_additive",
+          "allele_reference": "forward_reference",
+          "adjustment": "The same synthetic covariate protocol",
+          "sample_ids": [
+            "c2_s0",
+            "c2_s1",
+            "c2_s2",
+            "c2_s3",
+            "c2_s4"
+          ],
+          "sample_id_namespace": "synthetic_global_ids"
+        },
+        {
+          "trait": "synthetic_trait",
+          "effect_unit": "trait_units_per_allele",
+          "assembly": "synthetic_build",
+          "estimand": "Per effect-allele additive marginal association adjusted for the declared pre-exposure covariates",
+          "cohort_id": "cohort_3",
+          "source": "Independent synthetic cohort 3",
+          "model": "GLM",
+          "effect_type": "unshrunk_additive",
+          "allele_reference": "forward_reference",
+          "adjustment": "The same synthetic covariate protocol",
+          "sample_ids": [
+            "c3_s0",
+            "c3_s1",
+            "c3_s2",
+            "c3_s3",
+            "c3_s4"
+          ],
+          "sample_id_namespace": "synthetic_global_ids"
+        },
+        {
+          "trait": "synthetic_trait",
+          "effect_unit": "trait_units_per_allele",
+          "assembly": "synthetic_build",
+          "estimand": "Per effect-allele additive marginal association adjusted for the declared pre-exposure covariates",
+          "cohort_id": "cohort_4",
+          "source": "Independent synthetic cohort 4",
+          "model": "GLM",
+          "effect_type": "unshrunk_additive",
+          "allele_reference": "forward_reference",
+          "adjustment": "The same synthetic covariate protocol",
+          "sample_ids": [
+            "c4_s0",
+            "c4_s1",
+            "c4_s2",
+            "c4_s3",
+            "c4_s4"
+          ],
+          "sample_id_namespace": "synthetic_global_ids"
+        }
+      ],
+      "estimates": [
+        {
+          "feature_id": "variant_1",
+          "chromosome": "1",
+          "position": 100,
+          "effect_allele": "A",
+          "other_allele": "G",
+          "cohort_id": "cohort_1",
+          "beta": 0.12,
+          "se": 0.06
+        },
+        {
+          "feature_id": "variant_1",
+          "chromosome": "1",
+          "position": 100,
+          "effect_allele": "A",
+          "other_allele": "G",
+          "cohort_id": "cohort_2",
+          "beta": 0.2,
+          "se": 0.09
+        },
+        {
+          "feature_id": "variant_1",
+          "chromosome": "1",
+          "position": 100,
+          "effect_allele": "A",
+          "other_allele": "G",
+          "cohort_id": "cohort_3",
+          "beta": 0.15,
+          "se": 0.07
+        },
+        {
+          "feature_id": "variant_1",
+          "chromosome": "1",
+          "position": 100,
+          "effect_allele": "A",
+          "other_allele": "G",
+          "cohort_id": "cohort_4",
+          "beta": 0.18,
+          "se": 0.08
+        },
+        {
+          "feature_id": "variant_2",
+          "chromosome": "1",
+          "position": 200,
+          "effect_allele": "C",
+          "other_allele": "T",
+          "cohort_id": "cohort_1",
+          "beta": 0.05,
+          "se": 0.06
+        },
+        {
+          "feature_id": "variant_2",
+          "chromosome": "1",
+          "position": 200,
+          "effect_allele": "C",
+          "other_allele": "T",
+          "cohort_id": "cohort_2",
+          "beta": -0.12,
+          "se": 0.09
+        },
+        {
+          "feature_id": "variant_2",
+          "chromosome": "1",
+          "position": 200,
+          "effect_allele": "C",
+          "other_allele": "T",
+          "cohort_id": "cohort_3",
+          "beta": 0.08,
+          "se": 0.07
+        },
+        {
+          "feature_id": "variant_2",
+          "chromosome": "1",
+          "position": 200,
+          "effect_allele": "C",
+          "other_allele": "T",
+          "cohort_id": "cohort_4",
+          "beta": -0.02,
+          "se": 0.08
+        }
+      ],
+      "independence": {
+        "confirmed": true,
+        "basis": "Synthetic disjoint independent cohorts; no shared individuals or related experimental units.",
+        "comparable_estimand_confirmed": true,
+        "unselected_panel_confirmed": true
+      },
+      "provenance": {
+        "synthetic": true
+      }
+    },
+    "config": {
+      "mode": "default",
+      "confidence_level": 0.95,
+      "missing_policy": "error",
+      "leave_one_cohort": true
+    }
+  }
+}

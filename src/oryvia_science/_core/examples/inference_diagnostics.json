@@ -1,0 +1,56 @@
+{
+  "schema": "oryvia.research_task.v1",
+  "module": "method_library",
+  "request": {
+    "method_id": "inference_diagnostics",
+    "synthetic": true,
+    "payload": {
+      "sample_ids": [
+        "demo_0",
+        "demo_1",
+        "demo_2",
+        "demo_3",
+        "demo_4",
+        "demo_5"
+      ],
+      "outcome": [
+        1.0,
+        2.1,
+        2.8,
+        4.2,
+        4.8,
+        6.1
+      ],
+      "design": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ],
+        [
+          1.0,
+          3.0
+        ],
+        [
+          1.0,
+          4.0
+        ],
+        [
+          1.0,
+          5.0
+        ]
+      ],
+      "unit": "synthetic_units"
+    },
+    "config": {
+      "kind": "residual_projection"
+    }
+  }
+}

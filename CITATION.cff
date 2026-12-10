@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Cite the exact GenoEffects release used for analysis.
+type: software
+title: GenoEffects
+version: '0.1.0'
+doi: 10.5281/zenodo.25054001
+authors:
+  - family-names: Dong
+    given-names: Yue

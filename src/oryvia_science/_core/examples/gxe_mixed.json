@@ -1,0 +1,361 @@
+{
+  "module": "method_library",
+  "request": {
+    "method_id": "gxe_mixed",
+    "synthetic": true,
+    "payload": {
+      "sample_ids": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8"
+      ],
+      "genotype": [
+        [
+          0.0
+        ],
+        [
+          1.0
+        ],
+        [
+          2.0
+        ],
+        [
+          0.0
+        ],
+        [
+          1.0
+        ],
+        [
+          2.0
+        ],
+        [
+          0.0
+        ],
+        [
+          1.0
+        ],
+        [
+          2.0
+        ]
+      ],
+      "marker_ids": [
+        "SYNTHETIC_MARKER_1"
+      ],
+      "records": [
+        {
+          "record_id": "m0_e0_0",
+          "sample_id": "m0",
+          "environment": "e0",
+          "phenotype": 2.4156844626991574,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m0_e0_1",
+          "sample_id": "m0",
+          "environment": "e0",
+          "phenotype": 1.6675643770442354,
+          "block": "b0",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m1_e0_0",
+          "sample_id": "m1",
+          "environment": "e0",
+          "phenotype": 1.9547976842484016,
+          "block": "b1",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m1_e0_1",
+          "sample_id": "m1",
+          "environment": "e0",
+          "phenotype": 2.11310925185023,
+          "block": "b1",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m2_e0_0",
+          "sample_id": "m2",
+          "environment": "e0",
+          "phenotype": 2.113961146484375,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m2_e0_1",
+          "sample_id": "m2",
+          "environment": "e0",
+          "phenotype": 2.706003417859612,
+          "block": "b0",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m3_e0_0",
+          "sample_id": "m3",
+          "environment": "e0",
+          "phenotype": 1.9151426161346983,
+          "block": "b1",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m3_e0_1",
+          "sample_id": "m3",
+          "environment": "e0",
+          "phenotype": 2.0333479831717898,
+          "block": "b1",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m4_e0_0",
+          "sample_id": "m4",
+          "environment": "e0",
+          "phenotype": 2.5463153339592854,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m4_e0_1",
+          "sample_id": "m4",
+          "environment": "e0",
+          "phenotype": 2.994735434435166,
+          "block": "b0",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m5_e0_0",
+          "sample_id": "m5",
+          "environment": "e0",
+          "phenotype": 2.81959967881877,
+          "block": "b1",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m5_e0_1",
+          "sample_id": "m5",
+          "environment": "e0",
+          "phenotype": 2.7451694842740624,
+          "block": "b1",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m6_e0_0",
+          "sample_id": "m6",
+          "environment": "e0",
+          "phenotype": 3.9200749221642277,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m6_e0_1",
+          "sample_id": "m6",
+          "environment": "e0",
+          "phenotype": 2.636342307871004,
+          "block": "b0",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m7_e0_0",
+          "sample_id": "m7",
+          "environment": "e0",
+          "phenotype": 2.182814621726375,
+          "block": "b1",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m7_e0_1",
+          "sample_id": "m7",
+          "environment": "e0",
+          "phenotype": 1.4144533463321465,
+          "block": "b1",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m8_e0_0",
+          "sample_id": "m8",
+          "environment": "e0",
+          "phenotype": 2.379168570068154,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m8_e0_1",
+          "sample_id": "m8",
+          "environment": "e0",
+          "phenotype": 3.2425445754681856,
+          "block": "b0",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m0_e1_0",
+          "sample_id": "m0",
+          "environment": "e1",
+          "phenotype": 3.1409247827383604,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m0_e1_1",
+          "sample_id": "m0",
+          "environment": "e1",
+          "phenotype": 3.332221608450674,
+          "block": "b0",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m1_e1_0",
+          "sample_id": "m1",
+          "environment": "e1",
+          "phenotype": 3.7335295475949657,
+          "block": "b1",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m1_e1_1",
+          "sample_id": "m1",
+          "environment": "e1",
+          "phenotype": 3.877936939623641,
+          "block": "b1",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m2_e1_0",
+          "sample_id": "m2",
+          "environment": "e1",
+          "phenotype": 5.255092781286376,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m2_e1_1",
+          "sample_id": "m2",
+          "environment": "e1",
+          "phenotype": 3.9424665154171654,
+          "block": "b0",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m3_e1_0",
+          "sample_id": "m3",
+          "environment": "e1",
+          "phenotype": 3.375147487996919,
+          "block": "b1",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m3_e1_1",
+          "sample_id": "m3",
+          "environment": "e1",
+          "phenotype": 2.1163685128428646,
+          "block": "b1",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m4_e1_0",
+          "sample_id": "m4",
+          "environment": "e1",
+          "phenotype": 4.095144848994456,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m4_e1_1",
+          "sample_id": "m4",
+          "environment": "e1",
+          "phenotype": 4.012906735225954,
+          "block": "b0",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m5_e1_0",
+          "sample_id": "m5",
+          "environment": "e1",
+          "phenotype": 4.933916305841583,
+          "block": "b1",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m5_e1_1",
+          "sample_id": "m5",
+          "environment": "e1",
+          "phenotype": 5.515534367745791,
+          "block": "b1",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m6_e1_0",
+          "sample_id": "m6",
+          "environment": "e1",
+          "phenotype": 3.652015944669203,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m6_e1_1",
+          "sample_id": "m6",
+          "environment": "e1",
+          "phenotype": 3.103597160425745,
+          "block": "b0",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m7_e1_0",
+          "sample_id": "m7",
+          "environment": "e1",
+          "phenotype": 3.6503054632186496,
+          "block": "b1",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m7_e1_1",
+          "sample_id": "m7",
+          "environment": "e1",
+          "phenotype": 3.4406048958566573,
+          "block": "b1",
+          "replicate": "1"
+        },
+        {
+          "record_id": "m8_e1_0",
+          "sample_id": "m8",
+          "environment": "e1",
+          "phenotype": 4.45454250434926,
+          "block": "b0",
+          "replicate": "0"
+        },
+        {
+          "record_id": "m8_e1_1",
+          "sample_id": "m8",
+          "environment": "e1",
+          "phenotype": 5.319412484853281,
+          "block": "b0",
+          "replicate": "1"
+        }
+      ],
+      "environment_order": [
+        "e0",
+        "e1"
+      ],
+      "trait": "height",
+      "unit": "cm",
+      "provenance": {
+        "kind": "synthetic_example",
+        "seed": 20261022,
+        "description": "Two measured environments, nine materials, two observations per material/environment; not experimental data."
+      }
+    },
+    "config": {
+      "mode": "data_driven",
+      "random_effects": [
+        "material",
+        "material_environment",
+        "block"
+      ]
+    }
+  }
+}

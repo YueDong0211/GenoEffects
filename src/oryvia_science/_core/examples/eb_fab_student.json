@@ -1,0 +1,77 @@
+{
+  "module": "method_library",
+  "request": {
+    "method_id": "sparse_calibration",
+    "payload": {
+      "effect_calibration": {
+        "procedure": "fab_student",
+        "coverage": 0.9,
+        "effect_unit": "cm per allele",
+        "prior": {
+          "tau": [
+            0,
+            0.4,
+            1.2
+          ],
+          "pi": [
+            0.55,
+            0.35,
+            0.1
+          ],
+          "training_group_ids": [
+            "TRAINING"
+          ]
+        },
+        "independent_training_confirmed": true,
+        "design_se": 0.35,
+        "student_pivot_confirmed": true,
+        "targets": [
+          {
+            "id": "T0.0",
+            "group": "T0",
+            "estimate": -0.2708742504766094,
+            "se": 0.34963711149461224,
+            "df": 14
+          },
+          {
+            "id": "T0.1",
+            "group": "T0",
+            "estimate": -0.3791980210698869,
+            "se": 0.2250596766539955,
+            "df": 14
+          },
+          {
+            "id": "T1.0",
+            "group": "T1",
+            "estimate": 0.08956890552449524,
+            "se": 0.34110488919302084,
+            "df": 14
+          },
+          {
+            "id": "T1.1",
+            "group": "T1",
+            "estimate": 0.4118550193933279,
+            "se": 0.2997839207409849,
+            "df": 14
+          },
+          {
+            "id": "T2.0",
+            "group": "T2",
+            "estimate": 0.23781236462678998,
+            "se": 0.3520355207959112,
+            "df": 14
+          },
+          {
+            "id": "T2.1",
+            "group": "T2",
+            "estimate": 0.38308900704371185,
+            "se": 0.2879936181301653,
+            "df": 14
+          }
+        ]
+      }
+    },
+    "config": {},
+    "synthetic": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "module": "method_library",
+  "request": {
+    "method_id": "coalescent_laplace",
+    "synthetic": true,
+    "payload": {
+      "blocks": [
+        {
+          "block_id": "synthetic_1",
+          "pair_type": "AA",
+          "callable_length": 100,
+          "mutation_count": 0
+        },
+        {
+          "block_id": "synthetic_2",
+          "pair_type": "AB",
+          "callable_length": 100,
+          "mutation_count": 1
+        },
+        {
+          "block_id": "synthetic_3",
+          "pair_type": "BB",
+          "callable_length": 100,
+          "mutation_count": 2
+        },
+        {
+          "block_id": "synthetic_4",
+          "pair_type": "AA",
+          "callable_length": 100,
+          "mutation_count": 3
+        },
+        {
+          "block_id": "synthetic_5",
+          "pair_type": "AB",
+          "callable_length": 100,
+          "mutation_count": 0
+        },
+        {
+          "block_id": "synthetic_6",
+          "pair_type": "BB",
+          "callable_length": 100,
+          "mutation_count": 1
+        },
+        {
+          "block_id": "synthetic_7",
+          "pair_type": "AA",
+          "callable_length": 100,
+          "mutation_count": 2
+        },
+        {
+          "block_id": "synthetic_8",
+          "pair_type": "AB",
+          "callable_length": 100,
+          "mutation_count": 3
+        },
+        {
+          "block_id": "synthetic_9",
+          "pair_type": "BB",
+          "callable_length": 100,
+          "mutation_count": 0
+        }
+      ],
+      "models": [
+        {
+          "model_id": "symmetric_background",
+          "coal_rate_A": 1.0,
+          "coal_rate_B": 1.0,
+          "migration_A_to_B": 0.2,
+          "migration_B_to_A": 0.2,
+          "parameter_source": "Prespecified synthetic reference in coalescent units"
+        },
+        {
+          "model_id": "asymmetric_background",
+          "coal_rate_A": 0.8,
+          "coal_rate_B": 1.2,
+          "migration_A_to_B": 0.1,
+          "migration_B_to_A": 0.3,
+          "parameter_source": "Prespecified synthetic alternative; not estimated rice history"
+        }
+      ],
+      "mutation_rate_per_base": 0.005,
+      "mutation_rate_source": "Synthetic mutation clock per coalescent time unit and callable base",
+      "rate_unit": "per_coalescent_unit",
+      "block_source": "Synthetic pairwise mutation counts including invariant callable blocks",
+      "assumptions": {
+        "neutral_blocks_confirmed": true,
+        "within_block_recombination_negligible_confirmed": true,
+        "infinite_sites_confirmed": true,
+        "ascertainment_accounted_confirmed": true,
+        "independent_blocks_confirmed": true
+      },
+      "provenance": {
+        "synthetic": true
+      }
+    },
+    "config": {
+      "laplace_s": [
+        0,
+        0.25,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "path": "R.h",
+    "sha256": "07526f25fba755ef6ff144533d716f7d88fb77a6692074cdc6dd1f68271b963b",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "Rconfig.h",
+    "sha256": "226b3b23095a5c90f31053ac92373c524963766d78cf5b37b1553ba44bde4fa2",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/gnuwin32/fixed/h/Rconfig.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "Rinternals.h",
+    "sha256": "8f2ae9f9ea1f7f8ebc9c38425b97b57faaf002bc00dbaea8031422919b0fc73c",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/Rinternals.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Arith.h",
+    "sha256": "c6a439fe21cf15e40a619f86c67f688e2282b667bf5c773614e409458531ea07",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Arith.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/libextern.h",
+    "sha256": "e78fae0fb12b0187b72242aadac41e37d0aa7821d3112a9a1f9322328fdfd6b6",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/libextern.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Boolean.h",
+    "sha256": "a04ac653cf2b90437e4d79090d682bd29638a7427c82e7ed8962047c42c90465",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Boolean.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Complex.h",
+    "sha256": "f004ee49404358599ce1ab62096c4bf9c135cc2bab91fd0d347372ba94062c3c",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Complex.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Constants.h",
+    "sha256": "4e7c55ec77d6cd5b0dfa14e531f0ef00f37e53327a9c569e374fe5cd06480685",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Constants.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Error.h",
+    "sha256": "d6164527406c058a021078c7a65692665ced8edd18fc47a757f2ba68201b31b2",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Error.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Print.h",
+    "sha256": "ae29664c55f658e25a7a45b5b9a04964d83b43cc400936ae0d9f176c3f97d473",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Print.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Memory.h",
+    "sha256": "88f4f4cacee5e9866ffc03b9d974245712b043e734266a13c8ab664fdac2394f",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Memory.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Random.h",
+    "sha256": "1fc0e824be48ca9c39664f412d94588fc6ecf1e435e564315b18e8fbb2053d32",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Random.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Utils.h",
+    "sha256": "da7abbef81c5e33fbc2a0d1f4d42abd1c579d79be3bac893d0360480bd37ab08",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Utils.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/RS.h",
+    "sha256": "11ba1d4a4ba8335983a498c9a6ccf3ced88664db24c8f0c897bf02bea55525ea",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/RS.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  },
+  {
+    "path": "R_ext/Rdynload.h",
+    "sha256": "b4d9005901f96c0da432ff17de535d7ae1abb20fdb1cc78eb6b8253f5543dd2a",
+    "upstream_tag_url": "https://svn.r-project.org/R/tags/R-4-5-1/src/include/R_ext/Rdynload.h",
+    "tag_bytes_match_after_newline_normalisation": true
+  }
+]

@@ -1,0 +1,27 @@
+[build-system]
+requires = []
+build-backend = "wheel_builder"
+backend-path = ["tools"]
+
+[project]
+name = "genoeffects"
+version = "0.1.0"
+description = "Genotype–phenotype association and marker-effect estimation"
+readme = "README.md"
+requires-python = "==3.12.*"
+license = {file = "LICENSE"}
+authors = [{name = "Yue Dong", email = "yuedong02@outlook.com"}]
+dependencies = ["numpy>=2.2,<3", "scipy>=1.15,<2", "threadpoolctl>=3.5,<4"]
+
+[project.optional-dependencies]
+comparative = ["biopython>=1.84,<2"]
+tables = ["openpyxl>=3.1,<4", "xlrd>=2.0,<3"]
+native = ["pandas>=2.2,<4"]
+figures = ["matplotlib>=3.9,<4", "pillow>=10,<13"]
+pdf-audit = ["PyMuPDF>=1.24,<2"]
+all = ["biopython>=1.84,<2", "openpyxl>=3.1,<4", "xlrd>=2.0,<3", "pandas>=2.2,<4", "matplotlib>=3.9,<4", "pillow>=10,<13", "PyMuPDF>=1.24,<2"]
+
+[project.scripts]
+genoeffects = "oryvia_science.cli:main"
+oryvia-science = "oryvia_science.cli:main"
+

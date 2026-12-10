@@ -1,0 +1,7 @@
+{
+  "source_environment": "trial-1",
+  "same_effect_allele": true,
+  "same_effect_scale": true,
+  "independent_source_calibration": true,
+  "calibration_precedes_target": true
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "oryvia.science_distribution.v1",
+  "application": "GenoEffects",
+  "distribution": "genoeffects",
+  "version": "0.1.0",
+  "scientific_application": {
+    "licence_file": "LICENSE"
+  },
+  "third_party": {
+    "notices": "THIRD_PARTY_NOTICES.md"
+  }
+}

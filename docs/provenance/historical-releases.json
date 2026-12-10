@@ -1,0 +1,122 @@
+[
+  {
+    "tag": "v2026.10.17.2",
+    "commit": "ff5b87ad216176baf5f651e7867244dae4c53092",
+    "doi": "10.5281/zenodo.23431746",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.17.3",
+    "commit": "0a5502f4bbc505ec5897673e63882e054ea959b8",
+    "doi": "10.5281/zenodo.23438954",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.18.3",
+    "commit": "e44d1436d483e988facb77c9a16ac06c9e6d732f",
+    "doi": "10.5281/zenodo.23452032",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.19.2",
+    "commit": "1102f6bc4ea0def05e6aa1eec99bb5ca128b6593",
+    "doi": "10.5281/zenodo.23457511",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.22.1",
+    "commit": "3018008a4dd522c8589f23839d13c42ab3877661",
+    "doi": "10.5281/zenodo.23552935",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.21.1",
+    "commit": "07d4d45bea29f42b8f671ca6c1d00d3155cef87d",
+    "doi": "10.5281/zenodo.23566555",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.18.2",
+    "commit": "e36f5cd6e7112e0e9bfa291e6648f6fd04f686a1",
+    "doi": "10.5281/zenodo.23450535",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.21.2",
+    "commit": "17634dec6a6e60ff1b877a1191e4778c437a9f6e",
+    "doi": "10.5281/zenodo.23566428",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.19.1",
+    "commit": "ec5df6c97ca1473a1992f43ac7656fe4f449b4fd",
+    "doi": "10.5281/zenodo.23456034",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.22.2",
+    "commit": "e69a60b62bba0cb2488bf505ebe10b0aee2c8485",
+    "doi": "10.5281/zenodo.23556749",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.22.6",
+    "commit": "dc4cf19040fb50f2f11e331f6f8e3e36136a1f0b",
+    "doi": "10.5281/zenodo.23572976",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.18.4",
+    "commit": "82b35117b6d8e7d13bf116482711f247f823efb1",
+    "doi": "10.5281/zenodo.23452334",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.18.5",
+    "commit": "b22e5e1d4a196da22839e44b14279aaccca0e9c4",
+    "doi": "10.5281/zenodo.23453094",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.22.4",
+    "commit": "18264432503282f3cdd93a8a33f84626e957318d",
+    "doi": "10.5281/zenodo.23558714",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.18.7",
+    "commit": "eb50fcb61a8b7b903d688240fe2c72f42061ceab",
+    "doi": "10.5281/zenodo.23455548",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.18.1",
+    "commit": "be69fe50e186ae67d888a3e8b7723dabb5610037",
+    "doi": "10.5281/zenodo.23439542",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.17.1",
+    "commit": "c7680afc5180b07c630013ad32d479b0817fcae9",
+    "doi": "10.5281/zenodo.23429903",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.22.3",
+    "commit": "4a3d97e66ddc72abf9da1535374bc287c3638fca",
+    "doi": "10.5281/zenodo.23558010",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.18.6",
+    "commit": "97aa9973b9420b7a85a3ea5a07c52b3f3245e6a3",
+    "doi": "10.5281/zenodo.23454291",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  },
+  {
+    "tag": "v2026.10.23.1",
+    "commit": "92accaf96cf5a269dace43aa1bccae73a6026b6b",
+    "doi": "10.5281/zenodo.23595422",
+    "license_sha256": "3c700c01a2ed3b8dd5d7b4e664f3b5f3f2ab7adb0f0313b256ebad89a0c00dff"
+  }
+]

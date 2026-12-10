@@ -1,0 +1,16 @@
+{
+  "module": "analysis_plan",
+  "name": "Synthetic residual, observed-data and causal diagnostics",
+  "synthetic": true,
+  "study_context": {
+    "design": "natural_population",
+    "genome_scope": "individual_genome",
+    "reference_assembly": null,
+    "notes": "Independent synthetic fixtures demonstrate the input contracts; no common cohort or causal discovery is asserted."
+  },
+  "stage_requests": [
+    {"id": "residuals", "request_file": "inference_diagnostics.json"},
+    {"id": "observations", "request_file": "observation_likelihood.json"},
+    {"id": "instruments", "request_file": "causal_identification.json"}
+  ]
+}

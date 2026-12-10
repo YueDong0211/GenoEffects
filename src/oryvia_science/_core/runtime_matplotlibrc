@@ -1,0 +1,6 @@
+# Application-local plotting settings; individual figure styles override these.
+backend: Agg
+interactive: False
+text.usetex: False
+figure.dpi: 100
+savefig.dpi: 300

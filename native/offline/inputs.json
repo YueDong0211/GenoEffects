@@ -1,0 +1,82 @@
+{
+  "CITATION.cff": {
+    "source": "src/oryvia_science/_core/CITATION.cff",
+    "sha256": "dd7362d5d363d04a2949574ab0772c71294f4be6a6cff1f68f7d64937ef37df7"
+  },
+  "LICENSE": {
+    "source": "src/oryvia_science/_core/LICENSE",
+    "sha256": "d93fcc69c538be5afd186155a38a516f376bd708806fe4d49cc5776ca6de1310"
+  },
+  "LICENSES/Cython-COPYING.txt": {
+    "source": "src/oryvia_science/_core/LICENSES/Cython-COPYING.txt",
+    "sha256": "e1eb1c49a8508e8173dac30157e4a6439a44ad8846194746c424fbc3fc2b95d7"
+  },
+  "LICENSES/LLVM-exception.txt": {
+    "source": "src/oryvia_science/_core/LICENSES/LLVM-exception.txt",
+    "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+  },
+  "LICENSES/NotoSans-OFL-1.1.txt": {
+    "source": "src/oryvia_science/_core/LICENSES/NotoSans-OFL-1.1.txt",
+    "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+  },
+  "LICENSES/NotoSansSC-OFL-1.1.txt": {
+    "source": "src/oryvia_science/_core/LICENSES/NotoSansSC-OFL-1.1.txt",
+    "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+  },
+  "LICENSES/ORYVIA_previous_MIT.txt": {
+    "source": "src/oryvia_science/_core/LICENSES/ORYVIA_previous_MIT.txt",
+    "sha256": "75159fd07a95d5187c8ce8a8d2220d900ab0ebf83a219f507dc1236adeb668a3"
+  },
+  "LICENSES/R-headers-LGPL-2.1.txt": {
+    "source": "src/oryvia_science/_core/LICENSES/R-headers-LGPL-2.1.txt",
+    "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+  },
+  "LICENSES/Zig-MIT.txt": {
+    "source": "src/oryvia_science/_core/LICENSES/Zig-MIT.txt",
+    "sha256": "5c537d6853e005298a285d508cff9ac7192cea23576c840d485b2b586a7ff177"
+  },
+  "LICENSES/musl-COPYRIGHT.txt": {
+    "source": "src/oryvia_science/_core/LICENSES/musl-COPYRIGHT.txt",
+    "sha256": "f9bc4423732350eb0b3f7ed7e91d530298476f8fec0c6c427a1c04ade22655af"
+  },
+  "README.md": {
+    "source": "native/offline/README.md",
+    "sha256": "e9d38431ea94a27f022104fc16d04d665ab12bf7aef332f96209cd4ab0d2416c"
+  },
+  "THIRD_PARTY_NOTICES.md": {
+    "source": "src/oryvia_science/_core/THIRD_PARTY_NOTICES.md",
+    "sha256": "7b6db0ef726eed9c89efcb0d0142870524b06c7dec508e9264cdff4b6f448e6b"
+  },
+  "docs/CLI_WORKFLOWS.md": {
+    "source": "docs/CLI_WORKFLOWS.md",
+    "sha256": "e8d558de8a294cd6264953ddd52e8207597450772212bb08498b3818785a168b"
+  },
+  "docs/INPUTS.md": {
+    "source": "docs/INPUTS.md",
+    "sha256": "5292fb3d6267f070c2ccee84d214e7844f7584c6e6f7bcd391f5598d1938b40c"
+  },
+  "genoeffects-0.1.0-cp312-cp312-musllinux_1_2_x86_64.whl": {
+    "source": "genoeffects",
+    "sha256": "36d2cf91ce341da1066ce26553f845aec3e556212fcbff978c0edee862dcf1a5"
+  },
+  "install.sh": {
+    "source": "native/offline/install.sh",
+    "sha256": "5dd07f4cd39a13b4d53444c668d98246c64aaf3cb0514af9cc31576abe73e4c9"
+  },
+  "wheelhouse/numpy-2.2.6-cp312-cp312-musllinux_1_2_x86_64.whl": {
+    "source": "dependency",
+    "sha256": "fe27749d33bb772c80dcd84ae7e8df2adc920ae8297400dabec45f0dedb3f6de"
+  },
+  "wheelhouse/pip-25.2-py3-none-any.whl": {
+    "source": "dependency",
+    "sha256": "6d67a2b4e7f14d8b31b8b52648866fa717f45a1eb70e83002f4331d07e953717"
+  },
+  "wheelhouse/scipy-1.15.3-cp312-cp312-musllinux_1_2_x86_64.whl": {
+    "source": "dependency",
+    "sha256": "0ff17c0bb1cb32952c09217d8d1eed9b53d1463e5f1dd6052c7857f83127d539"
+  },
+  "wheelhouse/threadpoolctl-3.6.0-py3-none-any.whl": {
+    "source": "dependency",
+    "sha256": "43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb"
+  }
+}

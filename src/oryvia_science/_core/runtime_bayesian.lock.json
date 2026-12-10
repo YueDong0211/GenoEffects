@@ -1,0 +1,5161 @@
+{
+  "schema": "ORYVIA_BAYESIAN_R_SOURCE_LOCK_V1",
+  "retrieved_at": "2026-10-21",
+  "reference_R": "4.5.2",
+  "targets": {
+    "susieR": "0.14.2",
+    "bcf": "2.0.2",
+    "posterior": "1.7.0",
+    "jsonlite": "2.0.0",
+    "MCMCglmm": "2.36",
+    "horseshoe": "0.2.0",
+    "GHS": "0.1"
+  },
+  "core_lock_sha256": "3356600c4f72d4320b4a299f07e30f008af77d597958a5cdf9b8344dc3339880",
+  "core_lock_policy": "Existing runtime_r.lock.json pins and source hashes are preserved. Shared archives use runtime_sources/r; additional Bayesian archives use runtime_sources/bayesian.",
+  "base_packages": {
+    "Matrix": {
+      "version": "1.7-4",
+      "priority": "recommended"
+    },
+    "R": {
+      "version": "4.5.2",
+      "priority": "base"
+    },
+    "cluster": {
+      "version": "2.1.8.1",
+      "priority": "recommended"
+    },
+    "codetools": {
+      "version": "0.2-20",
+      "priority": "recommended"
+    },
+    "foreign": {
+      "version": "0.8-90",
+      "priority": "recommended"
+    },
+    "grDevices": {
+      "version": "4.5.2",
+      "priority": "base"
+    },
+    "graphics": {
+      "version": "4.5.2",
+      "priority": "base"
+    },
+    "grid": {
+      "version": "4.5.2",
+      "priority": "base"
+    },
+    "lattice": {
+      "version": "0.22-7",
+      "priority": "recommended"
+    },
+    "methods": {
+      "version": "4.5.2",
+      "priority": "base"
+    },
+    "nnet": {
+      "version": "7.3-20",
+      "priority": "recommended"
+    },
+    "parallel": {
+      "version": "4.5.2",
+      "priority": "base"
+    },
+    "rpart": {
+      "version": "4.1.24",
+      "priority": "recommended"
+    },
+    "stats": {
+      "version": "4.5.2",
+      "priority": "base"
+    },
+    "tools": {
+      "version": "4.5.2",
+      "priority": "base"
+    },
+    "utils": {
+      "version": "4.5.2",
+      "priority": "base"
+    },
+    "nlme": {
+      "version": "3.1-168",
+      "priority": "recommended"
+    },
+    "MASS": {
+      "version": "7.3-65",
+      "priority": "recommended"
+    }
+  },
+  "portability": "Source archives are portable; native compiled libraries must be built and tested under the selected R interpreter and target operating system. Suggested packages are not installed.",
+  "topological_order": [
+    "Formula",
+    "GHS",
+    "R6",
+    "RColorBrewer",
+    "Rcpp",
+    "RcppParallel",
+    "S7",
+    "abind",
+    "backports",
+    "base64enc",
+    "cli",
+    "coda",
+    "colorspace",
+    "corpcor",
+    "cpp11",
+    "crayon",
+    "data.table",
+    "digest",
+    "evaluate",
+    "farver",
+    "fastmap",
+    "fs",
+    "generics",
+    "glue",
+    "horseshoe",
+    "irlba",
+    "iterators",
+    "jsonlite",
+    "labeling",
+    "magrittr",
+    "matrixStats",
+    "mime",
+    "numDeriv",
+    "pkgconfig",
+    "rappdirs",
+    "rlang",
+    "rstudioapi",
+    "stringi",
+    "tensorA",
+    "utf8",
+    "viridisLite",
+    "withr",
+    "xfun",
+    "yaml",
+    "RcppArmadillo",
+    "ape",
+    "cachem",
+    "checkmate",
+    "cubature",
+    "foreach",
+    "highr",
+    "htmltools",
+    "isoband",
+    "lifecycle",
+    "plyr",
+    "tinytex",
+    "MCMCglmm",
+    "doParallel",
+    "fontawesome",
+    "gtable",
+    "jquerylib",
+    "knitr",
+    "memoise",
+    "mixsqp",
+    "reshape",
+    "sass",
+    "scales",
+    "vctrs",
+    "bslib",
+    "ggplot2",
+    "gridExtra",
+    "pillar",
+    "stringr",
+    "distributional",
+    "rmarkdown",
+    "susieR",
+    "tibble",
+    "htmlwidgets",
+    "posterior",
+    "htmlTable",
+    "Hmisc",
+    "bcf"
+  ],
+  "packages": [
+    {
+      "package": "Formula",
+      "version": "1.2-6",
+      "depends": [
+        "stats"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.0.0",
+          "field": "Depends"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Depends"
+        }
+      },
+      "license": "GPL-2 | GPL-3",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "Formula_1.2-6.tar.gz",
+      "sha256": "7e611ac371c045e100a6205d92fe5104001942673798f970290fea12e33bfd37",
+      "bytes": 47339,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/Formula_1.2-6.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/Formula/Formula_1.2-6.tar.gz",
+        "https://cran.r-project.org/src/contrib/Formula_1.2-6.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/Formula/Formula_1.2-6.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "Formula_1.2-6.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/Formula_1.2-6.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/Formula_1.2-6.zip"
+        ],
+        "sha256": "a51be908368ac3eb7dc010372ef7eda70722566161b09223cfef613d858c0b44",
+        "bytes": 82430,
+        "r_minor": "4.5",
+        "version": "1.2-6",
+        "built": "R 4.5.3; ; 2026-10-16 17:18:20 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "Hmisc",
+      "version": "5.3-0",
+      "depends": [
+        "Formula",
+        "base64enc",
+        "cluster",
+        "colorspace",
+        "data.table",
+        "foreign",
+        "ggplot2",
+        "grid",
+        "gridExtra",
+        "gtable",
+        "htmlTable",
+        "htmltools",
+        "knitr",
+        "methods",
+        "nnet",
+        "rmarkdown",
+        "rpart",
+        "viridisLite"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.2.0",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "ggplot2": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "cluster": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rpart": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "nnet": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "foreign": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "gtable": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grid": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "gridExtra": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "data.table": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "htmlTable": {
+          "operator": ">=",
+          "version": "1.11.0",
+          "field": "Imports"
+        },
+        "viridisLite": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "htmltools": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "base64enc": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "colorspace": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rmarkdown": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "knitr": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "Formula": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "GPL (>= 2)",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "Hmisc_5.3-0.tar.gz",
+      "sha256": "11005db1266040f864de3f7f16ac7b533cce2a57a47aad14806d7fff686ca60d",
+      "bytes": 940531,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/Hmisc_5.3-0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/Hmisc/Hmisc_5.3-0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Hmisc_5.3-0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/Hmisc/Hmisc_5.3-0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "Hmisc/COPYING",
+          "sha256": "c12bef243759f6ce1078c448535eeaa26e2889fa8456c5ff43b43202f5af8e75",
+          "bytes": 754
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "Hmisc_5.3-0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/Hmisc_5.3-0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/Hmisc_5.3-0.zip"
+        ],
+        "sha256": "8838c7fffb267db74fdc9977cf54246f44371224a71cb4321068deb379f92d8d",
+        "bytes": 3907026,
+        "r_minor": "4.5",
+        "version": "5.3-0",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 20:51:24 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "R6",
+      "version": "2.6.1",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.6",
+          "field": "Depends"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "R6_2.6.1.tar.gz",
+      "sha256": "59c6eba8b1b912eb7e104f65053235604be853425ee67c152ac4e86a1f2073b4",
+      "bytes": 64507,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/R6_2.6.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/R6/R6_2.6.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/R6_2.6.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/R6/R6_2.6.1.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "R6/LICENSE",
+          "sha256": "4a241a4eb733aa770ae6b578cb43b8b16f0fc203c92ef3cd00e4189e0302dcf3",
+          "bytes": 40
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "R6_2.6.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/R6_2.6.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/R6_2.6.1.zip"
+        ],
+        "sha256": "734915b487ed45b5abfe65cfc2247141880618305191e5aaa69f0d3fe44d5067",
+        "bytes": 88703,
+        "r_minor": "4.5",
+        "version": "2.6.1",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "RColorBrewer",
+      "version": "1.1-3",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.0.0",
+          "field": "Depends"
+        }
+      },
+      "license": "Apache License 2.0",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "RColorBrewer_1.1-3.tar.gz",
+      "sha256": "4f42f5423c45688b39f492c7892d93f37b4541831c8ffb140364d2bd89031ac0",
+      "bytes": 11638,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/RColorBrewer_1.1-3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/RColorBrewer/RColorBrewer_1.1-3.tar.gz",
+        "https://cran.r-project.org/src/contrib/RColorBrewer_1.1-3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/RColorBrewer/RColorBrewer_1.1-3.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "RColorBrewer/inst/COPYING",
+          "sha256": "7c099f4fea951e648742c4e8bbfc6e87b5ddf79aabdf793cd9e4474ec50f671f",
+          "bytes": 2122
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "RColorBrewer_1.1-3.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/RColorBrewer_1.1-3.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/RColorBrewer_1.1-3.zip"
+        ],
+        "sha256": "2c43fa8a49b5f3a5f7011e2e948e5bfcdeca938a0bbc68b5aebdbab5c1bd57fa",
+        "bytes": 54811,
+        "r_minor": "4.5",
+        "version": "1.1-3",
+        "built": "R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "Rcpp",
+      "version": "1.1.1-1.1",
+      "reference_windows_version": "1.1.1-1",
+      "depends": [
+        "methods",
+        "utils"
+      ],
+      "license": "GPL (>= 2)",
+      "filename": "Rcpp_1.1.1-1.1.tar.gz",
+      "sha256": "32e5d5fee4080c8ca315f31b74c3eaa6367a1900e92e860e00390c9565f5fbe1",
+      "bytes": 1883279,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/Rcpp_1.1.1-1.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/Rcpp/Rcpp_1.1.1-1.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Rcpp_1.1.1-1.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/Rcpp/Rcpp_1.1.1-1.1.tar.gz"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.5.0",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "license_files": [],
+      "source_lock": "runtime_r.lock.json",
+      "cache_subdirectory": "r"
+    },
+    {
+      "package": "RcppArmadillo",
+      "version": "15.2.4-1",
+      "reference_windows_version": "15.2.4-1",
+      "depends": [
+        "Rcpp",
+        "methods",
+        "stats",
+        "utils"
+      ],
+      "license": "GPL (>= 2)",
+      "filename": "RcppArmadillo_15.2.4-1.tar.gz",
+      "sha256": "7c977b191569d5743f092c134411a6c6d408a588f5b482b9b7b1d9b1f3865405",
+      "bytes": 2125784,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/RcppArmadillo_15.2.4-1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/RcppArmadillo/RcppArmadillo_15.2.4-1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/RcppArmadillo_15.2.4-1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/RcppArmadillo/RcppArmadillo_15.2.4-1.tar.gz"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.3.0",
+          "field": "Depends"
+        },
+        "Rcpp": {
+          "operator": ">=",
+          "version": "1.0.12",
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "license_files": [],
+      "source_lock": "runtime_r.lock.json",
+      "cache_subdirectory": "r"
+    },
+    {
+      "package": "RcppParallel",
+      "version": "6.2.1",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.6.0",
+          "field": "Depends"
+        }
+      },
+      "license": "GPL (>= 3)",
+      "needs_compilation": "yes",
+      "system_requirements": "CMake (>= 3.5)",
+      "filename": "RcppParallel_6.2.1.tar.gz",
+      "sha256": "6d076439020f64f502552ae924e93f62b6fefd2bb5c193987751dc7a48826ebc",
+      "bytes": 761652,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/RcppParallel_6.2.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/RcppParallel/RcppParallel_6.2.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/RcppParallel_6.2.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/RcppParallel/RcppParallel_6.2.1.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "RcppParallel_6.2.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/RcppParallel_6.2.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/RcppParallel_6.2.1.zip"
+        ],
+        "sha256": "a82912aa665f3484aad6a62f5285c3106261604366ffdf521cf4fe30388ad24a",
+        "bytes": 2108827,
+        "r_minor": "4.5",
+        "version": "6.2.1",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:18:34 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "S7",
+      "version": "0.2.2",
+      "depends": [
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.5.0",
+          "field": "Depends"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "S7_0.2.2.tar.gz",
+      "sha256": "6f33245dde05b74265b1c4d379e034bc3a8923d41e7b52e6e75a75ce97d42af7",
+      "bytes": 184632,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/S7_0.2.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/S7/S7_0.2.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/S7_0.2.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/S7/S7_0.2.2.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "S7/LICENSE",
+          "sha256": "c39eb4640bddc380df2aacd97adaff860fcc01463562520f3fbdbd5825a83da6",
+          "bytes": 40
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "S7_0.2.2.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/S7_0.2.2.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/S7_0.2.2.zip"
+        ],
+        "sha256": "b13a4db9cb2ee895f2f9b55f847ffdc7dcda9026f916f9b0d7e5f953ae58829c",
+        "bytes": 349832,
+        "r_minor": "4.5",
+        "version": "0.2.2",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "abind",
+      "version": "1.4-8",
+      "reference_windows_version": "1.4-8",
+      "depends": [
+        "methods",
+        "utils"
+      ],
+      "license": "MIT + file LICENSE",
+      "filename": "abind_1.4-8.tar.gz",
+      "sha256": "264a051b523ceae1795a0879e7768949ea55c586ac8db0adf1f5ebeddd2623e1",
+      "bytes": 21974,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/abind_1.4-8.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/abind/abind_1.4-8.tar.gz",
+        "https://cloud.r-project.org/src/contrib/abind_1.4-8.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/abind/abind_1.4-8.tar.gz"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "1.5.0",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "license_files": [
+        {
+          "path": "abind/LICENSE",
+          "sha256": "c7a5925c45e5076eaa85d3a64a6193fa3a6cbac4677c79eacb6f482e1f43af86",
+          "bytes": 52
+        }
+      ],
+      "source_lock": "runtime_r.lock.json",
+      "cache_subdirectory": "r"
+    },
+    {
+      "package": "backports",
+      "version": "1.5.1",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.0.0",
+          "field": "Depends"
+        }
+      },
+      "license": "GPL-2 | GPL-3",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "backports_1.5.1.tar.gz",
+      "sha256": "b8eeeabe3c27e1486f43e0b18dae57f0e870dd7c6979d3668df76bf0d4735bad",
+      "bytes": 30108,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/backports_1.5.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/backports/backports_1.5.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/backports_1.5.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/backports/backports_1.5.1.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "backports_1.5.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/backports_1.5.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/backports_1.5.1.zip"
+        ],
+        "sha256": "a51fcd24a3d01e999ebe08e1455f4e2ddc8f9bc13f3b1964480eec82168dac3c",
+        "bytes": 124360,
+        "r_minor": "4.5",
+        "version": "1.5.1",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-04-11 23:53:41 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "base64enc",
+      "version": "0.1-6",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.9.0",
+          "field": "Depends"
+        }
+      },
+      "license": "GPL-2 | GPL-3",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "base64enc_0.1-6.tar.gz",
+      "sha256": "3c7e9d22f7409fa2989008fa6e980c3dd8e2693eb20676acf2470ae7addb0816",
+      "bytes": 9418,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/base64enc_0.1-6.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/base64enc/base64enc_0.1-6.tar.gz",
+        "https://cran.r-project.org/src/contrib/base64enc_0.1-6.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/base64enc/base64enc_0.1-6.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "base64enc_0.1-6.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/base64enc_0.1-6.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/base64enc_0.1-6.zip"
+        ],
+        "sha256": "905e457667e95c2550f644475b6ab770ff0e1e43b4eab8b2efe533bad8049a3e",
+        "bytes": 35355,
+        "r_minor": "4.5",
+        "version": "0.1-6",
+        "built": "R 4.5.2; x86_64-w64-mingw32; 2026-02-06 00:51:45 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "bcf",
+      "version": "2.0.2",
+      "depends": [
+        "Hmisc",
+        "Rcpp",
+        "RcppArmadillo",
+        "RcppParallel",
+        "coda",
+        "doParallel",
+        "foreach",
+        "matrixStats",
+        "parallel"
+      ],
+      "dependency_constraints": {
+        "Rcpp": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "RcppParallel": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "coda": {
+          "operator": ">=",
+          "version": "0.19.3",
+          "field": "Imports"
+        },
+        "Hmisc": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "parallel": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "doParallel": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "foreach": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "matrixStats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "RcppArmadillo": {
+          "operator": null,
+          "version": null,
+          "field": "LinkingTo"
+        }
+      },
+      "license": "GPL-3",
+      "needs_compilation": "yes",
+      "system_requirements": "GNU make",
+      "filename": "bcf_2.0.2.tar.gz",
+      "sha256": "44ba07cbb4a7216de3958c1736987b3160a113edea4efcd71f620f77603ae228",
+      "bytes": 1416535,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/bcf_2.0.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/bcf/bcf_2.0.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/bcf_2.0.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/bcf/bcf_2.0.2.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "bcf_2.0.2.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/bcf_2.0.2.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/bcf_2.0.2.zip"
+        ],
+        "sha256": "d503258d15e8aecd52c864585a3512a368a989bf2932aa451900ec269af6dda6",
+        "bytes": 1272873,
+        "r_minor": "4.5",
+        "version": "2.0.2",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 21:03:41 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "bslib",
+      "version": "0.12.0",
+      "depends": [
+        "base64enc",
+        "cachem",
+        "fastmap",
+        "grDevices",
+        "htmltools",
+        "jquerylib",
+        "jsonlite",
+        "lifecycle",
+        "memoise",
+        "mime",
+        "rlang",
+        "sass"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.10",
+          "field": "Depends"
+        },
+        "base64enc": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "cachem": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "fastmap": {
+          "operator": ">=",
+          "version": "1.1.1",
+          "field": "Imports"
+        },
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "htmltools": {
+          "operator": ">=",
+          "version": "0.5.8",
+          "field": "Imports"
+        },
+        "jquerylib": {
+          "operator": ">=",
+          "version": "0.1.3",
+          "field": "Imports"
+        },
+        "jsonlite": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "lifecycle": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "memoise": {
+          "operator": ">=",
+          "version": "2.0.1",
+          "field": "Imports"
+        },
+        "mime": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "sass": {
+          "operator": ">=",
+          "version": "0.4.9",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "bslib_0.12.0.tar.gz",
+      "sha256": "26fc11793dc1fdccd6d8d2fc1d638c29c47aa0c2e5cbadc6a35af3819f5446d1",
+      "bytes": 5847376,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/bslib_0.12.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/bslib/bslib_0.12.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/bslib_0.12.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/bslib/bslib_0.12.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "bslib/LICENSE",
+          "sha256": "d0890e15506c0f88ca248295456f05923cefe75d7024d0bc6a58de92dfd9e831",
+          "bytes": 53
+        },
+        {
+          "path": "bslib/inst/lib/bsw5/LICENSE",
+          "sha256": "af0520cd61f5231a8e158cbbeb79c837f8d65d0b288c14fae8d648f9e6204ce1",
+          "bytes": 1078
+        },
+        {
+          "path": "bslib/inst/lib/bs3/LICENSE",
+          "sha256": "a6dab1d4cee607c12fa4390e73caa85a1c8f109b5864a3bb0c908c96bd084f52",
+          "bytes": 1130
+        },
+        {
+          "path": "bslib/inst/lib/bsw4/LICENSE",
+          "sha256": "af0520cd61f5231a8e158cbbeb79c837f8d65d0b288c14fae8d648f9e6204ce1",
+          "bytes": 1078
+        },
+        {
+          "path": "bslib/inst/lib/bsw3/LICENSE",
+          "sha256": "af0520cd61f5231a8e158cbbeb79c837f8d65d0b288c14fae8d648f9e6204ce1",
+          "bytes": 1078
+        },
+        {
+          "path": "bslib/inst/lib/bs4/LICENSE",
+          "sha256": "5b30317c9c35bb6f05101c501de866cc6852ab9b655dcf5941733f6644c3ebd0",
+          "bytes": 1131
+        },
+        {
+          "path": "bslib/inst/lib/bs5/LICENSE",
+          "sha256": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51",
+          "bytes": 1093
+        },
+        {
+          "path": "bslib/inst/lib/bs-colorpicker/LICENSE",
+          "sha256": "1250a79991dafca5d6a0fc6e2c56547e98b28c435cf27b2e9ad359e5b3f0cd7e",
+          "bytes": 1069
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "bslib_0.12.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/bslib_0.12.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/bslib_0.12.0.zip"
+        ],
+        "sha256": "9bbc875135d1dbf3e93297df18f6ae624cd5c4e08b52d0704705dd0c19b3a3ff",
+        "bytes": 6492118,
+        "r_minor": "4.5",
+        "version": "0.12.0",
+        "built": "R 4.5.3; ; 2026-10-16 19:21:05 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "cachem",
+      "version": "1.1.0",
+      "depends": [
+        "fastmap",
+        "rlang"
+      ],
+      "dependency_constraints": {
+        "rlang": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "fastmap": {
+          "operator": ">=",
+          "version": "1.2.0",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "cachem_1.1.0.tar.gz",
+      "sha256": "550839fc2ae5d865db475ba2c1714144f07fa0c052c72135b0e4a70287492e21",
+      "bytes": 27192,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/cachem_1.1.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/cachem/cachem_1.1.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/cachem_1.1.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/cachem/cachem_1.1.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "cachem/LICENSE",
+          "sha256": "8841acac0442c5454cd9e9dbde2ccf355c16aaa542c728e634fe67cf351c98e3",
+          "bytes": 49
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "cachem_1.1.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/cachem_1.1.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/cachem_1.1.0.zip"
+        ],
+        "sha256": "96453d420c281f00435ef0dfa25678606b31570ab768b71e8ff59307b3f2dabe",
+        "bytes": 74092,
+        "r_minor": "4.5",
+        "version": "1.1.0",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 18:17:28 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "checkmate",
+      "version": "2.3.4",
+      "depends": [
+        "backports",
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.0.0",
+          "field": "Depends"
+        },
+        "backports": {
+          "operator": ">=",
+          "version": "1.1.0",
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "BSD_3_clause + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "checkmate_2.3.4.tar.gz",
+      "sha256": "95e1068dee07d95c5e616dfd66e622cf245821acd358a77e790118c34ebd85ca",
+      "bytes": 252516,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/checkmate_2.3.4.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/checkmate/checkmate_2.3.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/checkmate_2.3.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/checkmate/checkmate_2.3.4.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "checkmate/LICENSE",
+          "sha256": "aaa210d25915929eb1a17890e3416fbf0e46bcddfe4d02029a8d51f23c61ce79",
+          "bytes": 72
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "checkmate_2.3.4.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/checkmate_2.3.4.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/checkmate_2.3.4.zip"
+        ],
+        "sha256": "7e5c1e5aa4566c167bf6745be0fdba2470369aa972355fb01d0f873a9265fcb4",
+        "bytes": 775681,
+        "r_minor": "4.5",
+        "version": "2.3.4",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:18:13 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "cli",
+      "version": "3.6.6",
+      "depends": [
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.4",
+          "field": "Depends"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "cli_3.6.6.tar.gz",
+      "sha256": "b2b58d6dd82f5798b335e39c00591686a01fd3e94399ef898e146173e36f18f9",
+      "bytes": 644134,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/cli_3.6.6.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/cli/cli_3.6.6.tar.gz",
+        "https://cran.r-project.org/src/contrib/cli_3.6.6.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/cli/cli_3.6.6.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "cli/LICENSE",
+          "sha256": "7ca9da25537a5e7e628150a0e6e60de2eaad6c4d5f2d64e4cc63e75aa053e591",
+          "bytes": 41
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "cli_3.6.6.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/cli_3.6.6.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/cli_3.6.6.zip"
+        ],
+        "sha256": "8c45d3385f4bbe0958bd48d49ea8eb7cb019f8bfb22659c340cf876ff9ead173",
+        "bytes": 1408023,
+        "r_minor": "4.5",
+        "version": "3.6.6",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:42 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "coda",
+      "version": "0.19-4.1",
+      "depends": [
+        "lattice"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.14.0",
+          "field": "Depends"
+        },
+        "lattice": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "GPL (>= 2)",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "coda_0.19-4.1.tar.gz",
+      "sha256": "f4b451d86fbb56ff9ade043ddd6b0944368c37d0dad12d02837750ecdc708ad6",
+      "bytes": 74301,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/coda_0.19-4.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/coda/coda_0.19-4.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/coda_0.19-4.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/coda/coda_0.19-4.1.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "coda_0.19-4.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/coda_0.19-4.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/coda_0.19-4.1.zip"
+        ],
+        "sha256": "5383b57f1fee9962dcfa4ac48ca35cd3c5ca9f65e39736c81aedf91477848ddf",
+        "bytes": 331713,
+        "r_minor": "4.5",
+        "version": "0.19-4.1",
+        "built": "R 4.5.3; ; 2026-10-16 17:18:19 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "colorspace",
+      "version": "2.1-4",
+      "depends": [
+        "grDevices",
+        "graphics",
+        "methods",
+        "stats"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.0.0",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Depends"
+        },
+        "graphics": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "BSD_3_clause + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "colorspace_2.1-4.tar.gz",
+      "sha256": "3bb168c19772bc3f11d15933da008d96505376eab31cb5b3106392a322e9c62c",
+      "bytes": 2149687,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/colorspace_2.1-4.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/colorspace/colorspace_2.1-4.tar.gz",
+        "https://cran.r-project.org/src/contrib/colorspace_2.1-4.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/colorspace/colorspace_2.1-4.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "colorspace/LICENSE",
+          "sha256": "f91887789da4fc1f1184fffe89c342a2cc35e449e390ae26f4e5608c41557c57",
+          "bytes": 288
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "colorspace_2.1-4.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/colorspace_2.1-4.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/colorspace_2.1-4.zip"
+        ],
+        "sha256": "432297405cd24b75133584d78919e864377a9fe8d64fe1ee1944005681b82fa1",
+        "bytes": 2676217,
+        "r_minor": "4.5",
+        "version": "2.1-4",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:18:21 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "cpp11",
+      "version": "0.5.5",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.0.0",
+          "field": "Depends"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "cpp11_0.5.5.tar.gz",
+      "sha256": "72486beb0605c1229bf3d422cd536224af8dc09bd389a3116f62f4c7705c62f4",
+      "bytes": 304823,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/cpp11_0.5.5.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/cpp11/cpp11_0.5.5.tar.gz",
+        "https://cran.r-project.org/src/contrib/cpp11_0.5.5.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/cpp11/cpp11_0.5.5.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "cpp11/LICENSE",
+          "sha256": "84119b56da00767ba3cd75a7a0b37dd9bf974b8760fb425cb36bd72dcf004612",
+          "bytes": 49
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "cpp11_0.5.5.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/cpp11_0.5.5.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/cpp11_0.5.5.zip"
+        ],
+        "sha256": "797a765c8eecd097f6b58fc5789801c7013a9eb97bd6a09b3ae6035b39930124",
+        "bytes": 324540,
+        "r_minor": "4.5",
+        "version": "0.5.5",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:41 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "crayon",
+      "version": "1.5.3",
+      "depends": [
+        "grDevices",
+        "methods",
+        "utils"
+      ],
+      "dependency_constraints": {
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "crayon_1.5.3.tar.gz",
+      "sha256": "3e74a0685541efb5ea763b92cfd5c859df71c46b0605967a0b5dbb7326e9da69",
+      "bytes": 40396,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/crayon_1.5.3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/crayon/crayon_1.5.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/crayon_1.5.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/crayon/crayon_1.5.3.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "crayon/LICENSE",
+          "sha256": "4e894cd8664a6c3a3af970093eec09e41f3bbb0943fb6514f2e48bbb6b8af705",
+          "bytes": 44
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "crayon_1.5.3.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/crayon_1.5.3.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/crayon_1.5.3.zip"
+        ],
+        "sha256": "fea160927abe4103cb332e4f19341c17c2e75e5875b19a25310772846a1a4cee",
+        "bytes": 166470,
+        "r_minor": "4.5",
+        "version": "1.5.3",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "data.table",
+      "version": "1.18.6.1",
+      "depends": [
+        "methods"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.4.0",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MPL-2.0 | file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "data.table_1.18.6.1.tar.gz",
+      "sha256": "f2846f45fbbdfe886f05fa7489314a56ae0f3352ae5bc1070b0cdd4f44ffa1f5",
+      "bytes": 6028881,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/data.table_1.18.6.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/data.table/data.table_1.18.6.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/data.table_1.18.6.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/data.table/data.table_1.18.6.1.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "data.table/LICENSE",
+          "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+          "bytes": 16726
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "data.table_1.18.6.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/data.table_1.18.6.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/data.table_1.18.6.1.zip"
+        ],
+        "sha256": "6a67dad468da9d9079920526e2f56e20fcc947756656b5672ab4fcb3030ba677",
+        "bytes": 3210230,
+        "r_minor": "4.5",
+        "version": "1.18.6.1",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:42 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "digest",
+      "version": "0.6.39",
+      "depends": [
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.3.0",
+          "field": "Depends"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "GPL (>= 2)",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "digest_0.6.39.tar.gz",
+      "sha256": "8bf048b49b2d17077138fae758bda56bbd53278d9437f2fdeaedf979c90a13c9",
+      "bytes": 236629,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/digest_0.6.39.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/digest/digest_0.6.39.tar.gz",
+        "https://cran.r-project.org/src/contrib/digest_0.6.39.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/digest/digest_0.6.39.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "digest_0.6.39.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/digest_0.6.39.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/digest_0.6.39.zip"
+        ],
+        "sha256": "c61e0bc52827bc98fc1117c1f0cad0701d36c6d9301b3ccdb01a814e4bc5bec0",
+        "bytes": 226425,
+        "r_minor": "4.5",
+        "version": "0.6.39",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "distributional",
+      "version": "0.9.0",
+      "depends": [
+        "generics",
+        "lifecycle",
+        "numDeriv",
+        "pillar",
+        "rlang",
+        "stats",
+        "utils",
+        "vctrs"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.0.0",
+          "field": "Depends"
+        },
+        "vctrs": {
+          "operator": ">=",
+          "version": "0.3.0",
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "0.4.5",
+          "field": "Imports"
+        },
+        "generics": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "numDeriv": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "lifecycle": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "pillar": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "GPL-3",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "distributional_0.9.0.tar.gz",
+      "sha256": "1ed9f98e6366665db372b6a048c1b598c66a03e104e572472c96417642bf7226",
+      "bytes": 187535,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/distributional_0.9.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/distributional/distributional_0.9.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/distributional_0.9.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/distributional/distributional_0.9.0.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "distributional_0.9.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/distributional_0.9.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/distributional_0.9.0.zip"
+        ],
+        "sha256": "f550eccdb86899f02ed60253d0060cf3db003e50811dbd9aa038391ad709c9e2",
+        "bytes": 702394,
+        "r_minor": "4.5",
+        "version": "0.9.0",
+        "built": "R 4.5.3; ; 2026-10-16 19:54:32 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "doParallel",
+      "version": "1.0.17",
+      "depends": [
+        "foreach",
+        "iterators",
+        "parallel",
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.14.0",
+          "field": "Depends"
+        },
+        "foreach": {
+          "operator": ">=",
+          "version": "1.2.0",
+          "field": "Depends"
+        },
+        "iterators": {
+          "operator": ">=",
+          "version": "1.0.0",
+          "field": "Depends"
+        },
+        "parallel": {
+          "operator": null,
+          "version": null,
+          "field": "Depends"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Depends"
+        }
+      },
+      "license": "GPL-2",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "doParallel_1.0.17.tar.gz",
+      "sha256": "b96a25ad105a654d70c7b4ca27290dc9967bc47f4668b2763927a886b178abd7",
+      "bytes": 164254,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/doParallel_1.0.17.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/doParallel/doParallel_1.0.17.tar.gz",
+        "https://cran.r-project.org/src/contrib/doParallel_1.0.17.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/doParallel/doParallel_1.0.17.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "doParallel_1.0.17.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/doParallel_1.0.17.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/doParallel_1.0.17.zip"
+        ],
+        "sha256": "dbdcb765ab5795e63b3ff73c98429c919dd54baf3d165b0cb56a46cba8603a66",
+        "bytes": 192342,
+        "r_minor": "4.5",
+        "version": "1.0.17",
+        "built": "R 4.5.3; ; 2026-10-16 18:51:23 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "evaluate",
+      "version": "1.0.5",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.6.0",
+          "field": "Depends"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "evaluate_1.0.5.tar.gz",
+      "sha256": "47aac79f889a828a5f8b4756cb972d7c2966bb984cbae17a4bd2389a73270794",
+      "bytes": 39322,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/evaluate_1.0.5.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/evaluate/evaluate_1.0.5.tar.gz",
+        "https://cran.r-project.org/src/contrib/evaluate_1.0.5.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/evaluate/evaluate_1.0.5.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "evaluate/LICENSE",
+          "sha256": "706274b3ebe600ffde19479bac28d8f25aaae75556c580db36f67ed07594de69",
+          "bytes": 46
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "evaluate_1.0.5.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/evaluate_1.0.5.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/evaluate_1.0.5.zip"
+        ],
+        "sha256": "11e96b2c9255a7de80b9b7af18088f88d64448a64f2dbdf26718707bffe6580a",
+        "bytes": 105379,
+        "r_minor": "4.5",
+        "version": "1.0.5",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:39 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "farver",
+      "version": "2.1.2",
+      "depends": [],
+      "dependency_constraints": {},
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "farver_2.1.2.tar.gz",
+      "sha256": "528823b95daab4566137711f1c842027a952bea1b2ae6ff098e2ca512b17fe25",
+      "bytes": 1275981,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/farver_2.1.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/farver/farver_2.1.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/farver_2.1.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/farver/farver_2.1.2.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "farver/LICENSE",
+          "sha256": "24ba6a50d5d62be8d2def5bd6735022f3c7eb24af83db65b322c47f1831b4b78",
+          "bytes": 49
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "farver_2.1.2.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/farver_2.1.2.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/farver_2.1.2.zip"
+        ],
+        "sha256": "d6a64975d9bc3ce19f62361de8fdd0c7c23172e0ecbdcf2dfd0e45f1ab2d0684",
+        "bytes": 1523226,
+        "r_minor": "4.5",
+        "version": "2.1.2",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "fastmap",
+      "version": "1.2.0",
+      "depends": [],
+      "dependency_constraints": {},
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "fastmap_1.2.0.tar.gz",
+      "sha256": "b1da04a2915d1d057f3c2525e295ef15016a64e6667eac83a14641bbd83b9246",
+      "bytes": 46710,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/fastmap_1.2.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/fastmap/fastmap_1.2.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/fastmap_1.2.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/fastmap/fastmap_1.2.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "fastmap/LICENSE",
+          "sha256": "88cb13bc72ae6e9422255d9923b9666f0aedbaaf8d0462f55bd09282d4d7fd28",
+          "bytes": 49
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "fastmap_1.2.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/fastmap_1.2.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/fastmap_1.2.0.zip"
+        ],
+        "sha256": "bb59f6ee15fccb23743a9f7f2e4010151bc92fa67a852bddbff623c77eff1bb0",
+        "bytes": 137976,
+        "r_minor": "4.5",
+        "version": "1.2.0",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "fontawesome",
+      "version": "0.5.3",
+      "depends": [
+        "htmltools",
+        "rlang"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.3.0",
+          "field": "Depends"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.0.6",
+          "field": "Imports"
+        },
+        "htmltools": {
+          "operator": ">=",
+          "version": "0.5.1.1",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "fontawesome_0.5.3.tar.gz",
+      "sha256": "1b1909d0fad5ec4c658f5c628a195b9bd93d544afa957e68e897224cfb81fb4f",
+      "bytes": 1320479,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/fontawesome_0.5.3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/fontawesome/fontawesome_0.5.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/fontawesome_0.5.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/fontawesome/fontawesome_0.5.3.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "fontawesome/LICENSE",
+          "sha256": "6367f94119db380714b29ab93e3367b31fd0cfcdf2b1f953790c79be422dd353",
+          "bytes": 54
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "fontawesome_0.5.3.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/fontawesome_0.5.3.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/fontawesome_0.5.3.zip"
+        ],
+        "sha256": "aa88df23f176260105518424c5bd28251f88ed166f968b6fc044f47c41dca857",
+        "bytes": 1391165,
+        "r_minor": "4.5",
+        "version": "0.5.3",
+        "built": "R 4.5.3; ; 2026-10-16 18:51:16 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "foreach",
+      "version": "1.5.2",
+      "depends": [
+        "codetools",
+        "iterators",
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.5.0",
+          "field": "Depends"
+        },
+        "codetools": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "iterators": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "Apache License (== 2.0)",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "foreach_1.5.2.tar.gz",
+      "sha256": "56338d8753f9f68f262cf532fd8a6d0fe25a71a2ff0107f3ce378feb926bafe4",
+      "bytes": 89758,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/foreach_1.5.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/foreach/foreach_1.5.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/foreach_1.5.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/foreach/foreach_1.5.2.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "foreach_1.5.2.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/foreach_1.5.2.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/foreach_1.5.2.zip"
+        ],
+        "sha256": "82a00797dcc877f22c9ca14852df5f9025993d2cdb0f77d808d7af4bc5e384a5",
+        "bytes": 149830,
+        "r_minor": "4.5",
+        "version": "1.5.2",
+        "built": "R 4.5.3; ; 2026-10-16 18:17:30 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "fs",
+      "version": "2.1.0",
+      "depends": [
+        "methods"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.1",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "libuv: libuv-devel (rpm) or libuv1-dev (deb). Alternatively to build the vendored libuv 'cmake' is required. GNU make.",
+      "filename": "fs_2.1.0.tar.gz",
+      "sha256": "7088af1117d65c4ceb144b532e323f197fc8243b1d704bf6edf40774789829cd",
+      "bytes": 1471347,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/fs_2.1.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/fs/fs_2.1.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/fs_2.1.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/fs/fs_2.1.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "fs/LICENSE",
+          "sha256": "b7721969cd4444c9a6ccd2577e3bf4ee03c2d089121269fcca839e1074706a2e",
+          "bytes": 40
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "fs_2.1.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/fs_2.1.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/fs_2.1.0.zip"
+        ],
+        "sha256": "725f239b7201769db2ef893bfd08017c91f89a0a08d75584bfeaf679da1d0d4a",
+        "bytes": 423707,
+        "r_minor": "4.5",
+        "version": "2.1.0",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "generics",
+      "version": "0.1.4",
+      "depends": [
+        "methods"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.6",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "generics_0.1.4.tar.gz",
+      "sha256": "bbe95a097792d38fc3b7e677738af1b95b66ea5e5017e33b8beac6a6088d0801",
+      "bytes": 47224,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/generics_0.1.4.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/generics/generics_0.1.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/generics_0.1.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/generics/generics_0.1.4.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "generics/LICENSE",
+          "sha256": "ff0eda985f01ac9a3863994da579f47ede323b80108ccedd6dd263418639baaa",
+          "bytes": 46
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "generics_0.1.4.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/generics_0.1.4.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/generics_0.1.4.zip"
+        ],
+        "sha256": "285bc9fec3cb4b7a0ba82fcdece5b6f90b8e6565d79b480c6cc5507992a34041",
+        "bytes": 84010,
+        "r_minor": "4.5",
+        "version": "0.1.4",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:39 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "ggplot2",
+      "version": "4.0.3",
+      "depends": [
+        "S7",
+        "cli",
+        "grDevices",
+        "grid",
+        "gtable",
+        "isoband",
+        "lifecycle",
+        "rlang",
+        "scales",
+        "stats",
+        "vctrs",
+        "withr"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.1",
+          "field": "Depends"
+        },
+        "cli": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grid": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "gtable": {
+          "operator": ">=",
+          "version": "0.3.6",
+          "field": "Imports"
+        },
+        "isoband": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "lifecycle": {
+          "operator": ">",
+          "version": "1.0.1",
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.1.0",
+          "field": "Imports"
+        },
+        "S7": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "scales": {
+          "operator": ">=",
+          "version": "1.4.0",
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "vctrs": {
+          "operator": ">=",
+          "version": "0.6.0",
+          "field": "Imports"
+        },
+        "withr": {
+          "operator": ">=",
+          "version": "2.5.0",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "ggplot2_4.0.3.tar.gz",
+      "sha256": "690224bd61642b6222adb109470988e87f786e193cca77a15c0923cf9da73fa5",
+      "bytes": 6327703,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/ggplot2_4.0.3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/ggplot2/ggplot2_4.0.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/ggplot2_4.0.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/ggplot2/ggplot2_4.0.3.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "ggplot2/LICENSE",
+          "sha256": "4fe3d57081473525c4267a88d5a231526b7fb7e7b645c43ba16608880fed8689",
+          "bytes": 57
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "ggplot2_4.0.3.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/ggplot2_4.0.3.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/ggplot2_4.0.3.zip"
+        ],
+        "sha256": "584968d42f145da5c3c5b044ad462db3c2cc1275c5450e25d9cc0d83bc3dff84",
+        "bytes": 8465433,
+        "r_minor": "4.5",
+        "version": "4.0.3",
+        "built": "R 4.5.3; ; 2026-10-16 19:20:59 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "glue",
+      "version": "1.8.1",
+      "depends": [
+        "methods"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.1",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "glue_1.8.1.tar.gz",
+      "sha256": "1c55905d3efc3d5c199ceb0bd12218e97f0d4c64df6038ff41ecef415478a122",
+      "bytes": 129786,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/glue_1.8.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/glue/glue_1.8.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/glue_1.8.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/glue/glue_1.8.1.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "glue/LICENSE",
+          "sha256": "df91fc6693975392fe1d13934181f520bda494e6fc1ddaa34a267b43859ab1ac",
+          "bytes": 42
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "glue_1.8.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/glue_1.8.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/glue_1.8.1.zip"
+        ],
+        "sha256": "8e1eb7eefb9c06160e6bfd1ad398900b7248306c0a74105f2f14f08c4741aeea",
+        "bytes": 189687,
+        "r_minor": "4.5",
+        "version": "1.8.1",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:38 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "gridExtra",
+      "version": "2.3.1",
+      "depends": [
+        "grDevices",
+        "graphics",
+        "grid",
+        "gtable",
+        "utils"
+      ],
+      "dependency_constraints": {
+        "gtable": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grid": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "graphics": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "GPL (>= 2)",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "gridExtra_2.3.1.tar.gz",
+      "sha256": "de42e501ac2c6a70bd0ffc18d7703e9b0e6b878c610df09756183c3e52445c82",
+      "bytes": 480742,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/gridExtra_2.3.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/gridExtra/gridExtra_2.3.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/gridExtra_2.3.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/gridExtra/gridExtra_2.3.1.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "gridExtra_2.3.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/gridExtra_2.3.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/gridExtra_2.3.1.zip"
+        ],
+        "sha256": "1782f8a503b8edf009a195fb31c9d41b94fbcc57f8b52cf0ce5a5c85aced64fc",
+        "bytes": 530184,
+        "r_minor": "4.5",
+        "version": "2.3.1",
+        "built": "R 4.5.3; ; 2026-10-16 18:51:28 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "gtable",
+      "version": "0.3.6",
+      "depends": [
+        "cli",
+        "glue",
+        "grid",
+        "lifecycle",
+        "rlang",
+        "stats"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.0",
+          "field": "Depends"
+        },
+        "cli": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "glue": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grid": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "lifecycle": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.1.0",
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "gtable_0.3.6.tar.gz",
+      "sha256": "d305a5fa11278b649d2d8edc5288bf28009be888a42be58ff8714018e49de0ef",
+      "bytes": 148148,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/gtable_0.3.6.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/gtable/gtable_0.3.6.tar.gz",
+        "https://cran.r-project.org/src/contrib/gtable_0.3.6.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/gtable/gtable_0.3.6.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "gtable/LICENSE",
+          "sha256": "1f1be06843cb4cc8e2668c79c16ddc7d6387cc0aa5c2c099d8074b572393a50f",
+          "bytes": 44
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "gtable_0.3.6.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/gtable_0.3.6.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/gtable_0.3.6.zip"
+        ],
+        "sha256": "8d95828a76cf0c96fdade4c7401c78cd1a158dd369bf9187d73dc3239de86a42",
+        "bytes": 251438,
+        "r_minor": "4.5",
+        "version": "0.3.6",
+        "built": "R 4.5.3; ; 2026-10-16 18:51:18 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "highr",
+      "version": "0.12",
+      "depends": [
+        "xfun"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.3.0",
+          "field": "Depends"
+        },
+        "xfun": {
+          "operator": ">=",
+          "version": "0.18",
+          "field": "Imports"
+        }
+      },
+      "license": "GPL",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "highr_0.12.tar.gz",
+      "sha256": "e8e1d6460022a9948799602d6b95dc78fbfa318ff6f0627e95c20b7190fc612b",
+      "bytes": 13622,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/highr_0.12.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/highr/highr_0.12.tar.gz",
+        "https://cran.r-project.org/src/contrib/highr_0.12.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/highr/highr_0.12.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "highr_0.12.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/highr_0.12.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/highr_0.12.zip"
+        ],
+        "sha256": "1c140a1f478a93612d0e4f6fdbbfe3ff054a4e118b21d1a28d359817eb5b5fb9",
+        "bytes": 44582,
+        "r_minor": "4.5",
+        "version": "0.12",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:37 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "htmlTable",
+      "version": "2.5.0",
+      "depends": [
+        "checkmate",
+        "htmltools",
+        "htmlwidgets",
+        "knitr",
+        "magrittr",
+        "methods",
+        "rstudioapi",
+        "stringr"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.1",
+          "field": "Depends"
+        },
+        "stringr": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "knitr": {
+          "operator": ">=",
+          "version": "1.6",
+          "field": "Imports"
+        },
+        "magrittr": {
+          "operator": ">=",
+          "version": "1.5",
+          "field": "Imports"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "checkmate": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "htmlwidgets": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "htmltools": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rstudioapi": {
+          "operator": ">=",
+          "version": "0.6",
+          "field": "Imports"
+        }
+      },
+      "license": "GPL (>= 3)",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "htmlTable_2.5.0.tar.gz",
+      "sha256": "0f61b0f27408fefc09f17fa3270c8f26d10a1e5a7f0dd26c203d3f961268d828",
+      "bytes": 219431,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/htmlTable_2.5.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/htmlTable/htmlTable_2.5.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/htmlTable_2.5.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/htmlTable/htmlTable_2.5.0.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "htmlTable_2.5.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/htmlTable_2.5.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/htmlTable_2.5.0.zip"
+        ],
+        "sha256": "51b2a3e2c27cdd6c191846c4f1109f6aa005dec6cea332a7cbaa1899af972697",
+        "bytes": 443169,
+        "r_minor": "4.5",
+        "version": "2.5.0",
+        "built": "R 4.5.3; ; 2026-10-16 20:22:57 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "htmltools",
+      "version": "0.5.9",
+      "depends": [
+        "base64enc",
+        "digest",
+        "fastmap",
+        "grDevices",
+        "rlang",
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.14.1",
+          "field": "Depends"
+        },
+        "base64enc": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "digest": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "fastmap": {
+          "operator": ">=",
+          "version": "1.1.0",
+          "field": "Imports"
+        },
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.0.0",
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "GPL (>= 2)",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "htmltools_0.5.9.tar.gz",
+      "sha256": "19308618da485818f69dcfeeadd2ddc81d43a736a74519df7b3fd98e13128afd",
+      "bytes": 135206,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/htmltools_0.5.9.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/htmltools/htmltools_0.5.9.tar.gz",
+        "https://cran.r-project.org/src/contrib/htmltools_0.5.9.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/htmltools/htmltools_0.5.9.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "htmltools_0.5.9.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/htmltools_0.5.9.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/htmltools_0.5.9.zip"
+        ],
+        "sha256": "0f5fa8e96be4c3c6a15e3409c03161a765b3f3eea0169ab88123902fef3b748b",
+        "bytes": 365206,
+        "r_minor": "4.5",
+        "version": "0.5.9",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 18:17:30 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "htmlwidgets",
+      "version": "1.6.4",
+      "depends": [
+        "grDevices",
+        "htmltools",
+        "jsonlite",
+        "knitr",
+        "rmarkdown",
+        "yaml"
+      ],
+      "dependency_constraints": {
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "htmltools": {
+          "operator": ">=",
+          "version": "0.5.7",
+          "field": "Imports"
+        },
+        "jsonlite": {
+          "operator": ">=",
+          "version": "0.9.16",
+          "field": "Imports"
+        },
+        "knitr": {
+          "operator": ">=",
+          "version": "1.8",
+          "field": "Imports"
+        },
+        "rmarkdown": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "yaml": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "htmlwidgets_1.6.4.tar.gz",
+      "sha256": "7cb08f0b30485dac26f72e4056ec4ed8825d1398e8b9f25ed63db228fe3a0ed0",
+      "bytes": 868895,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/htmlwidgets_1.6.4.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/htmlwidgets/htmlwidgets_1.6.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/htmlwidgets_1.6.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/htmlwidgets/htmlwidgets_1.6.4.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "htmlwidgets/LICENSE",
+          "sha256": "8eadcd80f6727adb020ad9a116088d2b253c23b033b129facaaee3f740e5e294",
+          "bytes": 109
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "htmlwidgets_1.6.4.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/htmlwidgets_1.6.4.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/htmlwidgets_1.6.4.zip"
+        ],
+        "sha256": "cbfe8c5bd09e5da2f554438a5571c1ea953e92efc3e7dbd3237fe87be4acf6ac",
+        "bytes": 814054,
+        "r_minor": "4.5",
+        "version": "1.6.4",
+        "built": "R 4.5.3; ; 2026-10-16 20:22:25 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "irlba",
+      "version": "2.3.7",
+      "reference_windows_version": "2.3.7",
+      "depends": [
+        "Matrix",
+        "methods",
+        "stats"
+      ],
+      "license": "GPL-3",
+      "filename": "irlba_2.3.7.tar.gz",
+      "sha256": "33acd384832443df378c2e906440a90a1928f79a57ef324852f0fe846ff66899",
+      "bytes": 391622,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/irlba_2.3.7.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/irlba/irlba_2.3.7.tar.gz",
+        "https://cloud.r-project.org/src/contrib/irlba_2.3.7.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/irlba/irlba_2.3.7.tar.gz"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.6.2",
+          "field": "Depends"
+        },
+        "Matrix": {
+          "operator": null,
+          "version": null,
+          "field": "Depends"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "license_files": [],
+      "source_lock": "runtime_r.lock.json",
+      "cache_subdirectory": "r"
+    },
+    {
+      "package": "isoband",
+      "version": "0.3.0",
+      "depends": [
+        "cli",
+        "cpp11",
+        "grid",
+        "rlang",
+        "utils"
+      ],
+      "dependency_constraints": {
+        "cli": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grid": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "cpp11": {
+          "operator": null,
+          "version": null,
+          "field": "LinkingTo"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "isoband_0.3.0.tar.gz",
+      "sha256": "fe8d3d58ca75bbee32f389152ac0058818f3f76f09c9867949531de7abc424ac",
+      "bytes": 1593511,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/isoband_0.3.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/isoband/isoband_0.3.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/isoband_0.3.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/isoband/isoband_0.3.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "isoband/LICENSE",
+          "sha256": "d7dd63b96136fc5296bfcb6f84a24ef81f74f977dc51ed07ede4f04bfc655ec4",
+          "bytes": 45
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "isoband_0.3.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/isoband_0.3.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/isoband_0.3.0.zip"
+        ],
+        "sha256": "26ecf6db1e94e99cbf2ac4ddea8fce26879a759f3ba81e69aedd3d9151468595",
+        "bytes": 1975142,
+        "r_minor": "4.5",
+        "version": "0.3.0",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 18:17:30 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "iterators",
+      "version": "1.0.14",
+      "depends": [
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.5.0",
+          "field": "Depends"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Depends"
+        }
+      },
+      "license": "Apache License (== 2.0)",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "iterators_1.0.14.tar.gz",
+      "sha256": "cef3075a0930e1408c764e4da56bbadd4f7d14315809df8f38dd51f80ccc677b",
+      "bytes": 300266,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/iterators_1.0.14.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/iterators/iterators_1.0.14.tar.gz",
+        "https://cran.r-project.org/src/contrib/iterators_1.0.14.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/iterators/iterators_1.0.14.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "iterators_1.0.14.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/iterators_1.0.14.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/iterators_1.0.14.zip"
+        ],
+        "sha256": "e1d7b1f7bd4c2f3520436a9d901536d4d7630a997f96c33b001efcefdf3424f8",
+        "bytes": 353866,
+        "r_minor": "4.5",
+        "version": "1.0.14",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "jquerylib",
+      "version": "0.1.4",
+      "depends": [
+        "htmltools"
+      ],
+      "dependency_constraints": {
+        "htmltools": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "jquerylib_0.1.4.tar.gz",
+      "sha256": "f0bcc11dcde3a6ff180277e45c24642d3da3c8690900e38f44495efbc9064411",
+      "bytes": 520207,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/jquerylib_0.1.4.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/jquerylib/jquerylib_0.1.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/jquerylib_0.1.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/jquerylib/jquerylib_0.1.4.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "jquerylib/LICENSE",
+          "sha256": "116d00f9491fb1a291c227a354176a374e690d87ed877672dd260f73f1aecca0",
+          "bytes": 44
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "jquerylib_0.1.4.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/jquerylib_0.1.4.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/jquerylib_0.1.4.zip"
+        ],
+        "sha256": "bef944975837db8facdddd5cddbe0157d5f3e8325da91a394d87c73ac4c55434",
+        "bytes": 526156,
+        "r_minor": "4.5",
+        "version": "0.1.4",
+        "built": "R 4.5.3; ; 2026-10-16 18:51:15 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "jsonlite",
+      "version": "2.0.0",
+      "reference_windows_version": "2.0.0",
+      "depends": [
+        "methods"
+      ],
+      "license": "MIT + file LICENSE",
+      "filename": "jsonlite_2.0.0.tar.gz",
+      "sha256": "75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d",
+      "bytes": 1055849,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/jsonlite_2.0.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/jsonlite_2.0.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz"
+      ],
+      "dependency_constraints": {
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Depends"
+        }
+      },
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "license_files": [
+        {
+          "path": "jsonlite/LICENSE",
+          "sha256": "008725198f645358cbb93366529f71300cdc33586bbd0f071e5879a16bacbdb1",
+          "bytes": 41
+        }
+      ],
+      "source_lock": "runtime_r.lock.json",
+      "cache_subdirectory": "r"
+    },
+    {
+      "package": "knitr",
+      "version": "1.52",
+      "depends": [
+        "evaluate",
+        "highr",
+        "methods",
+        "tools",
+        "xfun",
+        "yaml"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.6.0",
+          "field": "Depends"
+        },
+        "evaluate": {
+          "operator": ">=",
+          "version": "0.15",
+          "field": "Imports"
+        },
+        "highr": {
+          "operator": ">=",
+          "version": "0.11",
+          "field": "Imports"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "tools": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "xfun": {
+          "operator": ">=",
+          "version": "0.52",
+          "field": "Imports"
+        },
+        "yaml": {
+          "operator": ">=",
+          "version": "2.1.19",
+          "field": "Imports"
+        }
+      },
+      "license": "GPL",
+      "needs_compilation": "no",
+      "system_requirements": "Package vignettes based on R Markdown v2 or reStructuredText require Pandoc (http://pandoc.org). The function rst2pdf() requires rst2pdf (https://github.com/rst2pdf/rst2pdf).",
+      "filename": "knitr_1.52.tar.gz",
+      "sha256": "bdd66a02dfba08a4c644b38a6ae08f6ba915c16d6b6ab6a188ec193c35905ff2",
+      "bytes": 490015,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/knitr_1.52.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/knitr/knitr_1.52.tar.gz",
+        "https://cran.r-project.org/src/contrib/knitr_1.52.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/knitr/knitr_1.52.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "knitr_1.52.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/knitr_1.52.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/knitr_1.52.zip"
+        ],
+        "sha256": "da502dd33ceb28da77c09e575944497ec46903abd9fab28f11b03ae10a3ec1dc",
+        "bytes": 1123491,
+        "r_minor": "4.5",
+        "version": "1.52",
+        "built": "R 4.5.3; ; 2026-10-16 18:17:31 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "labeling",
+      "version": "0.4.3",
+      "depends": [
+        "graphics",
+        "stats"
+      ],
+      "dependency_constraints": {
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "graphics": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE | Unlimited",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "labeling_0.4.3.tar.gz",
+      "sha256": "c62f4fc2cc74377d7055903c5f1913b7295f7587456fe468592738a483e264f2",
+      "bytes": 10167,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/labeling_0.4.3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/labeling/labeling_0.4.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/labeling_0.4.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/labeling/labeling_0.4.3.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "labeling/LICENSE",
+          "sha256": "5702be03ad0b7517e4c661d82416e334bfd00e720ecd8e5d3823c4580268d78b",
+          "bytes": 43
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "labeling_0.4.3.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/labeling_0.4.3.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/labeling_0.4.3.zip"
+        ],
+        "sha256": "ce6601084696628fc48ed783ce3610f747137e2f2ceeda7e9cb4cdab5ba62297",
+        "bytes": 63897,
+        "r_minor": "4.5",
+        "version": "0.4.3",
+        "built": "R 4.5.2; ; 2025-11-01 00:30:56 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "lifecycle",
+      "version": "1.0.5",
+      "depends": [
+        "cli",
+        "rlang"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.6",
+          "field": "Depends"
+        },
+        "cli": {
+          "operator": ">=",
+          "version": "3.4.0",
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.1.0",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "lifecycle_1.0.5.tar.gz",
+      "sha256": "61841e3e6edba056a88355a3f1d6698ab8d5d9cb3c05f2af0ec5a44ab516f8ee",
+      "bytes": 107137,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/lifecycle_1.0.5.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/lifecycle/lifecycle_1.0.5.tar.gz",
+        "https://cran.r-project.org/src/contrib/lifecycle_1.0.5.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/lifecycle/lifecycle_1.0.5.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "lifecycle/LICENSE",
+          "sha256": "950f917f975ec43d52acf4f97f913e0eeac12c18ffa8e6fb609d43641feac74b",
+          "bytes": 47
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "lifecycle_1.0.5.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/lifecycle_1.0.5.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/lifecycle_1.0.5.zip"
+        ],
+        "sha256": "fa0024b69c30e50532202bad3e5c22fedcc1d15bb78089423ed15923fa63120b",
+        "bytes": 149789,
+        "r_minor": "4.5",
+        "version": "1.0.5",
+        "built": "R 4.5.3; ; 2026-10-16 18:17:30 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "magrittr",
+      "version": "2.0.5",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.4.0",
+          "field": "Depends"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "magrittr_2.0.5.tar.gz",
+      "sha256": "3f5b5b1d4e6d12807a95c50b6c88cb1d8af2c5eb5213f08bfe58f278eca2ed23",
+      "bytes": 281813,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/magrittr_2.0.5.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/magrittr/magrittr_2.0.5.tar.gz",
+        "https://cran.r-project.org/src/contrib/magrittr_2.0.5.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/magrittr/magrittr_2.0.5.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "magrittr/LICENSE",
+          "sha256": "a0fc38a7d1f39765687d621dab45ab50f706ee6aa00289f90af5366079699542",
+          "bytes": 46
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "magrittr_2.0.5.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/magrittr_2.0.5.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/magrittr_2.0.5.zip"
+        ],
+        "sha256": "e866566dfaa9efcc66da0c7a6da8608a706e2291baaf0ce06550526d6a4efa34",
+        "bytes": 228972,
+        "r_minor": "4.5",
+        "version": "2.0.5",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "matrixStats",
+      "version": "1.5.0",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.4.0",
+          "field": "Depends"
+        }
+      },
+      "license": "Artistic-2.0",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "matrixStats_1.5.0.tar.gz",
+      "sha256": "12996c5f3e6fc202a43e1087f16a71b7fa93d7e908f512542c7ee89cf95dcc15",
+      "bytes": 212156,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/matrixStats_1.5.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/matrixStats/matrixStats_1.5.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/matrixStats_1.5.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/matrixStats/matrixStats_1.5.0.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "matrixStats_1.5.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/matrixStats_1.5.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/matrixStats_1.5.0.zip"
+        ],
+        "sha256": "7dd075199d4d8d387009661158d36d95388e18502104cc8b38e5934469f96a74",
+        "bytes": 558313,
+        "r_minor": "4.5",
+        "version": "1.5.0",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:18:21 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "memoise",
+      "version": "2.0.1",
+      "depends": [
+        "cachem",
+        "rlang"
+      ],
+      "dependency_constraints": {
+        "rlang": {
+          "operator": ">=",
+          "version": "0.4.10",
+          "field": "Imports"
+        },
+        "cachem": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "memoise_2.0.1.tar.gz",
+      "sha256": "f85034ee98c8ca07fb3cd826142c1cd1e1e5747075a94c75a45783bbc4fe2deb",
+      "bytes": 17852,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/memoise_2.0.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/memoise/memoise_2.0.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/memoise_2.0.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/memoise/memoise_2.0.1.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "memoise/LICENSE",
+          "sha256": "728149b1a13e7dce2e5ebf88bf86cce3c98db357a4cf60fc06fb1ae7d5d341b8",
+          "bytes": 49
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "memoise_2.0.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/memoise_2.0.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/memoise_2.0.1.zip"
+        ],
+        "sha256": "1ff54d2c6ea253efd30eae7b3e6a2fdfbfdba6a63001fd9a1324adbb3a3df7a9",
+        "bytes": 51544,
+        "r_minor": "4.5",
+        "version": "2.0.1",
+        "built": "R 4.5.3; ; 2026-10-16 18:51:14 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "mime",
+      "version": "0.13",
+      "depends": [
+        "tools"
+      ],
+      "dependency_constraints": {
+        "tools": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "GPL",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "mime_0.13.tar.gz",
+      "sha256": "7132834cf3c3388eff12bad376d69fbcf8275acc37d36c290e59174fe3c7f3eb",
+      "bytes": 21950,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/mime_0.13.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/mime/mime_0.13.tar.gz",
+        "https://cran.r-project.org/src/contrib/mime_0.13.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/mime/mime_0.13.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "mime_0.13.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/mime_0.13.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/mime_0.13.zip"
+        ],
+        "sha256": "be4b24390fe9238ff2c68b397269c637bf1b127f7de5d1e0474aec5ff10a4a1b",
+        "bytes": 52416,
+        "r_minor": "4.5",
+        "version": "0.13",
+        "built": "R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:30:57 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "mixsqp",
+      "version": "0.3-54",
+      "reference_windows_version": "0.3-54",
+      "depends": [
+        "Rcpp",
+        "RcppArmadillo",
+        "irlba",
+        "stats",
+        "utils"
+      ],
+      "license": "MIT + file LICENSE",
+      "filename": "mixsqp_0.3-54.tar.gz",
+      "sha256": "f7d0de918a221c58b3618dc3290a0ebe052256999ee3be35a19384f26b1dfb8e",
+      "bytes": 221349,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/mixsqp_0.3-54.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/mixsqp/mixsqp_0.3-54.tar.gz",
+        "https://cloud.r-project.org/src/contrib/mixsqp_0.3-54.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/mixsqp/mixsqp_0.3-54.tar.gz"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.3.0",
+          "field": "Depends"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "irlba": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "Rcpp": {
+          "operator": ">=",
+          "version": "0.12.15",
+          "field": "Imports"
+        },
+        "RcppArmadillo": {
+          "operator": null,
+          "version": null,
+          "field": "LinkingTo"
+        }
+      },
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "license_files": [
+        {
+          "path": "mixsqp/LICENSE",
+          "sha256": "640c58c22aa10e0777a4b95486f6d518ceaba5ce8fc3dff6c405b227f5e82601",
+          "bytes": 101
+        }
+      ],
+      "source_lock": "runtime_r.lock.json",
+      "cache_subdirectory": "r"
+    },
+    {
+      "package": "numDeriv",
+      "version": "2016.8-1.1",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.11.1",
+          "field": "Depends"
+        }
+      },
+      "license": "GPL-2",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "numDeriv_2016.8-1.1.tar.gz",
+      "sha256": "d8c4d19ff9aeb31b0c628bd4a16378e51c1c9a3813b525469a31fe89af00b345",
+      "bytes": 76053,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/numDeriv_2016.8-1.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/numDeriv/numDeriv_2016.8-1.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/numDeriv_2016.8-1.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/numDeriv/numDeriv_2016.8-1.1.tar.gz"
+      ],
+      "license_files": [],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "numDeriv_2016.8-1.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/numDeriv_2016.8-1.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/numDeriv_2016.8-1.1.zip"
+        ],
+        "sha256": "0df596925b695a2ba0bc327b71340921ba6550e8cbdc53e49024e41b50e2cdac",
+        "bytes": 117523,
+        "r_minor": "4.5",
+        "version": "2016.8-1.1",
+        "built": "R 4.5.2; ; 2025-11-01 00:31:10 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "pillar",
+      "version": "1.11.1",
+      "depends": [
+        "cli",
+        "glue",
+        "lifecycle",
+        "rlang",
+        "utf8",
+        "utils",
+        "vctrs"
+      ],
+      "dependency_constraints": {
+        "cli": {
+          "operator": ">=",
+          "version": "2.3.0",
+          "field": "Imports"
+        },
+        "glue": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "lifecycle": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.0.2",
+          "field": "Imports"
+        },
+        "utf8": {
+          "operator": ">=",
+          "version": "1.1.0",
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "vctrs": {
+          "operator": ">=",
+          "version": "0.5.0",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "pillar_1.11.1.tar.gz",
+      "sha256": "056ce154238c9b5b8d5dcbcb52e1bc51d33870ce08c8a9ca9496478bd59f4653",
+      "bytes": 409508,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/pillar_1.11.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/pillar/pillar_1.11.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/pillar_1.11.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/pillar/pillar_1.11.1.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "pillar/LICENSE",
+          "sha256": "f2f750126100f2772e0f428b1d97e2f5b175e39254a3db729a1ffc15aa1bb13b",
+          "bytes": 44
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "pillar_1.11.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/pillar_1.11.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/pillar_1.11.1.zip"
+        ],
+        "sha256": "81dac89df6d999cea7e745d5011d249976d0bd36ea4e3815c1f2e992c45c4c70",
+        "bytes": 673806,
+        "r_minor": "4.5",
+        "version": "1.11.1",
+        "built": "R 4.5.3; ; 2026-10-16 19:20:54 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "pkgconfig",
+      "version": "2.0.3",
+      "depends": [
+        "utils"
+      ],
+      "dependency_constraints": {
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "pkgconfig_2.0.3.tar.gz",
+      "sha256": "330fef440ffeb842a7dcfffc8303743f1feae83e8d6131078b5a44ff11bc3850",
+      "bytes": 6080,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/pkgconfig_2.0.3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/pkgconfig/pkgconfig_2.0.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/pkgconfig_2.0.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/pkgconfig/pkgconfig_2.0.3.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "pkgconfig/LICENSE",
+          "sha256": "375d96241b4a2ead695a70ac4f52909d35b164fe1b68dd67e935a7d8f6a47bf7",
+          "bytes": 50
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "pkgconfig_2.0.3.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/pkgconfig_2.0.3.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/pkgconfig_2.0.3.zip"
+        ],
+        "sha256": "d8d8609047332e03cdf658a1f036b4b12871f3346c148dbd58836dd9e5abea73",
+        "bytes": 23054,
+        "r_minor": "4.5",
+        "version": "2.0.3",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:39 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "plyr",
+      "version": "1.8.9",
+      "reference_windows_version": "1.8.9",
+      "depends": [
+        "Rcpp"
+      ],
+      "license": "MIT + file LICENSE",
+      "filename": "plyr_1.8.9.tar.gz",
+      "sha256": "15b5e7f711d53bf41b8687923983b8ef424563aa2f74c5195feb5b1df1aee103",
+      "bytes": 401488,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/plyr_1.8.9.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/plyr/plyr_1.8.9.tar.gz",
+        "https://cloud.r-project.org/src/contrib/plyr_1.8.9.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/plyr/plyr_1.8.9.tar.gz"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.1.0",
+          "field": "Depends"
+        },
+        "Rcpp": {
+          "operator": ">=",
+          "version": "0.11.0",
+          "field": "Imports"
+        }
+      },
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "license_files": [
+        {
+          "path": "plyr/LICENSE",
+          "sha256": "a21e923e3f19a7534e0fc96b5b865bf7ca58bf2e30ee8505bb0cd1cb003d6290",
+          "bytes": 44
+        }
+      ],
+      "source_lock": "runtime_r.lock.json",
+      "cache_subdirectory": "r"
+    },
+    {
+      "package": "posterior",
+      "version": "1.7.0",
+      "depends": [
+        "abind",
+        "checkmate",
+        "distributional",
+        "matrixStats",
+        "methods",
+        "parallel",
+        "pillar",
+        "rlang",
+        "stats",
+        "tensorA",
+        "tibble",
+        "vctrs"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.2.0",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "abind": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "checkmate": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.0.6",
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "tibble": {
+          "operator": ">=",
+          "version": "3.1.0",
+          "field": "Imports"
+        },
+        "vctrs": {
+          "operator": ">=",
+          "version": "0.5.0",
+          "field": "Imports"
+        },
+        "tensorA": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "pillar": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "distributional": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "parallel": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "matrixStats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "BSD_3_clause + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "posterior_1.7.0.tar.gz",
+      "sha256": "430305bcceea4c09e04935e9b48ac1510fed88e89caded882846dc0d225780dc",
+      "bytes": 407850,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/posterior_1.7.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/posterior/posterior_1.7.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/posterior_1.7.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/posterior/posterior_1.7.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "posterior/LICENSE",
+          "sha256": "9c36db92c654ea48725e452ea4061e72d1ca1a714c344af25919d5a479eacd41",
+          "bytes": 156
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "posterior_1.7.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/posterior_1.7.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/posterior_1.7.0.zip"
+        ],
+        "sha256": "a1f773ec522f46242a98ffe6bf3944c5fe6cd217c41a557c1b81a810cf527145",
+        "bytes": 1025405,
+        "r_minor": "4.5",
+        "version": "1.7.0",
+        "built": "R 4.5.3; ; 2026-10-16 20:22:47 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "rappdirs",
+      "version": "0.3.4",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.1",
+          "field": "Depends"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "rappdirs_0.3.4.tar.gz",
+      "sha256": "2320ebc9ef3b1a32a1e63f94a6ce2c1c34d66782221a6531e786804f681abc66",
+      "bytes": 11763,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/rappdirs_0.3.4.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/rappdirs/rappdirs_0.3.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/rappdirs_0.3.4.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/rappdirs/rappdirs_0.3.4.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "rappdirs/LICENSE",
+          "sha256": "a7555719326cdc416539732b467e320d588ed4b31c42be0916e4ec95d75a2df3",
+          "bytes": 46
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "rappdirs_0.3.4.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/rappdirs_0.3.4.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/rappdirs_0.3.4.zip"
+        ],
+        "sha256": "e406ca670513e05fefc36a8c52d387b09a37e011632c99d4dae844ba224bb7b9",
+        "bytes": 53325,
+        "r_minor": "4.5",
+        "version": "0.3.4",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "reshape",
+      "version": "0.8.10",
+      "depends": [
+        "plyr"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.6.1",
+          "field": "Depends"
+        },
+        "plyr": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "reshape_0.8.10.tar.gz",
+      "sha256": "35ef6e8956520279f44d538c613ff9605bc594fed46133200d61937828fc6b64",
+      "bytes": 42889,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/reshape_0.8.10.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/reshape/reshape_0.8.10.tar.gz",
+        "https://cran.r-project.org/src/contrib/reshape_0.8.10.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/reshape/reshape_0.8.10.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "reshape/LICENSE",
+          "sha256": "87a7ec07e5434939e69af0034e7cd1c9641366fb71be00873c7e481cfbf26e21",
+          "bytes": 49
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "reshape_0.8.10.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/reshape_0.8.10.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/reshape_0.8.10.zip"
+        ],
+        "sha256": "66cd36695f287b715c52aa749670a70ddd3f7a8a243db4311a5188774c29072e",
+        "bytes": 175061,
+        "r_minor": "4.5",
+        "version": "0.8.10",
+        "built": "R 4.5.3; ; 2026-10-16 18:51:38 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "rlang",
+      "version": "1.3.0",
+      "depends": [
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.0.0",
+          "field": "Depends"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "rlang_1.3.0.tar.gz",
+      "sha256": "80aa537d49e72265f443a15e8936128af583caa5e572086518b503cbf064279c",
+      "bytes": 784080,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/rlang_1.3.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/rlang/rlang_1.3.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/rlang_1.3.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/rlang/rlang_1.3.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "rlang/LICENSE",
+          "sha256": "007646ca628dcb18cf6568a0edb41c28157b9d1a715a4ea3d5865a98e8113626",
+          "bytes": 43
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "rlang_1.3.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/rlang_1.3.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/rlang_1.3.0.zip"
+        ],
+        "sha256": "163787d6b20b0a0920cf4013d9043aa6dfb73ac4d8965fed0b7e332e7c4f8d33",
+        "bytes": 1649615,
+        "r_minor": "4.5",
+        "version": "1.3.0",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:38 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "rmarkdown",
+      "version": "2.32",
+      "depends": [
+        "bslib",
+        "evaluate",
+        "fontawesome",
+        "htmltools",
+        "jquerylib",
+        "jsonlite",
+        "knitr",
+        "methods",
+        "tinytex",
+        "tools",
+        "utils",
+        "xfun",
+        "yaml"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.0",
+          "field": "Depends"
+        },
+        "bslib": {
+          "operator": ">=",
+          "version": "0.2.5.1",
+          "field": "Imports"
+        },
+        "evaluate": {
+          "operator": ">=",
+          "version": "0.13",
+          "field": "Imports"
+        },
+        "fontawesome": {
+          "operator": ">=",
+          "version": "0.5.0",
+          "field": "Imports"
+        },
+        "htmltools": {
+          "operator": ">=",
+          "version": "0.5.1",
+          "field": "Imports"
+        },
+        "jquerylib": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "jsonlite": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "knitr": {
+          "operator": ">=",
+          "version": "1.50",
+          "field": "Imports"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "tinytex": {
+          "operator": ">=",
+          "version": "0.31",
+          "field": "Imports"
+        },
+        "tools": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "xfun": {
+          "operator": ">=",
+          "version": "0.36",
+          "field": "Imports"
+        },
+        "yaml": {
+          "operator": ">=",
+          "version": "2.1.19",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "pandoc (>= 2.8) - http://pandoc.org",
+      "filename": "rmarkdown_2.32.tar.gz",
+      "sha256": "f7fab8ae670d18a4b91409d11e4275b565c4081d77c4522443d01f94a8c2acee",
+      "bytes": 2193865,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/rmarkdown_2.32.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/rmarkdown/rmarkdown_2.32.tar.gz",
+        "https://cran.r-project.org/src/contrib/rmarkdown_2.32.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/rmarkdown/rmarkdown_2.32.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "rmarkdown/LICENSE",
+          "sha256": "76cb7dc114ba685a3a081abac8bdc413e8eb4efe20312f40d1ccfcd491a41298",
+          "bytes": 53
+        },
+        {
+          "path": "rmarkdown/inst/rmd/h/ionicons/LICENSE",
+          "sha256": "5407c91b6c8b7305f72aec4ee5ffb99b32ed9a5413c19cf3cd1b94354d2645e8",
+          "bytes": 1094
+        },
+        {
+          "path": "rmarkdown/inst/rmd/h/tabset/LICENSE",
+          "sha256": "2b94ab7172940a756507f9353c9dfd1447667a9b7896b93deaed761b5a73900a",
+          "bytes": 1133
+        },
+        {
+          "path": "rmarkdown/inst/COPYING",
+          "sha256": "bba03ad7eea29169d739890075bf000f6ff7d840e05617650d2115a016a0b541",
+          "bytes": 1257
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "rmarkdown_2.32.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/rmarkdown_2.32.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/rmarkdown_2.32.zip"
+        ],
+        "sha256": "99cd69c58acc6dd6452b02953661fb501eda19ae8a846c3e8c20eb60239a1110",
+        "bytes": 2683814,
+        "r_minor": "4.5",
+        "version": "2.32",
+        "built": "R 4.5.3; ; 2026-10-16 19:54:20 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "rstudioapi",
+      "version": "0.19.0",
+      "depends": [],
+      "dependency_constraints": {},
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "rstudioapi_0.19.0.tar.gz",
+      "sha256": "f1e3bb445a90aadc07b043493022d120493eba7ff30c0b3055442d8b77d8069a",
+      "bytes": 130807,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/rstudioapi_0.19.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/rstudioapi/rstudioapi_0.19.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/rstudioapi_0.19.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/rstudioapi/rstudioapi_0.19.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "rstudioapi/LICENSE",
+          "sha256": "70d024f12e68c5a569e845d9191ee8d0c74917632bec068173bb6dc54012980c",
+          "bytes": 37
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "rstudioapi_0.19.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/rstudioapi_0.19.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/rstudioapi_0.19.0.zip"
+        ],
+        "sha256": "330752cd220c2772dd420a61092c5112beda0dcb0af46ad99f0910106ecbea5a",
+        "bytes": 384245,
+        "r_minor": "4.5",
+        "version": "0.19.0",
+        "built": "R 4.5.3; ; 2026-10-16 17:18:06 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "sass",
+      "version": "0.4.10",
+      "depends": [
+        "R6",
+        "fs",
+        "htmltools",
+        "rappdirs",
+        "rlang"
+      ],
+      "dependency_constraints": {
+        "fs": {
+          "operator": ">=",
+          "version": "1.2.4",
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "0.4.10",
+          "field": "Imports"
+        },
+        "htmltools": {
+          "operator": ">=",
+          "version": "0.5.1",
+          "field": "Imports"
+        },
+        "R6": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rappdirs": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "GNU make",
+      "filename": "sass_0.4.10.tar.gz",
+      "sha256": "4adb4c243f74d811276529e346deaa064bce28dbfbb837208fc85f2c47b79b30",
+      "bytes": 3025163,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/sass_0.4.10.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/sass/sass_0.4.10.tar.gz",
+        "https://cran.r-project.org/src/contrib/sass_0.4.10.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/sass/sass_0.4.10.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "sass/src/libsass/COPYING",
+          "sha256": "619c195be45054a9b8d6e4c114381fe0a015fddc9663ca7940660312b74d7592",
+          "bytes": 1244
+        },
+        {
+          "path": "sass/src/libsass/LICENSE",
+          "sha256": "c6c99a8e1263e7227fa10d7f31e265ec2da06cd08562b7c42a4e63afefabda88",
+          "bytes": 1266
+        },
+        {
+          "path": "sass/LICENSE",
+          "sha256": "68290c50150b90174b60d2d46e7c3a4d8a3087ae617c075e90b22667a6ab8fab",
+          "bytes": 43
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "sass_0.4.10.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/sass_0.4.10.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/sass_0.4.10.zip"
+        ],
+        "sha256": "070b9d460c511a32203c8dd9e5fc610c688eb0bb26cc5f1dcfa8e2528372dfdb",
+        "bytes": 2592405,
+        "r_minor": "4.5",
+        "version": "0.4.10",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 18:51:15 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "scales",
+      "version": "1.4.0",
+      "depends": [
+        "R6",
+        "RColorBrewer",
+        "cli",
+        "farver",
+        "glue",
+        "labeling",
+        "lifecycle",
+        "rlang",
+        "viridisLite"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.1",
+          "field": "Depends"
+        },
+        "cli": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "farver": {
+          "operator": ">=",
+          "version": "2.0.3",
+          "field": "Imports"
+        },
+        "glue": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "labeling": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "lifecycle": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "R6": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "RColorBrewer": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.1.0",
+          "field": "Imports"
+        },
+        "viridisLite": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "scales_1.4.0.tar.gz",
+      "sha256": "d55ef5f08c92652d7a95cfa27584024723ab17873f1b2577dd488cb7c883ceee",
+      "bytes": 328671,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/scales_1.4.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/scales/scales_1.4.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/scales_1.4.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/scales/scales_1.4.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "scales/LICENSE",
+          "sha256": "734add2397553710082df2e8f55b19c7dca8fd760154198fa7831a9ee652317f",
+          "bytes": 44
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "scales_1.4.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/scales_1.4.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/scales_1.4.0.zip"
+        ],
+        "sha256": "7280bc0f8423f72501491e277fe97106245ce0710085771c069b60482b9e81c9",
+        "bytes": 879233,
+        "r_minor": "4.5",
+        "version": "1.4.0",
+        "built": "R 4.5.3; ; 2026-10-16 18:51:18 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "stringi",
+      "version": "1.8.9",
+      "depends": [
+        "stats",
+        "tools",
+        "utils"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.4",
+          "field": "Depends"
+        },
+        "tools": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "ICU4C (>= 61, optional)",
+      "filename": "stringi_1.8.9.tar.gz",
+      "sha256": "427fcebd281d7ea850becce75e0807576dd394a723a814b2d487419b93275a33",
+      "bytes": 11907881,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/stringi_1.8.9.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/stringi/stringi_1.8.9.tar.gz",
+        "https://cran.r-project.org/src/contrib/stringi_1.8.9.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/stringi/stringi_1.8.9.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "stringi/src/icu74/data/LICENSE",
+          "sha256": "17510cf7a58b4879b887ec05a45d72cf1b73544dd9ec7e72f20110ed104229ee",
+          "bytes": 25185
+        },
+        {
+          "path": "stringi/src/icu74/LICENSE",
+          "sha256": "c3953ee82357df6a4a6a67868175708c0ae9d6e7091490f8e3e72b22c41a91a6",
+          "bytes": 21786
+        },
+        {
+          "path": "stringi/LICENSE",
+          "sha256": "aa2208c8b3d4366266e15f9e7796282175b5fdc3b926808e655e6e60a267f19e",
+          "bytes": 24184
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "stringi_1.8.9.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/stringi_1.8.9.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/stringi_1.8.9.zip"
+        ],
+        "sha256": "0762b244121481bbcccde805b75f7bcf62780d4f8713629998dd40468133b335",
+        "bytes": 15013735,
+        "r_minor": "4.5",
+        "version": "1.8.9",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-08-05 08:56:58 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "stringr",
+      "version": "1.6.0",
+      "depends": [
+        "cli",
+        "glue",
+        "lifecycle",
+        "magrittr",
+        "rlang",
+        "stringi",
+        "vctrs"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.1.0",
+          "field": "Depends"
+        },
+        "cli": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "glue": {
+          "operator": ">=",
+          "version": "1.6.1",
+          "field": "Imports"
+        },
+        "lifecycle": {
+          "operator": ">=",
+          "version": "1.0.3",
+          "field": "Imports"
+        },
+        "magrittr": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.0.0",
+          "field": "Imports"
+        },
+        "stringi": {
+          "operator": ">=",
+          "version": "1.5.3",
+          "field": "Imports"
+        },
+        "vctrs": {
+          "operator": ">=",
+          "version": "0.4.0",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "stringr_1.6.0.tar.gz",
+      "sha256": "24f2fc5df980a7eb888659e22b9744d2316c558624015c7a7cd8c3ce3e370064",
+      "bytes": 195833,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/stringr_1.6.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/stringr/stringr_1.6.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/stringr_1.6.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/stringr/stringr_1.6.0.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "stringr/LICENSE",
+          "sha256": "cb49286564f685f984dfeded0641aacf3708e19f19615abd4f61782d1dac848a",
+          "bytes": 45
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "stringr_1.6.0.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/stringr_1.6.0.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/stringr_1.6.0.zip"
+        ],
+        "sha256": "758a5d2e8bbf44cf30ba1af69e5a113e6ef2ec9091590e2dc7c139b74b035401",
+        "bytes": 349902,
+        "r_minor": "4.5",
+        "version": "1.6.0",
+        "built": "R 4.5.3; ; 2026-10-16 19:20:54 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "susieR",
+      "version": "0.14.2",
+      "depends": [
+        "Matrix",
+        "crayon",
+        "ggplot2",
+        "grDevices",
+        "graphics",
+        "matrixStats",
+        "methods",
+        "mixsqp",
+        "reshape",
+        "stats"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.0.0",
+          "field": "Depends"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "graphics": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "Matrix": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "matrixStats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "mixsqp": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "reshape": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "crayon": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "ggplot2": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "BSD_3_clause + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "susieR_0.14.2.tar.gz",
+      "sha256": "ba02322eb1f7a7cc024c9278aa7903a34d8ad5d6f3b12c168374bc6214ed2c6e",
+      "bytes": 2303754,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/susieR_0.14.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/susieR/susieR_0.14.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/susieR_0.14.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/susieR/susieR_0.14.2.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "susieR/LICENSE",
+          "sha256": "07cd2b1e331b328a0da14ec16bc3931f82721ee764672b39ba487808a41d3fd9",
+          "bytes": 189
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "susieR_0.14.2.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/susieR_0.14.2.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/susieR_0.14.2.zip"
+        ],
+        "sha256": "8e3484482cd6ae708beaf778be909ab4b3214498836781d909204456a753c507",
+        "bytes": 2210046,
+        "r_minor": "4.5",
+        "version": "0.14.2",
+        "built": "R 4.5.3; ; 2026-10-16 19:22:45 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "tensorA",
+      "version": "0.36.2.1",
+      "depends": [
+        "stats"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.2.0",
+          "field": "Depends"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Depends"
+        }
+      },
+      "license": "GPL (>= 2)",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "tensorA_0.36.2.1.tar.gz",
+      "sha256": "06588261fe7dff6a8edafe2b9d436b39a3b46c754f2ed327ae6322561a617db7",
+      "bytes": 47335,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/tensorA_0.36.2.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/tensorA/tensorA_0.36.2.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/tensorA_0.36.2.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/tensorA/tensorA_0.36.2.1.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "tensorA/COPYING",
+          "sha256": "91df39d1816bfb17a4dda2d3d2c83b1f6f2d38d53e53e41e8f97ad5ac46a0cad",
+          "bytes": 17982
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "tensorA_0.36.2.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/tensorA_0.36.2.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/tensorA_0.36.2.1.zip"
+        ],
+        "sha256": "cdba937f9982f18f38989091beced22356bf6ec9701aadb4860a10cbdbc13f2e",
+        "bytes": 230222,
+        "r_minor": "4.5",
+        "version": "0.36.2.1",
+        "built": "R 4.5.2; x86_64-w64-mingw32; 2025-11-01 00:34:47 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "tibble",
+      "version": "3.3.1",
+      "depends": [
+        "cli",
+        "lifecycle",
+        "magrittr",
+        "methods",
+        "pillar",
+        "pkgconfig",
+        "rlang",
+        "utils",
+        "vctrs"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.4.0",
+          "field": "Depends"
+        },
+        "cli": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "lifecycle": {
+          "operator": ">=",
+          "version": "1.0.0",
+          "field": "Imports"
+        },
+        "magrittr": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "methods": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "pillar": {
+          "operator": ">=",
+          "version": "1.8.1",
+          "field": "Imports"
+        },
+        "pkgconfig": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.0.2",
+          "field": "Imports"
+        },
+        "utils": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "vctrs": {
+          "operator": ">=",
+          "version": "0.5.0",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "tibble_3.3.1.tar.gz",
+      "sha256": "fb309f8a1939021b237c7e85ff7ad6e8ff5acd57a6230d220a452094b492b28f",
+      "bytes": 557135,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/tibble_3.3.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/tibble/tibble_3.3.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/tibble_3.3.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/tibble/tibble_3.3.1.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "tibble/LICENSE",
+          "sha256": "30024b268600650b7f18647c65d34b86c81f36d08e850ca2840d53dabdeede56",
+          "bytes": 42
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "tibble_3.3.1.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/tibble_3.3.1.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/tibble_3.3.1.zip"
+        ],
+        "sha256": "0957e484a9ed6a5323e5d5c73502e57cd9bc714f9aba72487100ad71327cd741",
+        "bytes": 667155,
+        "r_minor": "4.5",
+        "version": "3.3.1",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 19:54:18 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "tinytex",
+      "version": "0.61",
+      "depends": [
+        "xfun"
+      ],
+      "dependency_constraints": {
+        "xfun": {
+          "operator": ">=",
+          "version": "0.48",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "tinytex_0.61.tar.gz",
+      "sha256": "78300dc6163911c7de3efbe225c3bf455287c67886ed0e5a04fd347c6eaf2680",
+      "bytes": 38437,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/tinytex_0.61.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/tinytex/tinytex_0.61.tar.gz",
+        "https://cran.r-project.org/src/contrib/tinytex_0.61.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/tinytex/tinytex_0.61.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "tinytex/LICENSE",
+          "sha256": "823a1410b3844bec2ad8773075c84c0cc5fe9a382ab082110fa7c245ef4b2241",
+          "bytes": 68
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "tinytex_0.61.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/tinytex_0.61.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/tinytex_0.61.zip"
+        ],
+        "sha256": "5c4dfafb5b8e66468f39256b7aa81fe06a844ae98cee324b2edc30884ea01586",
+        "bytes": 151694,
+        "r_minor": "4.5",
+        "version": "0.61",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "utf8",
+      "version": "1.2.6",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.10",
+          "field": "Depends"
+        }
+      },
+      "license": "Apache License (== 2.0) | file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "utf8_1.2.6.tar.gz",
+      "sha256": "4589f8b72291329e70b7f3a8c20f2feb4e7764eebad2e6976bc9a3eee7686ce9",
+      "bytes": 243856,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/utf8_1.2.6.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/utf8/utf8_1.2.6.tar.gz",
+        "https://cran.r-project.org/src/contrib/utf8_1.2.6.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/utf8/utf8_1.2.6.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "utf8/src/utf8lite/tests/wcwidth9/LICENSE",
+          "sha256": "d42d9681ea132ba8de47cdd0b00472baaf6bb0f915704f43bdbb3c730428bda7",
+          "bytes": 16058
+        },
+        {
+          "path": "utf8/src/utf8lite/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        },
+        {
+          "path": "utf8/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "utf8_1.2.6.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/utf8_1.2.6.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/utf8_1.2.6.zip"
+        ],
+        "sha256": "9d325fefb21d8866a25c28bc348dcc82445afa83c2295289e02931255608d40c",
+        "bytes": 155263,
+        "r_minor": "4.5",
+        "version": "1.2.6",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "vctrs",
+      "version": "0.7.3",
+      "depends": [
+        "cli",
+        "glue",
+        "lifecycle",
+        "rlang"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "4.0.0",
+          "field": "Depends"
+        },
+        "cli": {
+          "operator": ">=",
+          "version": "3.4.0",
+          "field": "Imports"
+        },
+        "glue": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "lifecycle": {
+          "operator": ">=",
+          "version": "1.0.3",
+          "field": "Imports"
+        },
+        "rlang": {
+          "operator": ">=",
+          "version": "1.1.7",
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "vctrs_0.7.3.tar.gz",
+      "sha256": "b45078413e06ac624dddb7221a3a43908b405c8abec09822cb86638d30b0435b",
+      "bytes": 1083213,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/vctrs_0.7.3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/vctrs/vctrs_0.7.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/vctrs_0.7.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/vctrs/vctrs_0.7.3.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "vctrs/LICENSE",
+          "sha256": "cf3ca4dadcd87073140dade7a0fac48fe9bfc249fd5152415fd44dad263c3447",
+          "bytes": 43
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "vctrs_0.7.3.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/vctrs_0.7.3.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/vctrs_0.7.3.zip"
+        ],
+        "sha256": "80bff26fba55ef0ecc87c5b0ce0ed124cce7b7f33e6ecab0c8ce92e4376bc8c3",
+        "bytes": 1920802,
+        "r_minor": "4.5",
+        "version": "0.7.3",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 18:51:16 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "viridisLite",
+      "version": "0.4.3",
+      "depends": [],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "2.10",
+          "field": "Depends"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "viridisLite_0.4.3.tar.gz",
+      "sha256": "433be9bde66234dc76301fb4ffbbc9fc74bab5c14f4548d8ef2fc0065e121ef5",
+      "bytes": 1269031,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/viridisLite_0.4.3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/viridisLite/viridisLite_0.4.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/viridisLite_0.4.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/viridisLite/viridisLite_0.4.3.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "viridisLite/LICENSE",
+          "sha256": "46baa7d65d49290680799b75af5378f2c5216b256465a5c8ebc90be5811c0183",
+          "bytes": 43
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "viridisLite_0.4.3.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/viridisLite_0.4.3.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/viridisLite_0.4.3.zip"
+        ],
+        "sha256": "e39f0e133f0cce639bdf290432681b4b9bc450a1e827d6f54c50880742e96c4e",
+        "bytes": 1300791,
+        "r_minor": "4.5",
+        "version": "0.4.3",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "withr",
+      "version": "3.0.3",
+      "depends": [
+        "grDevices",
+        "graphics"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.6.0",
+          "field": "Depends"
+        },
+        "graphics": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "no",
+      "system_requirements": "",
+      "filename": "withr_3.0.3.tar.gz",
+      "sha256": "d86c6454164fc85678bfc85e2a6cce42f7461d45fa9a87de71f376e7956c991e",
+      "bytes": 103968,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/withr_3.0.3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/withr/withr_3.0.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/withr_3.0.3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/withr/withr_3.0.3.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "withr/LICENSE",
+          "sha256": "f977839320e6333860f1d7541afb87508bdf303bd91eea546d84fb2f10aad004",
+          "bytes": 43
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "withr_3.0.3.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/withr_3.0.3.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/withr_3.0.3.zip"
+        ],
+        "sha256": "0b7eb2aff57d64ab057b50016df5f43f7ce7fcff59ad828a6657833cc1fb79cf",
+        "bytes": 232916,
+        "r_minor": "4.5",
+        "version": "3.0.3",
+        "built": "R 4.5.3; ; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "xfun",
+      "version": "0.62",
+      "depends": [
+        "grDevices",
+        "stats",
+        "tools"
+      ],
+      "dependency_constraints": {
+        "R": {
+          "operator": ">=",
+          "version": "3.2.0",
+          "field": "Depends"
+        },
+        "grDevices": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "stats": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        },
+        "tools": {
+          "operator": null,
+          "version": null,
+          "field": "Imports"
+        }
+      },
+      "license": "MIT + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "xfun_0.62.tar.gz",
+      "sha256": "56102222347f91ef0446dfb203016ff5935d6d6b0bff3b8776673c5e46a94baf",
+      "bytes": 229690,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/xfun_0.62.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/xfun/xfun_0.62.tar.gz",
+        "https://cran.r-project.org/src/contrib/xfun_0.62.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/xfun/xfun_0.62.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "xfun/LICENSE",
+          "sha256": "56151fc2973a33a721edf8a2a3305110391dc5863b2fc9ffe2d715c52838b7b4",
+          "bytes": 44
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "xfun_0.62.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/xfun_0.62.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/xfun_0.62.zip"
+        ],
+        "sha256": "2ba1ddf0a3806d1f42e2240309eb1f24dec5f2cfc95bcdacec92b22745343414",
+        "bytes": 700025,
+        "r_minor": "4.5",
+        "version": "0.62",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 15:18:23 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "package": "yaml",
+      "version": "2.3.12",
+      "depends": [],
+      "dependency_constraints": {},
+      "license": "BSD_3_clause + file LICENSE",
+      "needs_compilation": "yes",
+      "system_requirements": "",
+      "filename": "yaml_2.3.12.tar.gz",
+      "sha256": "80ccf3dde851133ef3e333b818a817c296c6ccdacfc4709cd466995289cd556c",
+      "bytes": 108975,
+      "urls": [
+        "https://cloud.r-project.org/src/contrib/yaml_2.3.12.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/yaml/yaml_2.3.12.tar.gz",
+        "https://cran.r-project.org/src/contrib/yaml_2.3.12.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/yaml/yaml_2.3.12.tar.gz"
+      ],
+      "license_files": [
+        {
+          "path": "yaml/COPYING",
+          "sha256": "a8354c81c730e3927d92f12429da1974934fb47c0709a5bfe65f2e3852cc7f78",
+          "bytes": 3697
+        },
+        {
+          "path": "yaml/LICENSE",
+          "sha256": "cf3a460077c7085a2e856f0d384c902e4b9f4af544d2218145050593262aa7cb",
+          "bytes": 92
+        }
+      ],
+      "source_lock": "runtime_bayesian.lock.json",
+      "cache_subdirectory": "bayesian",
+      "windows_binary": {
+        "filename": "yaml_2.3.12.zip",
+        "urls": [
+          "https://cloud.r-project.org/bin/windows/contrib/4.5/yaml_2.3.12.zip",
+          "https://cran.r-project.org/bin/windows/contrib/4.5/yaml_2.3.12.zip"
+        ],
+        "sha256": "66c798175f79a473ffc77bcab185d2532654f7e4d1bde2ffffe9b58a69ef858b",
+        "bytes": 124886,
+        "r_minor": "4.5",
+        "version": "2.3.12",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:17:40 UTC; windows",
+        "cache_subdirectory": "bayesian_windows"
+      }
+    },
+    {
+      "filename": "ape_5.8-1.tar.gz",
+      "urls": [
+        "https://cran.r-project.org/src/contrib/ape_5.8-1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/ape/ape_5.8-1.tar.gz"
+      ],
+      "sha256": "d6cde3dda751597ad741f634f143a3eb521b957fd1a23ceefba78a2716422d8e",
+      "bytes": 1424541,
+      "cache_subdirectory": "bayesian",
+      "package": "ape",
+      "version": "5.8-1",
+      "depends": [
+        "nlme",
+        "lattice",
+        "graphics",
+        "methods",
+        "stats",
+        "utils",
+        "parallel",
+        "Rcpp",
+        "digest"
+      ],
+      "needs_compilation": "yes",
+      "license": "GPL-2 | GPL-3",
+      "source_lock": "runtime_bayesian.lock.json",
+      "license_files": [],
+      "windows_binary": {
+        "filename": "ape_5.8-1.zip",
+        "urls": [
+          "https://cran.r-project.org/bin/windows/contrib/4.5/ape_5.8-1.zip"
+        ],
+        "sha256": "a32b2cd766e15f9d78cd0bd94f5588f9fc10a71dd01db73bedc6b50785a70a73",
+        "bytes": 3302407,
+        "cache_subdirectory": "bayesian_windows",
+        "r_minor": "4.5",
+        "version": "5.8-1",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 18:51:21 UTC; windows"
+      }
+    },
+    {
+      "filename": "corpcor_1.6.10.tar.gz",
+      "urls": [
+        "https://cran.r-project.org/src/contrib/corpcor_1.6.10.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/corpcor/corpcor_1.6.10.tar.gz"
+      ],
+      "sha256": "71a04c503c93ec95ddde09abe8c7ddeb36175b7da76365a14b27066383e10e09",
+      "bytes": 22678,
+      "cache_subdirectory": "bayesian",
+      "package": "corpcor",
+      "version": "1.6.10",
+      "depends": [
+        "stats"
+      ],
+      "needs_compilation": "no",
+      "license": "GPL (>= 3)",
+      "source_lock": "runtime_bayesian.lock.json",
+      "license_files": [],
+      "windows_binary": {
+        "filename": "corpcor_1.6.10.zip",
+        "urls": [
+          "https://cran.r-project.org/bin/windows/contrib/4.5/corpcor_1.6.10.zip"
+        ],
+        "sha256": "6aff435bff321b2997a05f2e609d14c8a7a437e11658a40163b423bf46733e64",
+        "bytes": 118218,
+        "cache_subdirectory": "bayesian_windows",
+        "r_minor": "4.5",
+        "version": "1.6.10",
+        "built": "R 4.5.2; ; 2025-11-01 00:33:34 UTC; windows"
+      }
+    },
+    {
+      "filename": "cubature_2.1.4-1.tar.gz",
+      "urls": [
+        "https://cran.r-project.org/src/contrib/cubature_2.1.4-1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/cubature/cubature_2.1.4-1.tar.gz"
+      ],
+      "sha256": "b0cf51f9179dc6d1efe4c0f548322c26119bee503e78f9a0d89aa465e8f8c257",
+      "bytes": 3320894,
+      "cache_subdirectory": "bayesian",
+      "package": "cubature",
+      "version": "2.1.4-1",
+      "depends": [
+        "Rcpp"
+      ],
+      "needs_compilation": "yes",
+      "license": "GPL-3",
+      "source_lock": "runtime_bayesian.lock.json",
+      "license_files": [],
+      "windows_binary": {
+        "filename": "cubature_2.1.4-1.zip",
+        "urls": [
+          "https://cran.r-project.org/bin/windows/contrib/4.5/cubature_2.1.4-1.zip"
+        ],
+        "sha256": "5e614abe64b8291e36ab505c260dfba5905aa803aee628e5141ad7a790ffab06",
+        "bytes": 2395724,
+        "cache_subdirectory": "bayesian_windows",
+        "r_minor": "4.5",
+        "version": "2.1.4-1",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 17:19:15 UTC; windows"
+      }
+    },
+    {
+      "filename": "MCMCglmm_2.36.tar.gz",
+      "urls": [
+        "https://cran.r-project.org/src/contrib/MCMCglmm_2.36.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/MCMCglmm/MCMCglmm_2.36.tar.gz"
+      ],
+      "sha256": "66ffd9aaf8035c7abe7208c8514c60cb56c8c6a170de207d6608f5c44a4f8af1",
+      "bytes": 168607,
+      "cache_subdirectory": "bayesian",
+      "package": "MCMCglmm",
+      "version": "2.36",
+      "depends": [
+        "Matrix",
+        "coda",
+        "ape",
+        "corpcor",
+        "tensorA",
+        "cubature",
+        "methods"
+      ],
+      "needs_compilation": "yes",
+      "license": "GPL (>= 2)",
+      "source_lock": "runtime_bayesian.lock.json",
+      "license_files": [],
+      "windows_binary": {
+        "filename": "MCMCglmm_2.36.zip",
+        "urls": [
+          "https://cran.r-project.org/bin/windows/contrib/4.5/MCMCglmm_2.36.zip"
+        ],
+        "sha256": "e3166a3f5a9317d11d39f2d1384f348b818abd65b73e91dcd62c260d3d51e5fe",
+        "bytes": 578004,
+        "cache_subdirectory": "bayesian_windows",
+        "r_minor": "4.5",
+        "version": "2.36",
+        "built": "R 4.5.3; x86_64-w64-mingw32; 2026-10-16 18:57:24 UTC; windows"
+      }
+    },
+    {
+      "filename": "horseshoe_0.2.0.tar.gz",
+      "urls": [
+        "https://cran.r-project.org/src/contrib/horseshoe_0.2.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/horseshoe/horseshoe_0.2.0.tar.gz"
+      ],
+      "sha256": "6c647314149e9862cfeb6e37408379772f88f11c2c0972847bf5c2f994e113e2",
+      "bytes": 332605,
+      "cache_subdirectory": "bayesian",
+      "package": "horseshoe",
+      "version": "0.2.0",
+      "depends": [
+        "stats"
+      ],
+      "needs_compilation": "no",
+      "license": "GPL-3",
+      "source_lock": "runtime_bayesian.lock.json",
+      "license_files": []
+    },
+    {
+      "filename": "GHS_0.1.tar.gz",
+      "urls": [
+        "https://cran.r-project.org/src/contrib/GHS_0.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/GHS/GHS_0.1.tar.gz"
+      ],
+      "sha256": "b231df2b22f46a5f39c7f037bf20b7b6178f6dada9ab2c742af918258c7712ce",
+      "bytes": 2920,
+      "cache_subdirectory": "bayesian",
+      "package": "GHS",
+      "version": "0.1",
+      "depends": [
+        "stats",
+        "MASS"
+      ],
+      "needs_compilation": "no",
+      "license": "GPL-2",
+      "source_lock": "runtime_bayesian.lock.json",
+      "license_files": []
+    }
+  ]
+}

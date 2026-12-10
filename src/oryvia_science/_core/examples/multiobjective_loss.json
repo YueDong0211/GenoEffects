@@ -1,0 +1,99 @@
+{
+  "module": "method_library",
+  "request": {
+    "method_id": "multiobjective_loss",
+    "synthetic": true,
+    "payload": {
+      "rows": [
+        {
+          "sample_id": "SIM_EVAL_1",
+          "group": "synthetic_A",
+          "observed": 0.0,
+          "predictions": {
+            "synthetic_uniform": 0.8,
+            "synthetic_group_tradeoff": 0.2
+          }
+        },
+        {
+          "sample_id": "SIM_EVAL_2",
+          "group": "synthetic_A",
+          "observed": 1.0,
+          "predictions": {
+            "synthetic_uniform": 1.8,
+            "synthetic_group_tradeoff": 1.2
+          }
+        },
+        {
+          "sample_id": "SIM_EVAL_3",
+          "group": "synthetic_A",
+          "observed": 2.0,
+          "predictions": {
+            "synthetic_uniform": 2.8,
+            "synthetic_group_tradeoff": 2.2
+          }
+        },
+        {
+          "sample_id": "SIM_EVAL_4",
+          "group": "synthetic_A",
+          "observed": 3.0,
+          "predictions": {
+            "synthetic_uniform": 3.8,
+            "synthetic_group_tradeoff": 3.2
+          }
+        },
+        {
+          "sample_id": "SIM_EVAL_5",
+          "group": "synthetic_B",
+          "observed": 0.0,
+          "predictions": {
+            "synthetic_uniform": 0.8,
+            "synthetic_group_tradeoff": 1.2
+          }
+        },
+        {
+          "sample_id": "SIM_EVAL_6",
+          "group": "synthetic_B",
+          "observed": 1.0,
+          "predictions": {
+            "synthetic_uniform": 1.8,
+            "synthetic_group_tradeoff": 2.2
+          }
+        },
+        {
+          "sample_id": "SIM_EVAL_7",
+          "group": "synthetic_B",
+          "observed": 2.0,
+          "predictions": {
+            "synthetic_uniform": 2.8,
+            "synthetic_group_tradeoff": 3.2
+          }
+        },
+        {
+          "sample_id": "SIM_EVAL_8",
+          "group": "synthetic_B",
+          "observed": 3.0,
+          "predictions": {
+            "synthetic_uniform": 3.8,
+            "synthetic_group_tradeoff": 4.2
+          }
+        }
+      ],
+      "candidate_ids": [
+        "synthetic_uniform",
+        "synthetic_group_tradeoff"
+      ],
+      "evaluation_stage": "heldout_test",
+      "outcome_unit": "synthetic_trait_unit",
+      "provenance": {
+        "synthetic": true,
+        "source": "Deterministic declared held-out example; no user research data"
+      }
+    },
+    "config": {
+      "aggregation": "material",
+      "tilts": [
+        0.0
+      ]
+    }
+  }
+}

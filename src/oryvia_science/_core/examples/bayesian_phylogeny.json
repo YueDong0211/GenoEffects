@@ -1,0 +1,32 @@
+{
+  "module": "method_library",
+  "request": {
+    "payload": {
+      "tree_newick": "((tip_a:1,tip_b:1):1,(tip_c:1,tip_d:1):1);",
+      "tip_ids": [
+        "tip_a",
+        "tip_b",
+        "tip_c",
+        "tip_d"
+      ],
+      "values": [
+        1.0,
+        1.7,
+        2.1,
+        1.3
+      ],
+      "trait_name": "synthetic_continuous_trait",
+      "trait_unit": "arbitrary_trait_units",
+      "branch_length_unit": "arbitrary_branch_units",
+      "provenance": {
+        "source": "synthetic_example"
+      }
+    },
+    "config": {
+      "method": "bayesian_phylogeny",
+      "credible_mass": 0.95
+    },
+    "synthetic": true,
+    "method_id": "bayesian_phylogeny"
+  }
+}

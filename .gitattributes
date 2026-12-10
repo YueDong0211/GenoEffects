@@ -1,0 +1,2 @@
+# Preserve the recorded upstream and frozen build input bytes on every platform.
+* -text

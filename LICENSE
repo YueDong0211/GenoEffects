@@ -1,0 +1,37 @@
+ORYVIA Workstation and GenoEffects
+Terms for the author's source code and binary editions
+
+Copyright (c) 2026 Yue Dong.
+
+Scope
+
+These terms apply to Yue Dong's original software supplied under these terms.
+Each component identified as third-party or previously released under a
+different licence retains its own licence. Earlier MIT grants remain in effect
+for the material covered by those grants. See the accompanying notices.
+Research datasets, papers and figures carry their own notices.
+
+Use of the software
+
+You may download and inspect the covered source, build the software, run a
+supplied binary, and make local changes for your own analyses. You may verify
+your installation, reproduce an analysis, report errors, and publish results
+from applying the software to your data. When reporting an analysis, please
+cite the software version and the statistical methods used. Keep the copyright
+and licence notices with copies you make.
+
+Contact Yue Dong at yuedong02@outlook.com for written permission before
+redistributing the covered source or binaries, distributing a modified version,
+or running or publishing a comparative benchmark. A comparative benchmark is a
+study designed to compare this software's accuracy, speed, resource use or
+other performance with another implementation. This condition applies to the
+author's covered software. It does not impose a restriction on third-party
+software under its own licence.
+
+Existing rights
+
+Rights granted by a separate applicable licence, the terms of a hosting
+platform or mandatory law remain in effect. These terms confer no exclusive
+right in a mathematical concept, scientific idea or independently written
+implementation. The author supplies the covered software without a warranty
+to the extent permitted by applicable law.

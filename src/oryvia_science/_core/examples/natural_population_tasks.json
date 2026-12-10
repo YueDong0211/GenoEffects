@@ -1,0 +1,17 @@
+{
+  "schema": "oryvia.hpc_pipeline.v1",
+  "tasks": [
+    {
+      "task_id": "integrated_effect",
+      "request": "natural_population_pipeline.json"
+    },
+    {
+      "task_id": "gxe_independent",
+      "request": "gxe_mixed.json"
+    },
+    {
+      "task_id": "genomic_diagnostics",
+      "request": "genomic_diagnostics_plan.json"
+    }
+  ]
+}

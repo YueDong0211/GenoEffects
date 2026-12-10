@@ -1,0 +1,16 @@
+{
+  "annotation_metadata": {
+    "species": "Oryza sativa",
+    "taxon_id": 4530,
+    "entity_type": "gene",
+    "id_namespace": "synthetic_gene",
+    "source": "Synthetic illustration; no database memberships",
+    "version": "1",
+    "ontology": "custom",
+    "propagation": "as_supplied"
+  },
+  "background_provenance": {
+    "source": "ORYVIA synthetic example",
+    "selection_rule": "All ten synthetic genes were eligible for candidate selection."
+  }
+}

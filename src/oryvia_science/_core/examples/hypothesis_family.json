@@ -1,0 +1,55 @@
+{
+  "module": "method_library",
+  "request": {
+    "method_id": "hypothesis_family",
+    "synthetic": true,
+    "payload": {
+      "family_id": "synthetic_prespecified_family",
+      "family_source": "Artificial complete two-model, two-trait plan",
+      "tests": [
+        {
+          "test_id": "synthetic_test_0",
+          "source_analysis": "synthetic_GLM",
+          "null_hypothesis": "Declared synthetic contrast 0 equals zero",
+          "p_value": 0.001,
+          "weight": 1.0
+        },
+        {
+          "test_id": "synthetic_test_1",
+          "source_analysis": "synthetic_GLM",
+          "null_hypothesis": "Declared synthetic contrast 1 equals zero",
+          "p_value": 0.03,
+          "weight": 1.0
+        },
+        {
+          "test_id": "synthetic_test_2",
+          "source_analysis": "synthetic_Hap",
+          "null_hypothesis": "Declared synthetic contrast 2 equals zero",
+          "p_value": 0.2,
+          "weight": 1.0
+        },
+        {
+          "test_id": "synthetic_test_3",
+          "source_analysis": "synthetic_Hap",
+          "null_hypothesis": "Declared synthetic contrast 3 equals zero",
+          "p_value": 0.8,
+          "weight": 1.0
+        }
+      ],
+      "assumptions": {
+        "complete_planned_family": true,
+        "valid_marginal_pvalues": true,
+        "family_defined_without_results": true,
+        "weights_independent_of_results": true
+      },
+      "provenance": {
+        "synthetic": true
+      }
+    },
+    "config": {
+      "adjustment": "by",
+      "alpha": 0.05,
+      "combine_acat": false
+    }
+  }
+}

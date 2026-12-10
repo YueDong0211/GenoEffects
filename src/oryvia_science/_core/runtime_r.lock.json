@@ -1,0 +1,513 @@
+{
+  "schema": "ORYVIA_R_SOURCE_LOCK_V1",
+  "retrieved_at": "2026-10-16",
+  "reference_R": "4.5.2",
+  "policy": "Pinned source set for native macOS/Linux compilation; bundled Windows binaries remain unchanged. Rcpp native lock 1.1.1-1.1 is archived upstream; bundled Windows version 1.1.1-1 source is no longer available from canonical CRAN archive. Native compiled set requires platform_check --full on the target OS.",
+  "packages": [
+    {
+      "package": "abind",
+      "version": "1.4-8",
+      "reference_windows_version": "1.4-8",
+      "depends": [
+        "methods",
+        "utils"
+      ],
+      "license": "MIT + file LICENSE",
+      "filename": "abind_1.4-8.tar.gz",
+      "sha256": "264a051b523ceae1795a0879e7768949ea55c586ac8db0adf1f5ebeddd2623e1",
+      "bytes": 21974,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/abind_1.4-8.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/abind/abind_1.4-8.tar.gz",
+        "https://cloud.r-project.org/src/contrib/abind_1.4-8.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/abind/abind_1.4-8.tar.gz"
+      ]
+    },
+    {
+      "package": "ashr",
+      "version": "2.2-63",
+      "reference_windows_version": "2.2-63",
+      "depends": [
+        "Matrix",
+        "Rcpp",
+        "SQUAREM",
+        "etrunct",
+        "graphics",
+        "invgamma",
+        "mixsqp",
+        "stats",
+        "truncnorm"
+      ],
+      "license": "GPL (>= 3)",
+      "filename": "ashr_2.2-63.tar.gz",
+      "sha256": "7fa1957ed3cf0f1f20939b6ebf71fc04ab983ca77616f7b80ce9e9e6fad457c9",
+      "bytes": 935117,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/ashr_2.2-63.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/ashr/ashr_2.2-63.tar.gz",
+        "https://cloud.r-project.org/src/contrib/ashr_2.2-63.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/ashr/ashr_2.2-63.tar.gz"
+      ]
+    },
+    {
+      "package": "assertthat",
+      "version": "0.2.1",
+      "reference_windows_version": "0.2.1",
+      "depends": [
+        "tools"
+      ],
+      "license": "GPL-3",
+      "filename": "assertthat_0.2.1.tar.gz",
+      "sha256": "85cf7fcc4753a8c86da9a6f454e46c2a58ffc70c4f47cac4d3e3bcefda2a9e9f",
+      "bytes": 12742,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/assertthat_0.2.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/assertthat/assertthat_0.2.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/assertthat_0.2.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/assertthat/assertthat_0.2.1.tar.gz"
+      ]
+    },
+    {
+      "package": "BH",
+      "version": "1.90.0-1",
+      "reference_windows_version": "1.90.0-1",
+      "depends": [],
+      "license": "BSL-1.0",
+      "filename": "BH_1.90.0-1.tar.gz",
+      "sha256": "2e1fafb05938e81073561ae4892dc543ef15807e375e0ea8fa75e3ab79f0281b",
+      "bytes": 14307014,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/BH_1.90.0-1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/BH/BH_1.90.0-1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/BH_1.90.0-1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/BH/BH_1.90.0-1.tar.gz"
+      ]
+    },
+    {
+      "package": "bigmemory",
+      "version": "4.6.6",
+      "reference_windows_version": "4.6.6",
+      "depends": [
+        "BH",
+        "Rcpp",
+        "bigmemory.sri",
+        "methods",
+        "utils",
+        "uuid"
+      ],
+      "license": "LGPL-3 | Apache License 2.0",
+      "filename": "bigmemory_4.6.6.tar.gz",
+      "sha256": "5b87d62c23dbebcc186b7df0b4216a6e43d5fd3455e8bd767dd801f103db42f8",
+      "bytes": 72247,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/bigmemory_4.6.6.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/bigmemory/bigmemory_4.6.6.tar.gz",
+        "https://cloud.r-project.org/src/contrib/bigmemory_4.6.6.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/bigmemory/bigmemory_4.6.6.tar.gz"
+      ]
+    },
+    {
+      "package": "bigmemory.sri",
+      "version": "0.1.8",
+      "reference_windows_version": "0.1.8",
+      "depends": [
+        "methods"
+      ],
+      "license": "LGPL-3 | Apache License 2.0",
+      "filename": "bigmemory.sri_0.1.8.tar.gz",
+      "sha256": "029a4ed24aa17636a20b83857d55fe6a9283acb8b647cbc75280dea8ec987771",
+      "bytes": 1909,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/bigmemory.sri_0.1.8.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/bigmemory.sri/bigmemory.sri_0.1.8.tar.gz",
+        "https://cloud.r-project.org/src/contrib/bigmemory.sri_0.1.8.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/bigmemory.sri/bigmemory.sri_0.1.8.tar.gz"
+      ]
+    },
+    {
+      "package": "etrunct",
+      "version": "0.1",
+      "reference_windows_version": "0.1",
+      "depends": [],
+      "license": "MIT + file LICENSE",
+      "filename": "etrunct_0.1.tar.gz",
+      "sha256": "19b36c739e382be2f19bdbe4107337935d52a1ab8eb301326612318afdfbca2b",
+      "bytes": 2319,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/etrunct_0.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/etrunct/etrunct_0.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/etrunct_0.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/etrunct/etrunct_0.1.tar.gz"
+      ]
+    },
+    {
+      "package": "invgamma",
+      "version": "1.2",
+      "reference_windows_version": "1.2",
+      "depends": [],
+      "license": "MIT + file LICENSE",
+      "filename": "invgamma_1.2.tar.gz",
+      "sha256": "f74229bad5f14cadb4e0b1acc85072a08dc8b6de1b93f1384fcb6c448ad56601",
+      "bytes": 2603382,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/invgamma_1.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/invgamma/invgamma_1.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/invgamma_1.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/invgamma/invgamma_1.2.tar.gz"
+      ]
+    },
+    {
+      "package": "irlba",
+      "version": "2.3.7",
+      "reference_windows_version": "2.3.7",
+      "depends": [
+        "Matrix",
+        "methods",
+        "stats"
+      ],
+      "license": "GPL-3",
+      "filename": "irlba_2.3.7.tar.gz",
+      "sha256": "33acd384832443df378c2e906440a90a1928f79a57ef324852f0fe846ff66899",
+      "bytes": 391622,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/irlba_2.3.7.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/irlba/irlba_2.3.7.tar.gz",
+        "https://cloud.r-project.org/src/contrib/irlba_2.3.7.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/irlba/irlba_2.3.7.tar.gz"
+      ]
+    },
+    {
+      "package": "jsonlite",
+      "version": "2.0.0",
+      "reference_windows_version": "2.0.0",
+      "depends": [
+        "methods"
+      ],
+      "license": "MIT + file LICENSE",
+      "filename": "jsonlite_2.0.0.tar.gz",
+      "sha256": "75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d",
+      "bytes": 1055849,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/jsonlite_2.0.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/jsonlite_2.0.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz"
+      ]
+    },
+    {
+      "package": "mashr",
+      "version": "0.2.79",
+      "reference_windows_version": "0.2.79",
+      "depends": [
+        "Rcpp",
+        "RcppArmadillo",
+        "RcppGSL",
+        "abind",
+        "ashr",
+        "assertthat",
+        "mvtnorm",
+        "plyr",
+        "rmeta",
+        "softImpute",
+        "stats",
+        "utils"
+      ],
+      "license": "BSD_3_clause + file LICENSE",
+      "filename": "mashr_0.2.79.tar.gz",
+      "sha256": "158b3670277523fa3168a46a9d80a1f6dd7063091b54584cd170eb70bf85f886",
+      "bytes": 529035,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/mashr_0.2.79.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/mashr/mashr_0.2.79.tar.gz",
+        "https://cloud.r-project.org/src/contrib/mashr_0.2.79.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/mashr/mashr_0.2.79.tar.gz"
+      ]
+    },
+    {
+      "package": "mixsqp",
+      "version": "0.3-54",
+      "reference_windows_version": "0.3-54",
+      "depends": [
+        "Rcpp",
+        "RcppArmadillo",
+        "irlba",
+        "stats",
+        "utils"
+      ],
+      "license": "MIT + file LICENSE",
+      "filename": "mixsqp_0.3-54.tar.gz",
+      "sha256": "f7d0de918a221c58b3618dc3290a0ebe052256999ee3be35a19384f26b1dfb8e",
+      "bytes": 221349,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/mixsqp_0.3-54.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/mixsqp/mixsqp_0.3-54.tar.gz",
+        "https://cloud.r-project.org/src/contrib/mixsqp_0.3-54.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/mixsqp/mixsqp_0.3-54.tar.gz"
+      ]
+    },
+    {
+      "package": "mvtnorm",
+      "version": "1.3-7",
+      "reference_windows_version": "1.3-7",
+      "depends": [
+        "stats"
+      ],
+      "license": "GPL-2",
+      "filename": "mvtnorm_1.3-7.tar.gz",
+      "sha256": "c393e96e204bd7838dbfa60969c6b35ac472e60cb002b6eff922bca767fe8e90",
+      "bytes": 976247,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/mvtnorm_1.3-7.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/mvtnorm/mvtnorm_1.3-7.tar.gz",
+        "https://cloud.r-project.org/src/contrib/mvtnorm_1.3-7.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/mvtnorm/mvtnorm_1.3-7.tar.gz"
+      ]
+    },
+    {
+      "package": "plyr",
+      "version": "1.8.9",
+      "reference_windows_version": "1.8.9",
+      "depends": [
+        "Rcpp"
+      ],
+      "license": "MIT + file LICENSE",
+      "filename": "plyr_1.8.9.tar.gz",
+      "sha256": "15b5e7f711d53bf41b8687923983b8ef424563aa2f74c5195feb5b1df1aee103",
+      "bytes": 401488,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/plyr_1.8.9.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/plyr/plyr_1.8.9.tar.gz",
+        "https://cloud.r-project.org/src/contrib/plyr_1.8.9.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/plyr/plyr_1.8.9.tar.gz"
+      ]
+    },
+    {
+      "package": "Rcpp",
+      "version": "1.1.1-1.1",
+      "reference_windows_version": "1.1.1-1",
+      "depends": [
+        "methods",
+        "utils"
+      ],
+      "license": "GPL (>= 2)",
+      "filename": "Rcpp_1.1.1-1.1.tar.gz",
+      "sha256": "32e5d5fee4080c8ca315f31b74c3eaa6367a1900e92e860e00390c9565f5fbe1",
+      "bytes": 1883279,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/Rcpp_1.1.1-1.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/Rcpp/Rcpp_1.1.1-1.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Rcpp_1.1.1-1.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/Rcpp/Rcpp_1.1.1-1.1.tar.gz"
+      ]
+    },
+    {
+      "package": "RcppArmadillo",
+      "version": "15.2.4-1",
+      "reference_windows_version": "15.2.4-1",
+      "depends": [
+        "Rcpp",
+        "methods",
+        "stats",
+        "utils"
+      ],
+      "license": "GPL (>= 2)",
+      "filename": "RcppArmadillo_15.2.4-1.tar.gz",
+      "sha256": "7c977b191569d5743f092c134411a6c6d408a588f5b482b9b7b1d9b1f3865405",
+      "bytes": 2125784,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/RcppArmadillo_15.2.4-1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/RcppArmadillo/RcppArmadillo_15.2.4-1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/RcppArmadillo_15.2.4-1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/RcppArmadillo/RcppArmadillo_15.2.4-1.tar.gz"
+      ]
+    },
+    {
+      "package": "RcppEigen",
+      "version": "0.3.4.0.2",
+      "reference_windows_version": "0.3.4.0.2",
+      "depends": [
+        "Rcpp",
+        "stats",
+        "utils"
+      ],
+      "license": "GPL (>= 2) | file LICENSE",
+      "filename": "RcppEigen_0.3.4.0.2.tar.gz",
+      "sha256": "ecad7ba2129fd48b7ebb825558d38492ed1f3a8934959e27fcd6688175e542bb",
+      "bytes": 1761745,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/RcppEigen_0.3.4.0.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/RcppEigen/RcppEigen_0.3.4.0.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/RcppEigen_0.3.4.0.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/RcppEigen/RcppEigen_0.3.4.0.2.tar.gz"
+      ]
+    },
+    {
+      "package": "RcppGSL",
+      "version": "0.3.14",
+      "reference_windows_version": "0.3.14",
+      "depends": [
+        "Rcpp",
+        "stats"
+      ],
+      "license": "GPL (>= 2)",
+      "filename": "RcppGSL_0.3.14.tar.gz",
+      "sha256": "1ff7fc159375ae063b434a8c509cffe2435d7ff7e19c7fa79538219db5905aaa",
+      "bytes": 373034,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/RcppGSL_0.3.14.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/RcppGSL/RcppGSL_0.3.14.tar.gz",
+        "https://cloud.r-project.org/src/contrib/RcppGSL_0.3.14.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/RcppGSL/RcppGSL_0.3.14.tar.gz"
+      ]
+    },
+    {
+      "package": "RcppProgress",
+      "version": "0.4.2",
+      "reference_windows_version": "0.4.2",
+      "depends": [],
+      "license": "GPL (>= 3)",
+      "filename": "RcppProgress_0.4.2.tar.gz",
+      "sha256": "b1624b21b7aeb1dafb30f092b2a4bef4c3504efd2d6b00b2cdf55dc9df194b48",
+      "bytes": 12077,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/RcppProgress_0.4.2.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/RcppProgress/RcppProgress_0.4.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/RcppProgress_0.4.2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/RcppProgress/RcppProgress_0.4.2.tar.gz"
+      ]
+    },
+    {
+      "package": "RhpcBLASctl",
+      "version": "0.23-42",
+      "reference_windows_version": "0.23-42",
+      "depends": [],
+      "license": "AGPL-3",
+      "filename": "RhpcBLASctl_0.23-42.tar.gz",
+      "sha256": "5c889d5b69e264060b9f1f0383c447f594855b8afc15b7d76d39e4d62b946615",
+      "bytes": 41947,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/RhpcBLASctl_0.23-42.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/RhpcBLASctl/RhpcBLASctl_0.23-42.tar.gz",
+        "https://cloud.r-project.org/src/contrib/RhpcBLASctl_0.23-42.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/RhpcBLASctl/RhpcBLASctl_0.23-42.tar.gz"
+      ]
+    },
+    {
+      "package": "rmeta",
+      "version": "3.0",
+      "reference_windows_version": "3.0",
+      "depends": [
+        "graphics",
+        "grid",
+        "stats"
+      ],
+      "license": "GPL-2",
+      "filename": "rmeta_3.0.tar.gz",
+      "sha256": "b9f9d405935cffcd7a5697ff13b033f9725de45f4dc7b059fd68a7536eb76b6e",
+      "bytes": 18794,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/rmeta_3.0.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/rmeta/rmeta_3.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/rmeta_3.0.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/rmeta/rmeta_3.0.tar.gz"
+      ]
+    },
+    {
+      "package": "rMVP",
+      "version": "1.4.6",
+      "reference_windows_version": "1.4.6",
+      "depends": [
+        "BH",
+        "MASS",
+        "Rcpp",
+        "RcppArmadillo",
+        "RcppEigen",
+        "RcppProgress",
+        "RhpcBLASctl",
+        "bigmemory",
+        "grDevices",
+        "graphics",
+        "methods",
+        "stats",
+        "utils"
+      ],
+      "license": "Apache License 2.0",
+      "filename": "rMVP_1.4.6.tar.gz",
+      "sha256": "8be1c49f4d5166e4ec321c4265c774429258ea90a9ce900f42c6a9e8f0894ef8",
+      "bytes": 891860,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/rMVP_1.4.6.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/rMVP/rMVP_1.4.6.tar.gz",
+        "https://cloud.r-project.org/src/contrib/rMVP_1.4.6.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/rMVP/rMVP_1.4.6.tar.gz"
+      ]
+    },
+    {
+      "package": "softImpute",
+      "version": "1.4-3",
+      "reference_windows_version": "1.4-3",
+      "depends": [
+        "Matrix",
+        "methods"
+      ],
+      "license": "GPL-2",
+      "filename": "softImpute_1.4-3.tar.gz",
+      "sha256": "3695447450e7b37980886d092135191d35ba1d719bcdd3a88164fd04c81eceb4",
+      "bytes": 257587,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/softImpute_1.4-3.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/softImpute/softImpute_1.4-3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/softImpute_1.4-3.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/softImpute/softImpute_1.4-3.tar.gz"
+      ]
+    },
+    {
+      "package": "SQUAREM",
+      "version": "2026.1",
+      "reference_windows_version": "2026.1",
+      "depends": [],
+      "license": "GPL (>= 2)",
+      "filename": "SQUAREM_2026.1.tar.gz",
+      "sha256": "e9b32a384876b3a6646ea4262aedd738292220cd1852b2a289855606f56cfcad",
+      "bytes": 240392,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/SQUAREM_2026.1.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/SQUAREM/SQUAREM_2026.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/SQUAREM_2026.1.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/SQUAREM/SQUAREM_2026.1.tar.gz"
+      ]
+    },
+    {
+      "package": "truncnorm",
+      "version": "1.0-9",
+      "reference_windows_version": "1.0-9",
+      "depends": [],
+      "license": "GPL (>= 2)",
+      "filename": "truncnorm_1.0-9.tar.gz",
+      "sha256": "5156acc4d63243bf95326d6285b0ba3cdf710697d67c233a12ae56f3d87ec708",
+      "bytes": 11629,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/truncnorm_1.0-9.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/truncnorm/truncnorm_1.0-9.tar.gz",
+        "https://cloud.r-project.org/src/contrib/truncnorm_1.0-9.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/truncnorm/truncnorm_1.0-9.tar.gz"
+      ]
+    },
+    {
+      "package": "uuid",
+      "version": "1.2-2",
+      "reference_windows_version": "1.2-2",
+      "depends": [],
+      "license": "MIT + file LICENSE",
+      "filename": "uuid_1.2-2.tar.gz",
+      "sha256": "b1b73b87180d7b15095e6b33092ccf9dbd7ed3177791682711b8151ebbe9025f",
+      "bytes": 81189,
+      "urls": [
+        "https://cran.r-project.org/src/contrib/uuid_1.2-2.tar.gz",
+        "https://cran.r-project.org/src/contrib/Archive/uuid/uuid_1.2-2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/uuid_1.2-2.tar.gz",
+        "https://cloud.r-project.org/src/contrib/Archive/uuid/uuid_1.2-2.tar.gz"
+      ]
+    }
+  ]
+}

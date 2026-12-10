@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: genoeffects
+Version: 0.1.0
+Summary: Native Linux toolkit for genotype-phenotype effect estimation
+Requires-Python: ==3.12.*
+Requires-Dist: numpy<3,>=2.2
+Requires-Dist: scipy<2,>=1.15
+Requires-Dist: threadpoolctl<4,>=3.5
+Requires-Dist: biopython<2,>=1.84; extra == "comparative"
+Requires-Dist: openpyxl<4,>=3.1; extra == "tables"
+Requires-Dist: xlrd<3,>=2.0; extra == "tables"
+Requires-Dist: pandas<4,>=2.2; extra == "native"
+Requires-Dist: matplotlib<4,>=3.9; extra == "figures"
+Requires-Dist: pillow<13,>=10; extra == "figures"
+Requires-Dist: PyMuPDF<2,>=1.24; extra == "pdf-audit"
+Requires-Dist: biopython<2,>=1.84; extra == "all"
+Requires-Dist: openpyxl<4,>=3.1; extra == "all"
+Requires-Dist: xlrd<3,>=2.0; extra == "all"
+Requires-Dist: pandas<4,>=2.2; extra == "all"
+Requires-Dist: matplotlib<4,>=3.9; extra == "all"
+Requires-Dist: pillow<13,>=10; extra == "all"
+Requires-Dist: PyMuPDF<2,>=1.24; extra == "all"
+Provides-Extra: comparative
+Provides-Extra: tables
+Provides-Extra: native
+Provides-Extra: figures
+Provides-Extra: pdf-audit
+Provides-Extra: all
+License-File: LICENSE
+
+GenoEffects estimates and compares effects using genotype records, phenotypes or signed summary statistics.

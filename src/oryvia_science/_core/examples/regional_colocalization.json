@@ -1,0 +1,95 @@
+{
+  "module": "method_library",
+  "request": {
+    "method_id": "regional_colocalization",
+    "synthetic": true,
+    "payload": {
+      "variant_ids": [
+        "synthetic_v1",
+        "synthetic_v2",
+        "synthetic_v3",
+        "synthetic_v4"
+      ],
+      "positions": [
+        100,
+        200,
+        300,
+        400
+      ],
+      "reference_alleles": [
+        "A",
+        "A",
+        "A",
+        "A"
+      ],
+      "alternate_alleles": [
+        "G",
+        "G",
+        "G",
+        "G"
+      ],
+      "effect_alleles1": [
+        "G",
+        "G",
+        "G",
+        "G"
+      ],
+      "effect_alleles2": [
+        "G",
+        "G",
+        "G",
+        "G"
+      ],
+      "beta1": [
+        0.0,
+        0.2,
+        0.4,
+        0.1
+      ],
+      "beta2": [
+        0.0,
+        0.1,
+        0.3,
+        0.1
+      ],
+      "se1": [
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "se2": [
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "chromosome": "synthetic_chr",
+      "assembly1": "synthetic_assembly_v1",
+      "assembly2": "synthetic_assembly_v1",
+      "trait1": "synthetic quantitative trait A",
+      "trait2": "synthetic quantitative trait B",
+      "unit1": "synthetic unit A per dosage",
+      "unit2": "synthetic unit B per dosage",
+      "panel_source": "Complete artificial four-variant region",
+      "study1_source": "Independent artificial summary study A",
+      "study2_source": "Independent artificial summary study B",
+      "assumptions": {
+        "complete_regional_panel_confirmed": true,
+        "one_causal_per_trait_confirmed": true,
+        "forward_alleles_confirmed": true,
+        "unshrunk_effects_sampling_se_confirmed": true,
+        "independent_studies_confirmed": true,
+        "quantitative_normal_summary_model_confirmed": true
+      },
+      "provenance": {
+        "synthetic": true
+      }
+    },
+    "config": {
+      "prior_variance1": 0.04,
+      "prior_variance2": 0.09,
+      "effect_prior_source": "Prespecified artificial normal effect priors in synthetic squared effect units"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+ORYVIA Workstation and GenoEffects
+Terms for the public binary editions
+
+Copyright (c) 2026 Yue Dong.
+
+These terms cover the author's original components specifically distributed
+with these terms. You may download, install and run the supplied binary edition
+to analyse your data. You may report and publish your own analysis results.
+When reporting a scientific analysis, please cite the product, its version and
+the statistical methods you used. Citation details accompany the release.
+
+You must obtain prior written permission from Yue Dong before redistributing
+the covered binaries, or running or publishing a comparative benchmark of
+the covered software. Here a comparative benchmark means a study designed to
+compare the software's accuracy, speed, resource use or other performance
+against another implementation. You may verify your installation, reproduce
+your own analyses and report errors. Permission requests can be directed to
+the maintainer named in the release citation record.
+
+Third-party components and earlier code distributed under separate licences
+retain their own terms. See the accompanying notices and licence texts.
+These terms apply only to the rights held by the author in this edition.
+Rights under applicable law that cannot be restricted by agreement are
+preserved. These terms confer no exclusive right in a mathematical idea,
+scientific observation or independently written implementation.

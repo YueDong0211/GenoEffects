@@ -1,0 +1,37 @@
+{
+  "repository": "https://github.com/Yuan1z0825/nature-skills",
+  "commit": "19be8d45e0d5233aa44be6d4572e655b9914ff54",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "file": "audit_panel_alignment.py",
+      "source": "https://raw.githubusercontent.com/Yuan1z0825/nature-skills/19be8d45e0d5233aa44be6d4572e655b9914ff54/skills/nature-figure/scripts/audit_panel_alignment.py",
+      "sha256": "4ed2d6afe9db45aaf6ca26aeb264cfc251ae92b49ee9fbf117d926e1956acf56",
+      "local_variant_identical": false
+    },
+    {
+      "file": "audit_pdf_text.py",
+      "source": "https://raw.githubusercontent.com/Yuan1z0825/nature-skills/19be8d45e0d5233aa44be6d4572e655b9914ff54/skills/nature-figure/scripts/audit_pdf_text.py",
+      "sha256": "0b3d3e30ce9ec7191b8ba6dd053226487ab41594297005afcd127acda3b08281",
+      "local_variant_identical": false
+    },
+    {
+      "file": "audit_figure_collisions.py",
+      "source": "https://raw.githubusercontent.com/Yuan1z0825/nature-skills/19be8d45e0d5233aa44be6d4572e655b9914ff54/skills/nature-figure/scripts/audit_figure_collisions.py",
+      "sha256": "4bd020238a9f207c8a67c61d7209cef5959f2995a1d9cd95911d6fa93de7aa36",
+      "local_variant_identical": false
+    },
+    {
+      "file": "validate_figure.py",
+      "source": "https://raw.githubusercontent.com/Yuan1z0825/nature-skills/19be8d45e0d5233aa44be6d4572e655b9914ff54/skills/nature-figure/scripts/validate_figure.py",
+      "sha256": "09694ac0ac4036d4b759e7c9aeb3d4f7a9b525212db50085d2ea0d88b0e49d76",
+      "local_variant_identical": false
+    },
+    {
+      "file": "figure_safety.py",
+      "source": "https://raw.githubusercontent.com/Yuan1z0825/nature-skills/19be8d45e0d5233aa44be6d4572e655b9914ff54/skills/nature-figure/scripts/figure_safety.py",
+      "sha256": "0e3e9601aacdafca32ef5fbf1967bdeec0abbf7f564edfd711875432bd47c212",
+      "local_variant_identical": true
+    }
+  ]
+}
