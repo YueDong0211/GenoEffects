@@ -57,7 +57,15 @@ The offline core uses NumPy, SciPy and threadpoolctl. Across two Alpine guests, 
 
 The report compares posterior means with an independent R `ashr` calculation, tests interval coverage against known targets and evaluates a frozen predictor at a separate rice site. In that field test the 17-marker model had a higher RMSE than the historical mean (44.094 vs 42.919 cm across 58 cultivar–year means). The [manuscript](docs/paper/MANUSCRIPT.md) gives the sampling units, baselines and uncertainty. [Supplementary data](docs/paper/SUPPLEMENTARY_COUNTS.tsv)
 
-Cite **Yue Dong. GenoEffects, version 0.1.0 (2026)** and the methods fitted in your analysis. [Version DOI](https://doi.org/10.5281/zenodo.25054001) · [Citation file](CITATION.cff) · [Issues and installation help](https://github.com/YueDong0211/GenoEffects/issues)
+Cite the release you used and the methods fitted in your analysis. For the current release: **Yue Dong (2026). GenoEffects, version 0.1.0.post1. Zenodo. https://doi.org/10.5281/zenodo.25059151**
+
+| Release | Version DOI |
+| --- | --- |
+| 0.1.0.post1 | [10.5281/zenodo.25059151](https://doi.org/10.5281/zenodo.25059151) |
+| 0.1.0 | [10.5281/zenodo.25054001](https://doi.org/10.5281/zenodo.25054001) |
+| All versions (resolves to the latest) | [10.5281/zenodo.25054000](https://doi.org/10.5281/zenodo.25054000) |
+
+[Citation file](CITATION.cff) · [Issues and installation help](https://github.com/YueDong0211/GenoEffects/issues)
 
 Source is available under the [author’s licence](LICENSE). Redistribution and comparative benchmarking of the covered code or binaries require written permission. Earlier MIT components retain their grant, and third-party components retain their licences. [Source provenance](docs/provenance/README.md) · [Third-party notices](THIRD_PARTY_SOURCE.md) · [Optional upstream sources, 237 MiB](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/GenoEffects-0.1.0-third-party-sources.zip)
 

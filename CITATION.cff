@@ -1,11 +1,33 @@
 cff-version: 1.2.0
-message: Cite the exact GenoEffects release used for analysis.
+message: "If you use GenoEffects, cite the release you used and the statistical methods fitted in your analysis."
 type: software
-title: GenoEffects
-version: '0.1.0.post1'
-url: "https://github.com/YueDong0211/GenoEffects/releases/tag/maintenance-v0.1.0-1"
+title: "GenoEffects: marker-effect estimation from genotypes, phenotypes and GWAS summary statistics"
+version: "0.1.0.post1"
+doi: "10.5281/zenodo.25059151"
+date-released: 2026-12-10
 authors:
   - family-names: Dong
     given-names: Yue
+    email: yuedong02@outlook.com
 repository-code: "https://github.com/YueDong0211/GenoEffects"
-date-released: 2026-12-10
+url: "https://github.com/YueDong0211/GenoEffects/releases/tag/maintenance-v0.1.0-1"
+abstract: >-
+  GenoEffects estimates marker effects and their uncertainty from individual
+  genotypes and phenotypes, or from signed GWAS estimates with sampling
+  standard errors, and runs reproducible command-line and batch workflows.
+keywords:
+  - GWAS
+  - empirical Bayes
+  - marker effects
+  - quantitative genetics
+  - reproducible workflows
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25059151"
+    description: "Version DOI for GenoEffects 0.1.0.post1"
+  - type: doi
+    value: "10.5281/zenodo.25054001"
+    description: "Version DOI for GenoEffects 0.1.0"
+  - type: doi
+    value: "10.5281/zenodo.25054000"
+    description: "Concept DOI for all GenoEffects versions"
