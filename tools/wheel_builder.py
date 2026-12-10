@@ -107,6 +107,10 @@ def assemble(output, compiled):
     if interpreted:
         manifest["documentation_projection"] = "python_source"
         manifest["license"] = "GenoEffects source and binary terms in LICENSE; third-party terms in THIRD_PARTY_NOTICES.md"
+    evidence_path = "validation/linux-methods-0.1.0.tsv"
+    evidence_bytes = (ROOT / "docs" / evidence_path).read_bytes()
+    entries[CORE + evidence_path] = evidence_bytes
+    manifest["files"].append({"path": evidence_path, "bytes": len(evidence_bytes), "sha256": digest(evidence_bytes)})
     entries[MANIFEST] = json.dumps(manifest,ensure_ascii=False,indent=2).encode()
     records=io.StringIO()
     writer=csv.writer(records,lineterminator="\n")

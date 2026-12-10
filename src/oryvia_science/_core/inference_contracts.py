@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import ast
 import copy
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -19,7 +20,7 @@ CONTRACTS = {}
 
 
 def _add(method, estimand, unit, law, parameters, intervals, multiplicity,
-         correction, can_verify, not_established, source, docs, tests, references):
+         correction, can_verify, not_established, source, references):
     if method in CONTRACTS:
         raise ValueError('Duplicate inference contract: ' + method)
     CONTRACTS[method] = {'schema': SCHEMA, 'method_id': method,
@@ -28,8 +29,10 @@ def _add(method, estimand, unit, law, parameters, intervals, multiplicity,
         'multiplicity': multiplicity, 'correction_applicability': correction,
         'validation_can_establish': can_verify,
         'validation_not_established': not_established,
-        'source_anchors': source.split(';'), 'documentation': docs.split(';'),
-        'validation_sources': tests.split(';'), 'reference_urls': references.split(';'),
+        'source_anchors': source.split(';'), 'documentation': ['historical_methods_catalog.json'],
+        'validation_sources': ['validation/linux-methods-0.1.0.tsv'],
+        'documentation_selector': {'id': method}, 'validation_selector': {'method_id': method},
+        'reference_urls': references.split(';'),
         'audit_scope': 'Source-definition and interface coverage. Listed validation sources are evidence pointers, not a claim that every native or empirical check was executed for this result.'}
 
 
@@ -43,7 +46,7 @@ _add('bayesian_gformula',
  'Causal interpretation requires consistency, positivity, adequate pre-exposure adjustment and independent errors. Regression adjustment alone does not establish identification.',
  'Dense regression/contrast and scale checks can establish analytic calculation under the declared model.',
  'Unmeasured confounding, causal identification in carrier data, transport to external populations and selected-exposure inference.',
- 'causal_inference.py:analyze_causal', 'docs/causal_analysis.md', 'causal_inference_tests.py',
+ 'causal_inference.py:analyze_causal',
  'https://doi.org/10.1177/0962280217694665;https://miguelhernan.org/whatifbook')
 
 _add('bayesian_mr_cause',
@@ -56,7 +59,7 @@ _add('bayesian_mr_cause',
  'Allele harmonization and LD/reference requirements apply before fitting. This adapter does not repair upstream stratification or justify genome-wide CAUSE on an arbitrary tiny region.',
  'Adapter tests can verify alignment, strict input scope, native invocation and preserved comparison outputs.',
  'Instrument validity, complete pleiotropy-model adequacy, causal identification and study-specific coverage.',
- 'cause_mr.py:run_mr', 'docs/causal_analysis.md', 'cause_mr_tests.py',
+ 'cause_mr.py:run_mr',
  'https://doi.org/10.1038/s41588-020-0631-4;https://jean997.github.io/cause/')
 
 _add('pair_identifiability',
@@ -69,7 +72,7 @@ _add('pair_identifiability',
  'Covariate residualization checks conditional estimability, not confounding control or kinship-adjusted information. Separate candidate row gains are not additive.',
  'Dense projection, row-order, rank and single-row update checks establish the declared OLS geometry.',
  'Effect magnitudes, measurement power, joint optimal measurement sets or separation of aliases without informative observations.',
- 'pair_identifiability.py:analyze_pair_identifiability', 'docs/method_extensions.md', 'pair_identifiability_tests.py',
+ 'pair_identifiability.py:analyze_pair_identifiability',
  'https://arxiv.org/abs/2009.06621;https://numpy.org/doc/stable/reference/generated/numpy.linalg.matrix_rank.html')
 
 _add('posterior_value',
@@ -82,7 +85,7 @@ _add('posterior_value',
  'Point masses must retain boundary probability; SIMPLE/EM are summarized separately rather than independent replication.',
  'Mixture identities and analytic/reference integrals verify saved-distribution summaries.',
  'Prior-learning uncertainty, repeated-sampling coverage, post-selection calibration or biological utility of the chosen threshold.',
- 'exploration_posterior.py:posterior_value', 'docs/METHODS.md', 'test_exploration_posterior.py',
+ 'exploration_posterior.py:posterior_value',
  'https://doi.org/10.1093/biostatistics/kxw041')
 
 _add('list_risk',
@@ -95,7 +98,7 @@ _add('list_risk',
  'No independence is needed to sum marginal expected indicators. Envelopes do not define a third posterior or independent-model vote.',
  'Hand-counted prefix expectations, ties and mixture CDF checks establish these arithmetic summaries.',
  'Empirical discovery FDR, selection-aware error control, causal correctness or independence of posterior settings.',
- 'exploration_posterior.py:list_risk', 'docs/METHODS.md', 'test_exploration_posterior.py',
+ 'exploration_posterior.py:list_risk',
  'https://doi.org/10.1093/oso/9780199214655.003.0014')
 
 _add('posterior_check',
@@ -108,7 +111,7 @@ _add('posterior_check',
  'DKW requires independent simulation draws and exact saved CDF semantics. It tests distribution reconstruction, not the fitted biological model.',
  'Atom-aware empirical CDF, mean and threshold-probability simulation checks verify sampler/CDF consistency.',
  'Data-model fit, SBC, prior calibration, biological coverage, MCMC mixing or causal identification.',
- 'exploration_posterior.py:posterior_check', 'docs/METHODS.md', 'test_exploration_posterior.py',
+ 'exploration_posterior.py:posterior_check',
  'https://doi.org/10.1214/aop/1176990746;https://arxiv.org/abs/2403.16651')
 
 _add('response_geometry',
@@ -121,7 +124,7 @@ _add('response_geometry',
  'Identity second moments need marginal variances; projected/general-metric uncertainty requires joint covariance and is not supplied by this calculation.',
  'Independent subspace/moment, unit and ID checks verify geometric quantities.',
  'Factor-model fit, projected joint uncertainty, biological pathway count or rank-selected prediction validity.',
- 'crossdisciplinary_lab.py:geometry', 'docs/METHODS.md', 'crossdisciplinary_lab_tests.py',
+ 'crossdisciplinary_lab.py:geometry',
  'https://doi.org/10.1090/S0025-5718-1973-0348991-3;https://doi.org/10.2307/1934352')
 
 _add('sign_state_agreement',
@@ -134,7 +137,7 @@ _add('sign_state_agreement',
  'Total agreement can reflect shared null or adverse evidence; favorable agreement is retained separately. No independent replication correction is applied.',
  'Exact-state/atom, scale and paired-ID checks verify overlap arithmetic.',
  'Biological correctness, external replication, joint candidate state or evidence accumulation across settings.',
- 'crossdisciplinary_lab.py:agreement', 'docs/METHODS.md', 'crossdisciplinary_lab_tests.py',
+ 'crossdisciplinary_lab.py:agreement',
  'https://doi.org/10.1038/s41588-018-0268-8')
 
 _add('response_similarity',
@@ -147,7 +150,7 @@ _add('response_similarity',
  'Scale compatibility is required before geometry. Centering and signed direction must not be silently replaced by absolute similarity.',
  'Norm, zero-profile, SVD and row/column identity references verify deterministic summaries.',
  'Denoised truth, latent biological factor count, posterior pairwise contrasts or independent validation.',
- 'historical_methods.py:response_similarity', 'docs/METHODS.md', 'historical_methods_tests.py',
+ 'historical_methods.py:response_similarity',
  'https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.cosine.html')
 
 _add('ranking_sensitivity',
@@ -160,7 +163,7 @@ _add('ranking_sensitivity',
  'Average ranks and fractional boundary ties preserve Top-k capacity. Correlated criteria may repeat information rather than add independent evidence.',
  'Direct grid/tie/count checks establish the enumerated sensitivity calculation.',
  'Optimal utility, posterior membership, continuous-simplex extrema or calibrated biological ranking.',
- 'exploration.py:ranking_sensitivity', 'docs/METHODS.md', 'exploration_tests.py',
+ 'exploration.py:ranking_sensitivity',
  'https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.rankdata.html')
 
 _add('phenotype_graph',
@@ -173,7 +176,7 @@ _add('phenotype_graph',
  'GCV conditions on the fitted graph and does not independently validate graph learning or declare the removed component measurement noise.',
  'Spectral/energy/reconstruction and graph-invariance references establish the filter calculation.',
  'Noise identification, causal network direction, independent prediction or uncertainty from graph estimation.',
- 'phenotype_graph.py:analyze', 'README_PHENOTYPE_GRAPH.md', 'phenotype_graph_tests.py',
+ 'phenotype_graph.py:analyze',
  'https://doi.org/10.1109/MSP.2012.2235192;https://doi.org/10.1080/00401706.1979.10489751')
 
 _add('environment_structure',
@@ -186,7 +189,7 @@ _add('environment_structure',
  'Complete-case exclusions and equal cell weighting define the scope. Single unreplicated cells do not identify replicate-error variance.',
  'Additive/interaction reconstruction, ecovalence and slope formulas can be checked independently.',
  'Genetic effects, GxE marker tests, predictive rank selection or environmental extrapolation.',
- 'environment_structure.py:analyze_environment_structure', 'README_ENVIRONMENT_STRUCTURE.md', 'environment_structure_tests.py',
+ 'environment_structure.py:analyze_environment_structure',
  'https://doi.org/10.1071/AR9630742;https://doi.org/10.1007/BF00288824')
 
 _add('stress_response',
@@ -199,7 +202,7 @@ _add('stress_response',
  'Yield/ratio indices require meaningful nonnegative ratio scale and valid denominators. Paired bootstrap resamples the material, not cells independently.',
  'Paired-index, bootstrap membership and independent conditional OLS checks establish formula behavior.',
  'Randomized stress causality, kinship-aware coverage, extrapolation beyond measured intensity or independent pathway effects.',
- 'stress_response.py:analyze_stress', 'README_STRESS_RESPONSE.md', 'stress_response_tests.py',
+ 'stress_response.py:analyze_stress',
  'https://doi.org/10.1071/AR9780897;https://doi.org/10.1214/aos/1176344552')
 
 _add('measurement_sensitivity',
@@ -212,7 +215,7 @@ _add('measurement_sensitivity',
  'Supplied error law must match the intended measurement sensitivity. Perturbed matrices do not replace original observations or add GWAS sample size.',
  'Known perturbation seeds, subspace invariance and tie-weighted rank checks verify scenario propagation.',
  'True error distribution, latent phenotype recovery, automatic denoising benefit or biological replication.',
- 'stress_response.py:analyze_perturbation', 'README_STRESS_RESPONSE.md', 'stress_response_tests.py',
+ 'stress_response.py:analyze_perturbation',
  'https://www.bipm.org/documents/20126/2071204/JCGM_101_2008_E.pdf;https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.orthogonal_procrustes.html')
 
 _add('population_structure',
@@ -225,7 +228,7 @@ _add('population_structure',
  'Hudson allele-copy sampling correction is local to the estimator; negative estimates retained. Inbreeding, relatedness and ascertainment are not corrected by NJ.',
  'Allele-count, ratio-of-sums, distance and synthetic NJ references verify declared descriptive estimators.',
  'Population-history identification, species tree, selection evidence or treatment of all related genotypes as independent draws.',
- 'population_evolution.py:analyze_population', 'README_POPULATION_EVOLUTION.md', 'population_evolution_tests.py',
+ 'population_evolution.py:analyze_population',
  'https://scikit-allel.readthedocs.io/en/stable/stats/fst.html')
 
 _add('domestication_simulation',
@@ -238,7 +241,7 @@ _add('domestication_simulation',
  'No inference of N or selection from present-day ranks; finite-state drift and bottleneck reflect only the supplied scenario.',
  'Boundary, neutral drift and reproducible trajectory checks verify the simulator law.',
  'Actual domestication history, causal gene attribution, migration/selfing model adequacy or estimation from temporal data.',
- 'population_evolution.py:simulate_domestication', 'README_POPULATION_EVOLUTION.md', 'population_evolution_tests.py',
+ 'population_evolution.py:simulate_domestication',
  'https://doi.org/10.1093/genetics/16.2.97')
 
 _add('sample_identity',
@@ -251,7 +254,7 @@ _add('sample_identity',
  'No-overlap agreement/distance is undefined, not zero. Continuous dosages and allele orientation must already be comparable.',
  'Direct count/missingness/distance and output-stream checks verify pair calculations.',
  'Biological sample equivalence, pedigree, contamination probability or cross-reference allele harmonization.',
- 'sample_identity.py:analyze_sample_identity', 'README_SAMPLE_IDENTITY.md', 'sample_identity_tests.py',
+ 'sample_identity.py:analyze_sample_identity',
  'https://www.cog-genomics.org/plink/2.0/distance')
 
 _add('categorical_association',
@@ -264,7 +267,7 @@ _add('categorical_association',
  'Use paired inference only for paired records; independent-binomial unconditional tests need their sampling design. Zero/infinite boundaries retained without arbitrary pseudocounts.',
  'Exact small-table enumeration and official SciPy conventions verify test and interval calculations.',
  'Adjusted genetic effects, prevalence under case-control ascertainment, best-test selection validity or causal interpretation.',
- 'categorical_association.py:analyze_contingency', 'README_CATEGORICAL_ASSOCIATION.md', 'categorical_association_tests.py',
+ 'categorical_association.py:analyze_contingency',
  'https://doi.org/10.32614/RJ-2010-008;https://docs.scipy.org/doc/scipy-1.16.2/reference/generated/scipy.stats.fisher_exact.html')
 
 _add('functional_evidence',
@@ -277,7 +280,7 @@ _add('functional_evidence',
  'Multiplicity cannot fix nonuniform locus-driven gene selection. Explicit tested background is necessary but does not remove LD/region/length-induced selection bias.',
  'Independent hypergeometric/log-tail, count, mapping and family checks establish stated enrichment arithmetic.',
  'Region-aware biological enrichment calibration, function transfer validity, causal gene or mechanistic mediation.',
- 'functional_evidence.py:analyze_functional_evidence', 'docs/method_extensions.md', 'functional_evidence_tests.py',
+ 'functional_evidence.py:analyze_functional_evidence',
  'https://geneontology.org/docs/go-enrichment-analysis/;https://doi.org/10.1214/aos/1013699998')
 
 _add('bayesian_joint',
@@ -290,7 +293,7 @@ _add('bayesian_joint',
  'K whitening and nuisance projection alter conditional geometry. Shrinkage is a prior choice, not a correction that recovers causal truth; active-effect undercoverage remains recorded.',
  'Independent dense posterior/GLS, estimable-function and original-unit checks establish the analytic fixed-hyperparameter calculation. Numerical rank and row-space tolerances are reported; near-collinear retained targets retain their variance. Self/cross response describes standardized fixed-hyperparameter geometry, not measured bias or a coverage score.',
  'Truth of external coefficient/noise bounds, continuous-hyperprior integration, upstream selection uncertainty, unrestricted sparse-active frequentist coverage, member attribution within aliases or causal effects.',
- 'bayesian_joint.py:analyze_joint;joint_bias_aware.py:intervals;joint_hyperprior.py:analyze;estimable_gls.py:intervals', 'docs/bayesian_joint.md;docs/joint_bias_aware.md;docs/joint_hyperprior.md;docs/estimable_contrast_gls.md', 'tests/joint_effect_interval_tests.py;tests/joint_bias_aware_tests.py;tests/joint_hyperprior_tests.py;tests/estimable_gls_tests.py',
+ 'bayesian_joint.py:analyze_joint;joint_bias_aware.py:intervals;joint_hyperprior.py:analyze;estimable_gls.py:intervals',
  'https://doi.org/10.1162/neco.1992.4.3.415;https://doi.org/10.1534/genetics.114.164442;https://doi.org/10.3982/ECTA14434;https://sites.stat.columbia.edu/gelman/book/;https://doi.org/10.32614/RJ-2015-016')
 
 _add('bayesian_sparse',
@@ -303,7 +306,7 @@ _add('bayesian_sparse',
  'Whitening/projection must match individual-level data; a high alias-group PIP cannot distinguish source members. Purity/convergence checks address computation/resolution only.',
  'Native invocation, residual-geometry, PIP/credible-set reconstruction and convergence checks establish the executed model.',
  'Empirical credible-set coverage after selection, causal fine-mapping validity or multivariate mvSuSiE functionality.',
- 'bayesian_sparse.py:analyze_sparse', 'docs/bayesian_extensions.md', 'bayesian_advanced_tests.py',
+ 'bayesian_sparse.py:analyze_sparse',
  'https://doi.org/10.1111/rssb.12388;https://stephenslab.github.io/susieR/reference/susie.html')
 
 _add('bayesian_causal_forest',
@@ -316,7 +319,7 @@ _add('bayesian_causal_forest',
  'Propensity adjustment addresses regularization-induced confounding within the model; positivity and causal adjustment assumptions remain design obligations.',
  'Native chain re-read, contrast standardization, Rhat/ESS/MCSE and leakage checks establish computation for evaluated inputs.',
  'Unmeasured-confounding identification, correlated-material inference, universal convergence or repeated-study coverage.',
- 'bayesian_causal_forest.py:analyze_forest', 'docs/bayesian_extensions.md;docs/causal_analysis.md', 'bayesian_advanced_tests.py',
+ 'bayesian_causal_forest.py:analyze_forest',
  'https://doi.org/10.1214/19-BA1195;https://cran.r-project.org/package=bcf')
 
 _add('bayesian_phylogeny',
@@ -329,7 +332,7 @@ _add('bayesian_phylogeny',
  'Tree covariance handles shared ancestry only under Brownian assumptions; tree/branch uncertainty is neither estimated nor corrected.',
  'Independent tree-path covariance and analytic posterior references establish the conditional calculation.',
  'Tree discovery, divergence dating, model selection by absolute evidence, selection history or biological ancestral reconstruction validity.',
- 'bayesian_evolution.py:analyze_phylogeny', 'docs/bayesian_extensions.md', 'bayesian_evolution_tests.py',
+ 'bayesian_evolution.py:analyze_phylogeny',
  'https://doi.org/10.1086/284325')
 
 _add('bayesian_selection',
@@ -342,7 +345,7 @@ _add('bayesian_selection',
  'Finite-state summation avoids a diffusion approximation but does not correct migration, mutation, demography or observation overdispersion.',
  'Small-state enumeration, transition powers, likelihood/prior normalization and boundary checks establish finite-model computation.',
  'Selection from cross-sectional ranks, realistic population history, causal gene attribution or robustness to fixed Ne/h/prior misspecification.',
- 'bayesian_evolution.py:analyze_selection', 'docs/bayesian_extensions.md', 'bayesian_evolution_tests.py',
+ 'bayesian_evolution.py:analyze_selection',
  'https://doi.org/10.1534/genetics.112.147611;https://doi.org/10.1093/molbev/msw173')
 
 _add('conditional_joint',
@@ -355,7 +358,7 @@ _add('conditional_joint',
  'Observed genotype cross-products avoid a Hardy-Weinberg variance substitution. This is not native multiancestry summary-statistic Manc-COJO.',
  'Dense conditional/joint regressions, rank and path checks establish declared computations. Optional complete-panel projection uses independent FWL/QR identities and prespecified Gaussian seed checks; these do not establish validity for omitted means, selection, heteroscedasticity or large-p singular panels.',
  'Post-selection error control, fine-mapping credible sets, cross-ancestry meta-analysis or causal interpretation.',
- 'conditional_joint.py:analyze_conditional', 'docs/bayesian_extensions.md', 'conditional_joint_tests.py',
+ 'conditional_joint.py:analyze_conditional',
  'https://doi.org/10.1214/aos/1176344136;https://light156.github.io/multi-ancestry-COJO-docs/')
 
 _add('spectral_signal',
@@ -368,7 +371,7 @@ _add('spectral_signal',
  'Training means/scales avoid held-block leakage; asymptotic white-noise shrinkage assumptions must be explicitly confirmed. Removed weak components remain exported.',
  'Block prediction, decomposition identity and known singular-value rules verify numerical reconstruction.',
  'Outer validated prediction, biological pathway count, genuine-noise identification or general missing-data imputation.',
- 'spectral_signal.py:analyze_spectral', 'docs/signal_methods.md', 'spectral_signal_tests.py',
+ 'spectral_signal.py:analyze_spectral',
  'https://doi.org/10.1214/08-AOAS227;https://doi.org/10.1109/TIT.2017.2653801')
 
 _add('matched_filter',
@@ -381,7 +384,7 @@ _add('matched_filter',
  'Nuisance projection changes declared directions only. LD-forward uses Rt and sigma2 R/n; arbitrary SE/RSS, external LD, ridge and jitter are not implemented. Centered design requires numerical LD rank<=n-1; extra covariate rank is not supplied. Strict alias constraints have arithmetic checks; unresolved near-zero/general null geometry has no established calibration label.',
  'Dense GLS, raw genetic-score regression, permutation/allele/unit invariance, alias and known-truth finite Monte Carlo checks establish the declared computations and restricted calibration.',
  'Data-derived-template error control, covariance-estimation uncertainty, hidden allele/LD authenticity, biological mechanism or general weak-signal recovery.',
- 'matched_filter.py:analyze_matched;ld_template_projection.py:project_forward', 'docs/signal_methods.md;docs/ld_template_projection.md', 'matched_filter_tests.py;tests/ld_template_projection_tests.py',
+ 'matched_filter.py:analyze_matched;ld_template_projection.py:project_forward',
  'https://doi.org/10.1103/PhysRevX.6.041015;https://doi.org/10.1103/PhysRevResearch.2.043298;https://doi.org/10.1214/17-AOAS1046;https://doi.org/10.1371/journal.pgen.1010299')
 
 _add('ordinal_association',
@@ -394,7 +397,7 @@ _add('ordinal_association',
  'Local multiplicity requires valid model-specific P values; proportional-slope/separation diagnostics do not correct kinship or post-selection.',
  'Likelihood/gradient/threshold checks and native MASS polr comparisons verify local unpenalized calculations.',
  'Related-material validity, stringent GWAS-tail calibration, causal effect or selected-panel selective inference.',
- 'ordinal_association.py:analyze', 'docs/ordinal_association.md', 'ordinal_association_tests.py',
+ 'ordinal_association.py:analyze',
  'https://doi.org/10.1111/j.2517-6161.1980.tb01109.x;https://stat.ethz.ch/R-manual/R-devel/library/MASS/html/polr.html')
 
 _add('hap_omnibus',
@@ -407,7 +410,7 @@ _add('hap_omnibus',
  'Whitening/rank adjustment must be shared across nested designs. Null-fitted covariance gives approximation, not a Kenward-Roger/Satterthwaite correction.',
  'Independent nested-design F and contrast calculations verify fixed-covariance mathematics.',
  'Automatic haplotyping, cross-locus selection correction, universal small-sample calibration or causal allelic effect.',
- 'hap_omnibus.py:analyze', 'docs/hap_omnibus.md', 'hap_omnibus_tests.py',
+ 'hap_omnibus.py:analyze',
  'https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.RegressionResults.compare_f_test.html')
 
 _add('phenotype_validation',
@@ -420,7 +423,7 @@ _add('phenotype_validation',
  'Fold-local preprocessing avoids leakage within this learner; it does not redo upstream association/EB/candidate selection on a preselected panel.',
  'Independent ridge equations, fold-membership/leakage and original-unit checks verify this fixed-panel validator.',
  'Full upstream selection validation, independent replication, new-environment transfer or coefficient interval calibration.',
- 'phenotype_validation.py:analyze', 'docs/phenotype_validation.md', 'phenotype_validation_tests.py',
+ 'phenotype_validation.py:analyze',
  'https://pmc.ncbi.nlm.nih.gov/articles/PMC1397873/;https://doi.org/10.1111/ecog.02881')
 
 _add('gxe_mixed',
@@ -433,7 +436,7 @@ _add('gxe_mixed',
  'Null covariance re-estimated in optional parametric draws. No Kenward-Roger/Satterthwaite correction or automatic control across pages/models/traits.',
  'Dense GLS/REML and selected-marker fitted-null checks verify stated model/calculation in tested settings.',
  'Uniform low-MAC/variance-boundary/GWAS-tail calibration, new-environment extrapolation or mechanistic interaction.',
- 'gxe_mixed.py:analyze', 'docs/gxe_mixed.md', 'gxe_mixed_tests.py;tests/gxe_contrast_tests.py',
+ 'gxe_mixed.py:analyze',
  'https://doi.org/10.1038/ng.548;https://doi.org/10.1214/aos/1013699998;https://stat.ethz.ch/R-manual/R-devel/library/stats/html/p.adjust.html')
 
 _add('generalized_kinship',
@@ -446,7 +449,7 @@ _add('generalized_kinship',
  'K/random effects address declared dependence only. MCMC diagnostic gates assess sampling, not causal adjustment or likelihood suitability.',
  'Input geometry, native RDS re-read, coefficient back-transform and full monitored-variable diagnostics verify supported native fits.',
  'Nonzero exposure offsets, zero-inflation/negative binomial models, genome-wide scalability, causal identification or all-study coverage.',
- 'generalized_kinship.py:analyze', 'docs/generalized_kinship.md', 'generalized_kinship_tests.py',
+ 'generalized_kinship.py:analyze',
  'https://doi.org/10.18637/jss.v033.i02;https://cran.r-project.org/web/packages/MCMCglmm/MCMCglmm.pdf')
 
 _add('variant_set',
@@ -459,7 +462,7 @@ _add('variant_set',
  'Holm/Bonferroni arbitrary dependence; BH independence/PRDS, BY arbitrary dependence of valid P. Fitted logistic resampling is parametric, not SKAT-O or native SKATBinary correction.',
  'Independent score/eigenvalue, Imhof/analytic tails and binary-null refit checks verify implemented statistics and finite precision.',
  'Automatic causal variant localization, arbitrary extreme-tail resolution, universal sparse binary calibration or adaptive SKAT-O.',
- 'variant_set.py:analyze', 'docs/variant_set.md', 'variant_set_tests.py',
+ 'variant_set.py:analyze',
  'https://doi.org/10.1016/j.ajhg.2011.05.029;https://cran.r-project.org/web/packages/SKAT/SKAT.pdf')
 
 _add('multitrait_set',
@@ -472,7 +475,7 @@ _add('multitrait_set',
  'Symmetric observed-plus-null rank transformation accounts for choosing between linear/burden; across-set correction is separate. BH assumptions still apply.',
  'Independent trace/GLS, known-covariance oracle, direct omnibus ranks and invertible trait-scale checks verify null construction.',
  'Native MultiSKAT equivalence in all options, pleiotropic causality, individual-member discovery or arbitrary non-Gaussian validity.',
- 'multitrait_set.py:analyze', 'docs/multitrait_set.md', 'multitrait_set_tests.py',
+ 'multitrait_set.py:analyze',
  'https://doi.org/10.1002/gepi.22156;https://doi.org/10.1002/gepi.21663')
 
 _add('pipeline_validation',
@@ -485,7 +488,7 @@ _add('pipeline_validation',
  'Full-fold learning addresses predictive leakage for this Gaussian route only. Raw per-variant ridge/K representation is not made invariant by EB pattern deduplication.',
  'Independent full-pipeline equations, fold leakage challenges and replay establish training isolation and returned predictions.',
  'Association P/interval calibration, native mash/SuSiE full-fold refits, causal recovery or all possible population transfers.',
- 'pipeline_validation.py:analyze', 'docs/pipeline_validation.md', 'pipeline_validation_tests.py',
+ 'pipeline_validation.py:analyze',
  'https://pmc.ncbi.nlm.nih.gov/articles/PMC1397873/;https://doi.org/10.1111/ecog.02881')
 
 _add('nested_stacking',
@@ -498,7 +501,7 @@ _add('nested_stacking',
  'Whole-group splitting matches supplied transfer task. Minimax over training groups does not ensure worst-case performance on all unseen groups.',
  'Independent convex/oracle, alias-contract, leakage, paired-comparator and original-unit checks establish computation and training separation.',
  'Universal benefit over ridge, independent EB contribution, general group-shift robustness or sparse coefficient calibration.',
- 'nested_stacking.py:analyze', 'docs/nested_stacking.md', 'nested_stacking_tests.py;tests/method_review_prediction_tests.py',
+ 'nested_stacking.py:analyze',
  'https://doi.org/10.2202/1544-6115.1309;https://arxiv.org/abs/1911.08731')
 
 _add('calibrated_prediction',
@@ -511,7 +514,7 @@ _add('calibrated_prediction',
  'Marginal validity requires exchangeability; PAC additionally requires iid calibration/future units conditional on independently fixed proper training. A complete group includes its size and sampling scheme. No correction for arbitrary population drift, relatedness or changed encoding is implied.',
  'Rank endpoints, exact small-binomial enumeration, Beta/order-statistic identities, role leakage, original-unit compilation, frozen-model checks and old-v2 marginal compatibility validate the implemented construction.',
  'Exchangeability or iid sampling in a real study, conditional/local coverage at each x, efficiency superiority, coefficient calibration or causal effects.',
- 'calibrated_prediction.py:analyze', 'docs/calibrated_prediction.md', 'tests/calibrated_prediction_tests.py;tests/calibrated_prediction_pac_tests.py;tests/method_review_prediction_tests.py',
+ 'calibrated_prediction.py:analyze',
  'https://doi.org/10.1080/01621459.2017.1307116;https://arxiv.org/abs/2306.06342;https://proceedings.mlr.press/v25/vovk12.html')
 
 _add('honest_association',
@@ -524,7 +527,7 @@ _add('honest_association',
  'Gaussian independent-material marginal test validity underlies union-bound guarantee. This applies existing quantile argument, not an EB sure-screening joint-coefficient theorem.',
  'Independent OLS/t, exact aggregation endpoints, complete-family/failure and discovery leakage checks establish the declared confirmation calculation.',
  'Related-material confirmation, different joint/K-adjusted effect confirmation, arbitrary residual mixtures or improved universal power.',
- 'honest_association.py:analyze', 'docs/honest_association.md', 'tests/honest_association_tests.py;tests/method_review_prediction_tests.py',
+ 'honest_association.py:analyze',
  'https://people.math.ethz.ch/~peterbu/Files/Manuscripts/pvaluesJASA2009.pdf;https://pmc.ncbi.nlm.nih.gov/articles/PMC2752029/')
 
 _add('bayesian_horseshoe',
@@ -537,7 +540,7 @@ _add('bayesian_horseshoe',
  'Alias grouping preserves one identifiable coefficient, not member attribution. MCMC gates assess every sampled coefficient/scale and do not establish active-effect frequentist coverage.',
  'Independent residual Gram, original-unit draw quantiles and native diagnostic re-read verify model computation.',
  'Sparse-active interval calibration after selection, regularized-slab behavior, causal recovery or universal sampler convergence.',
- 'bayesian_horseshoe.py:analyze', 'docs/bayesian_horseshoe.md', 'bayesian_horseshoe_tests.py',
+ 'bayesian_horseshoe.py:analyze',
  'https://doi.org/10.1093/biomet/asq017;https://cran.r-project.org/src/contrib/Archive/horseshoe/horseshoe_0.2.0.tar.gz')
 
 _add('sparse_calibration',
@@ -550,7 +553,7 @@ _add('sparse_calibration',
  'Fixed-truth repeated sampling is not prior-predictive SBC. Correct model coefficients and identifiable group totals must be the target before comparing coverage. Covariance-shape equality, design rank, residual degrees of freedom and target estimability are checked separately; covariance equality alone does not establish applicability.',
  'Truth/noise regeneration, dense Gaussian/OLS oracles, alias sums and denominator checks establish benchmark accounting.',
  'Coverage in other designs, observed biological truth, universal prior calibration or removal of recorded active-effect undercoverage.',
- 'sparse_calibration.py:analyze', 'docs/sparse_calibration.md', 'sparse_calibration_tests.py',
+ 'sparse_calibration.py:analyze',
  'https://pmc.ncbi.nlm.nih.gov/articles/PMC6492164/;https://doi.org/10.1093/biomet/26.4.404')
 
 _add('regulatory_network',
@@ -563,7 +566,7 @@ _add('regulatory_network',
  'Covariate/row whitening must feed scatter with correct n-rank(D); a covariance divided by n would alter likelihood. Distance is annotation, not causal orientation.',
  'Dense OLS/GLS scatter and native RDS chain re-read verify transformations, edge summaries and sampling diagnostics.',
  'Directed regulation, long-range mechanism, native model adequacy or multiplicity-calibrated network recovery.',
- 'regulatory_network.py:analyze', 'docs/regulatory_network.md', 'regulatory_network_tests.py',
+ 'regulatory_network.py:analyze',
  'https://doi.org/10.1080/10618600.2019.1575744;https://cran.r-project.org/package=GHS')
 
 _add('carrier_comparison',
@@ -576,7 +579,7 @@ _add('carrier_comparison',
  'Product interaction is statistical, not mechanistic epistasis. Numeric score adjustment changes estimand; agreement of its sign with raw ordering does not equate effects.',
  'Four-cell differences, GLS/F, hand-counted ties, recoding and fixed-covariance deletion checks verify implemented comparisons.',
  'Biological epistasis, kinship-valid independent bootstrap, score-invariant adjusted effects or causal contrasts.',
- 'carrier_comparison.py:analyze', 'docs/carrier_comparison.md', 'carrier_comparison_tests.py',
+ 'carrier_comparison.py:analyze',
  'https://doi.org/10.1093/hmg/11.20.2463;https://doi.org/10.3102/10769986025002101')
 
 _add('robust_loss',
@@ -589,7 +592,7 @@ _add('robust_loss',
  'Robust residual weights reduce large-residual influence, not high-leverage design bias or confounding. Influence measures never automatically delete a material.',
  'Independent loss/score, dense OLS influence/deletion and training-fold checks verify implemented robust fits and local numerical stationarity.',
  'Global optimum of nonconvex t fit, adaptive-Huber theory guarantees, related-material validity or true-effect recovery.',
- 'robust_loss.py:analyze', 'docs/ROBUST_LOSS.md', 'tests/robust_loss_tests.py',
+ 'robust_loss.py:analyze',
  'https://doi.org/10.1214/aoms/1177703732;https://doi.org/10.1080/01621459.1989.10478852')
 
 _add('distribution_shift',
@@ -602,7 +605,7 @@ _add('distribution_shift',
  'Plus-one permutation P applies only with independent units and exchangeable labels, optionally within supplied strata. It does not reweight/correct genotype or erase biological differences.',
  'Independent SMD/kernel/U-statistic, blocked permutation and label-blind tuning checks verify diagnostics.',
  'Automatic batch correction, causal shift explanation, cluster-dependent test validity or predictive transport after detected shift.',
- 'distribution_shift.py:analyze', 'docs/SHIFT_DIFFUSION.md', 'tests/distribution_shift_tests.py',
+ 'distribution_shift.py:analyze',
  'https://jmlr.org/papers/v13/gretton12a.html;https://doi.org/10.2202/1544-6115.1585')
 
 _add('diffusion_validation',
@@ -615,7 +618,7 @@ _add('diffusion_validation',
  'Inner holdout protects final values only if graph is not built/tuned from those signals. Fixed-graph transductive validation does not imply unseen-graph generalization.',
  'Independent kernel/interpolation, baseline/no-leakage and tau scale checks verify held-node calculations.',
  'Unknown-graph transport, measurement-noise removal, causal network recovery or validity of smoothed values as extra GWAS observations.',
- 'diffusion_validation.py:analyze', 'docs/SHIFT_DIFFUSION.md', 'tests/diffusion_validation_tests.py',
+ 'diffusion_validation.py:analyze',
  'https://doi.org/10.1007/978-3-540-45167-9_12;https://people.cs.uchicago.edu/~risi/papers/diffusion.html')
 
 _add('cohort_meta',
@@ -628,7 +631,7 @@ _add('cohort_meta',
  'Allele sign flips require verified same forward reference alleles. KH widens small-k mean inference but does not fix cohort overlap, LD-target mismatch or posterior-SE substitution.',
  'Equal-SE closed form, REML/KKT and independent meta-analysis references verify optimization and uncertainty formulas.',
  'Dependent-cohort validity, selective-panel correction, native multiancestry COJO equivalence or universal random-effects coverage.',
- 'cohort_meta.py:analyze', 'docs/cohort_meta.md', 'tests/cohort_meta_tests.py',
+ 'cohort_meta.py:analyze',
  'https://doi.org/10.1186/s12874-015-0091-1;https://wviechtb.github.io/metafor/reference/rma.uni.html')
 
 
@@ -642,7 +645,7 @@ _add('multiobjective_loss',
  'Candidates are compared on the full declared common rows; unavailable predictions keep the candidate unavailable rather than improving its denominator. Choosing a winner using outer/test outcomes requires further independent evaluation.',
  'Direct loss/weighted-mean oracles, Pareto trade-offs, empirical-transform identities, missing-candidate and unit-rescaling checks establish the finite supplied-data calculations.',
  'Generalization after test-set selection, superiority in unseen populations, causal mechanism, a posterior probability of model correctness or a tail-risk guarantee from the low-loss Laplace transform.',
- 'multiobjective_loss.py:analyze;multiobjective_loss.py:evaluate;multiobjective_loss.py:tilted_loss', 'docs/multiobjective_loss.md', 'tests/multiobjective_loss_tests.py;tests/extended_registry_20261028_tests.py',
+ 'multiobjective_loss.py:analyze;multiobjective_loss.py:evaluate;multiobjective_loss.py:tilted_loss',
  'https://stanford.edu/~boyd/cvxbook/;https://jmlr.org/papers/v24/21-1095.html')
 
 _add('coalescent_laplace',
@@ -655,7 +658,7 @@ _add('coalescent_laplace',
  'Neutrality, negligible within-block recombination, infinite sites and block independence must be stated. complete_blocks retains invariant blocks; zero_truncated_blocks explicitly conditions on K>0 and requires its selection source. Local sensitivity rank conditions on declared sampling combinations and clock; it does not establish global identifiability. Multiplying all rates and the clock by the same factor leaves mutation-count probabilities invariant; a fixed clock is needed for an absolute scale.',
  'Analytic one-deme exponential/geometric cases, independent matrix-exponential integration, normalization, directed migration, state reachability, scale invariance and replay checks verify this fixed small-state forward calculation.',
  'A fitted domestication date, selective sweep, arbitrary changing demography, general agemo replication, large-sample ARG reconstruction, independently validated rice history or causal expression regulation.',
- 'coalescent_laplace.py:analyze;coalescent_laplace.py:count_log_probabilities', 'docs/coalescent_laplace.md', 'tests/coalescent_laplace_tests.py;tests/extended_registry_20261028_tests.py',
+ 'coalescent_laplace.py:analyze;coalescent_laplace.py:count_log_probabilities',
  'https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010532;https://doi.org/10.1016/j.tpb.2019.02.001;https://agemo.readthedocs.io/en/stable/')
 
 
@@ -671,7 +674,6 @@ _add('fixed_graph_risk',
  'Independent trace and matrix-exponential oracles, finite correlated-noise enumeration, unit/extreme-range/input guards, adverse graph and selection-optimism counterexamples, and public-data semisimulations verify the stated calculations.',
  'Improved gene discovery, causal effects, correctness of the graph, unbiased selected risk without independent evaluation, original-mean interval coverage or superiority in real populations.',
  'fixed_graph_risk.py:analyze;fixed_graph_risk.py:fixed_linear_risk;fixed_graph_risk.py:independent_replicate_risk',
- 'docs/fixed_graph_risk.md','tests/fixed_graph_risk_tests.py',
  'https://doi.org/10.1214/aos/1176345632;https://arxiv.org/abs/0804.3010;https://doi.org/10.1109/MSP.2012.2235192;https://arxiv.org/abs/2112.14353')
 
 
@@ -686,7 +688,6 @@ _add('regional_colocalization',
  'Independent normal-prior quadrature, full 4^m configuration enumeration, prior-only oracles, huge common log centers, H3 distinct-pair enumeration, allele/unit/permutation checks and failed-family preservation verify this finite calculation.',
  'SuSiE-coloc equivalence, mediation, causal direction, an identified gene mechanism, credible-set calibration, sample-overlap correction or empirical superiority in real populations.',
  'regional_colocalization.py:analyze;regional_colocalization.py:log_abf;regional_colocalization.py:_off_diagonal_logsum',
- 'docs/regional_colocalization.md','tests/regional_colocalization_tests.py',
  'https://doi.org/10.1371/journal.pgen.1004383;https://doi.org/10.1002/gepi.20359;https://doi.org/10.1371/journal.pgen.1008720;https://doi.org/10.1371/journal.pgen.1009440')
 
 _add('hypothesis_family',
@@ -700,7 +701,6 @@ _add('hypothesis_family',
  'Independent exact-rational Holm/BH/BY checks, Cauchy distribution oracles, failure and endpoint preservation, replay and permutation invariance.',
  'Causal direction, effect magnitude, biological function, member localization from ACAT, independent replication, or universal power improvement.',
  'hypothesis_family.py:analyze;hypothesis_family.py:adjust_pvalues;hypothesis_family.py:cauchy_combine',
- 'docs/hypothesis_family.md','tests/hypothesis_family_tests.py',
  'https://doi.org/10.1214/aos/1013699998;https://doi.org/10.1016/j.ajhg.2019.01.002;https://doi.org/10.1080/01621459.2018.1554485')
 
 _add('inference_diagnostics',
@@ -713,7 +713,7 @@ _add('inference_diagnostics',
  'Residual orthogonality follows the fitted design and does not prove absence of confounding. Cross-fitting must respect actual dependent units. Estimated covariance is not known covariance.',
  'Projection identities, analytic remainder decomposition, multi-seed comparisons and numerical influence calculations.',
  'Unmeasured confounding, valid instruments, oracle availability on real data or asymptotic nuisance rates from a small residual.',
- 'inference_diagnostics.py:analyze', 'docs/observation_and_identification.md', 'tests/identification_diagnostics_tests.py',
+ 'inference_diagnostics.py:analyze',
  'https://arxiv.org/abs/1608.00060;https://nhigham.com/2020/03/25/what-is-backward-error/;https://users.nber.org/~confer/2007/si2007/WNE/lect_6_controlfuncs.pdf')
 
 _add('causal_identification',
@@ -726,7 +726,7 @@ _add('causal_identification',
  'Allele/estimand harmonization and required exchangeability, exclusion, consistency and support conditions must hold. Numerical acceptance cannot establish them.',
  'Known-covariance quadratic oracles, rank-zero behavior, multi-seed coverage, reliability threshold algebra and exact policy summations.',
  'Causal direction from association alone, measured pleiotropy validity, unknown covariance exact coverage, natural effects from a different policy estimand, or generalization beyond supplied support.',
- 'causal_identification.py:analyze', 'docs/observation_and_identification.md', 'tests/identification_diagnostics_tests.py',
+ 'causal_identification.py:analyze',
  'https://doi.org/10.1371/journal.pgen.1007081;https://pmc.ncbi.nlm.nih.gov/articles/PMC5560424/;https://doi.org/10.1214/aoms/1177730090;https://doi.org/10.1111/j.2517-6161.1954.tb00159.x')
 
 _add('observation_likelihood',
@@ -739,7 +739,7 @@ _add('observation_likelihood',
  'Gaussian covariance must be positive definite. Censoring rows need conditional noninformative intervals; truncation needs support and normalization. Ignorable missingness is a stated assumption, not a test outcome.',
  'Independent Gaussian density and quadrature oracles, covariance/precision equivalence, support boundaries, extreme-scale and multiple-seed checks.',
  'MNAR identification, missing-correlation estimation, causal identification, comparison across different units or conditioning observations, and estimation of unknown covariance.',
- 'observation_likelihood.py:analyze', 'docs/observation_and_identification.md', 'tests/observation_likelihood_tests.py',
+ 'observation_likelihood.py:analyze',
  'https://doi.org/10.1093/biomet/63.3.581;https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.log_ndtr.html')
 
 
@@ -777,6 +777,20 @@ def audit_contracts(callable_ids, root=None):
     ids = list(callable_ids)
     if len(ids) != len(set(ids)) or set(ids) != set(CONTRACTS):
         raise ValueError('Missing, duplicate or extra callable inference definitions')
+    catalogue = json.loads((base / 'historical_methods_catalog.json').read_bytes())
+    described = [entry['id'] for entry in catalogue['methods'] if entry.get('callable')]
+    if len(described) != len(ids) or set(described) != set(ids):
+        raise ValueError('The packaged catalogue does not describe the 54 callable methods')
+    relative_receipt = Path('validation/linux-methods-0.1.0.tsv')
+    evidence = base / relative_receipt
+    if not evidence.is_file() and base.parent.name == 'oryvia_science' and base.parent.parent.name == 'src':
+        evidence = base.parents[2] / 'docs' / relative_receipt
+    with evidence.open(encoding='utf-8', newline='') as stream:
+        rows = list(csv.DictReader(stream, delimiter='\t'))
+    if len(rows) != len(ids) or {row['method_id'] for row in rows} != set(ids):
+        raise ValueError('Method execution records do not match the callable registry')
+    if any(row['execution_status'] != 'complete' or row['cli_exit'] != '0' for row in rows):
+        raise ValueError('A method lacks a completed example in the 0.1.0 execution evidence')
     required_text = ('estimand', 'analysis_unit', 'likelihood_or_loss',
         'conditioning_and_parameter_roles', 'interval_type', 'multiplicity',
         'correction_applicability', 'validation_can_establish', 'validation_not_established')
@@ -788,7 +802,7 @@ def audit_contracts(callable_ids, root=None):
         for field in ('documentation', 'validation_sources', 'source_anchors', 'reference_urls'):
             if not isinstance(item.get(field), list) or not item[field]:
                 raise ValueError(method + ': empty ' + field)
-        for relative in item['documentation'] + item['validation_sources']:
+        for relative in item['documentation']:
             path = (base / relative).resolve()
             if not path.is_relative_to(base) or not path.is_file():
                 raise ValueError(method + ': missing local evidence ' + relative)

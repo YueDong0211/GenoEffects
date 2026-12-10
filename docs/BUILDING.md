@@ -22,6 +22,8 @@ The `src/oryvia_science/` tree contains the 169 original Python compilation inpu
 
 ## Rebuild the native wheel
 
+To reproduce the published 0.1.0 digests, start with the [tagged source](https://github.com/YueDong0211/GenoEffects/releases/tag/v0.1.0). Subsequent source commits add a joint likelihood TSV and method evidence inside the installation. Use a commit ID when reporting a build from a later checkout.
+
 The released wheel targets CPython 3.12 using the musllinux 1.2 x86-64 ABI. The reference build used Cython 3.2.4, Zig 0.14.1, the 213 headers from Alpine `python3-dev-3.12.16-r0`, an R 4.5.1 interpreter and its public C headers. The 15 R headers that were used are included in [native/headers](../native/headers/R-4.5.1/PROVENANCE.json), with their original file notices and R release URLs. Each one matches the recorded upstream source after newline normalisation. The Alpine development APK has SHA-256 `4dc7d115755a4fe18a8e55f9ac8477b735dc3cf1a2cbc5121b70670d136dbad7`. Supply the Zig 0.14.1 executable and Rscript on PATH, or use `--zig` and `--rscript` with their full paths.
 
 ```sh

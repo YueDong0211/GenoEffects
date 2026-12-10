@@ -30,6 +30,14 @@ def setUpModule():
 
 
 class InstalledCoreTests(unittest.TestCase):
+    def test_all_method_evidence_is_available_in_the_installed_source(self):
+        from inference_contracts import CONTRACTS, audit_contracts, get_contract
+        self.assertEqual(audit_contracts(list(CONTRACTS))["contract_n"], 54)
+        contract = get_contract("bayesian_sparse")
+        for pointer in contract["documentation"] + contract["validation_sources"]:
+            self.assertTrue((CORE / pointer).is_file(), pointer)
+        self.assertEqual(contract["validation_selector"], {"method_id": "bayesian_sparse"})
+
     def test_observation_likelihood_export(self):
         import observation_likelihood as likelihood
 
