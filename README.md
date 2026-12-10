@@ -2,7 +2,7 @@
 
 Estimate marker effects and their uncertainty from individual genotypes and phenotypes, or from signed GWAS estimates with sampling standard errors. GenoEffects runs from a Linux shell. It can fit one method from a JSON request or take a study through estimation and export.
 
-**[Download the offline kit](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/GenoEffects-0.1.0-linux-x86_64-musl-cp312.zip)** · [Source installation](docs/BUILDING.md) · [Input formats](docs/INPUTS.md) · [Method catalogue](docs/TOOL_INDEX.md) · [Research report](docs/paper/MANUSCRIPT.md)
+**[Download the offline kit](https://github.com/YueDong0211/GenoEffects/releases/download/v0.1.0/GenoEffects-0.1.0-linux-x86_64-musl-cp312.zip)** · [Source installation](docs/BUILDING.md) · [User guide](docs/USER_GUIDE.md) · [Input formats](docs/INPUTS.md) · [Method catalogue](docs/TOOL_INDEX.md) · [Research report](docs/paper/MANUSCRIPT.md)
 
 <picture>
   <source media="(max-width: 640px)" srcset="docs/figures/fixed-interval-coverage-narrow.png">
