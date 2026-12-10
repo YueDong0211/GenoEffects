@@ -76,7 +76,7 @@ Tail matching reduced wrong signs at 10 residual degrees of freedom while reduci
 | Central 90% EB interval, uniform mixture-weight prior and unadjusted SE | 136/288 (47.22%) | 601/1,152 (52.17%) |
 | Pointwise 90% Student interval for the unshrunk slope | 272/288 (94.44%) | 1,091/1,152 (94.70%) |
 
-Both product source entry points gave the same counts for every seed and setting. There were ten independent datasets. The denominator of 1,440 marker–trait rows counts correlated projections across those datasets. The default credible interval assigns 90% posterior probability under its fitted model, yet covered roughly one quarter of these fixed-design targets. Conversely, a high marginal hit rate does not establish that a group of intervals covers all its targets together.
+Both product source entry points gave the same counts for every seed and setting. There were ten independent datasets. The denominator of 1,440 marker–trait rows counts correlated projections across those datasets. The closed interval between the 5th and 95th posterior quantiles contains at least 90% of the fitted posterior mass. A point mass at zero can put more probability inside those endpoints. In repeated samples, the interval covered roughly one quarter of these fixed-design targets. Conversely, a high marginal hit rate does not establish that a group of intervals covers all its targets together.
 
 | Simulated conditional mean on observed rice dosages | All estimable contrasts covered by pointwise intervals | All estimable contrasts covered by simultaneous intervals | Exact 95% interval for simultaneous coverage |
 | --- | ---: | ---: | ---: |
